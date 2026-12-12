@@ -195,6 +195,27 @@ def fill(text, name, body):
     return pat.sub(lambda m: m.group(1) + body + m.group(3), text)
 
 
+def sitemap():
+    """sitemap.xml: ana sayfa, uygulama sayfaları ve gizlilik sayfaları (TR + EN).
+    Gizlilik sayfaları ayrı repolarda durur; adresleri content/<uygulama>.json'daki
+    `privacy` ve isteğe bağlı `privacy_extra` alanlarından gelir (EN: /en/ altında)."""
+    base = 'https://seustudios.com'
+    paths = ['/']
+    for a in APPS:
+        if a.get('has_page'):
+            paths.append(f'/{a["slug"]}/')
+    for a in APPS:
+        pv = a.get('privacy')
+        if pv:
+            paths += [pv, pv + 'en/'] + [pv + x for x in a.get('privacy_extra', [])]
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    lines += [f'  <url><loc>{base}{x}</loc></url>' for x in paths]
+    lines.append('</urlset>')
+    (ROOT / 'sitemap.xml').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+    print('sitemap sitemap.xml', f'({len(paths)} adres)')
+
+
 def main():
     for a in APPS:
         if a.get('has_page'):
@@ -212,6 +233,7 @@ def main():
     s = re.sub(r'<b>\d+</b> <span class="tr">uygulama</span>', f'<b>{len(APPS)}</b> <span class="tr">uygulama</span>', s)
     idx.write_text(s, encoding='utf-8')
     print('home    index.html')
+    sitemap()
 
 
 if __name__ == '__main__':
