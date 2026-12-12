@@ -12,8 +12,8 @@
     "en": "A 4×4 sliding tile puzzle. Classic, Daily, Casual, Tempo and Zen; five modes, all offline."
   },
   "home_status": {
-    "tr": "Android · Reklamsız",
-    "en": "Android · Ad-free"
+    "tr": "Kapalı test",
+    "en": "Closed testing"
   },
   "name_style": "",
   "line_color": "#295FA8",
@@ -30,8 +30,8 @@
     "en": "A 4×4 puzzle made of ceramic tiles. Classic, Daily, Casual, Tempo and Zen; five modes, playable even on a plane. No ads, no rush."
   },
   "status": {
-    "tr": "Ücretsiz · Reklamsız",
-    "en": "Free · Ad-free"
+    "tr": "Şu an kapalı testte",
+    "en": "Currently in closed testing"
   },
   "features": [
     {

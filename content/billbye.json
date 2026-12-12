@@ -12,8 +12,8 @@
     "en": "Tracks subscriptions and instalments and warns you before renewals. No account, no bank link."
   },
   "home_status": {
-    "tr": "Android",
-    "en": "Android"
+    "tr": "Kapalı test",
+    "en": "Closed testing"
   },
   "name_style": "font-family: Newsreader, Georgia, serif; font-weight: 600; letter-spacing: -0.01em",
   "line_color": "#5A3F8F",
@@ -30,8 +30,8 @@
     "en": "Hear about a forgotten subscription before it hits your card. See when instalments end and what you pay each month on one screen."
   },
   "status": {
-    "tr": "Android uygulaması",
-    "en": "Android app"
+    "tr": "Şu an kapalı testte",
+    "en": "Currently in closed testing"
   },
   "features": [
     {
