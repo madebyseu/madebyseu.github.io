@@ -167,7 +167,12 @@ def home_cards():
         st_cls = 'st live' if a.get('play_url') else 'st'
         st_style = ' style="color: var(--accent)"' if soon else ''
         style = f' style="{a["name_style"]}"' if a.get('name_style') else ''
-        delay = ' style="--d:.05s"' if i % 2 else ''
+        bits = []
+        if i % 2:
+            bits.append('--d:.05s')
+        if not soon and a.get('line_color'):
+            bits.append(f'--app:{a["line_color"]}')  # thin top stripe in the app's own colour
+        delay = f' style="{";".join(bits)}"' if bits else ''
         out.append(f'''
       <article id="{a['slug']}" class="card app{' soon' if soon else ''} rv"{delay}>
         <img src="{logo(a)}" alt="" width="56" height="56">
