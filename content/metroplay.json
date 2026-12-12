@@ -8,8 +8,8 @@
   "privacy": "/metroplay-privacy-policy/",
   "play_url": "https://play.google.com/store/apps/details?id=com.metroplay.app",
   "card": {
-    "tr": "Yedi bulmaca, tek hat. Number Merge'den Logic Flow'a zeka oyunları; ücretsiz ve internetsiz.",
-    "en": "Seven puzzles, one line. Brain games from Number Merge to Logic Flow; free and offline."
+    "tr": "Yedi zeka oyunu, her gün yeni bir bulmaca. Sudoku'dan Logic Flow'a; ücretsiz ve internetsiz.",
+    "en": "Seven brain games and a new puzzle every day. From Sudoku to Logic Flow; free and offline."
   },
   "home_status": {
     "tr": "Google Play",
@@ -18,16 +18,16 @@
   "name_style": "font-family: 'Barlow Condensed', var(--body); font-size: 27px; letter-spacing: 0",
   "line_color": "#6956D8",
   "kicker": {
-    "tr": "Android bulmaca oyunu",
-    "en": "Android puzzle game"
+    "tr": "MetroPlay: Zeka Oyunları · Android",
+    "en": "MetroPlay: Brain Puzzle Games · Android"
   },
   "description": {
-    "tr": "MetroPlay: yedi zeka oyunu tek uygulamada. Ücretsiz, hesap gerekmez, internetsiz oynanır.",
-    "en": "MetroPlay: seven brain games in one app. Free, no account, plays offline."
+    "tr": "MetroPlay: Zeka Oyunları. Yedi zeka oyunu tek uygulamada, her gün yeni bir bulmaca. Ücretsiz, hesap gerekmez, internetsiz oynanır.",
+    "en": "MetroPlay: Brain Puzzle Games. Seven brain games in one app, with a new puzzle every day. Free, no account, plays offline."
   },
   "lead": {
-    "tr": "Number Merge'den Logic Flow'a yedi zeka oyunu tek uygulamada. Kısa bir molada bir tur at, oynadıkça XP kazan, her gün yeni görevlerle rekorunu zorla.",
-    "en": "Seven brain games in one app, from Number Merge to Logic Flow. Play a round on a short break, earn XP as you go, and chase your best with new daily quests."
+    "tr": "Number Merge'den Logic Flow'a yedi zeka oyunu tek uygulamada. Kısa bir molada bir tur at, her gün yeni bulmacayı çöz, seviye hattında ilerle ve sıralamalarda yerini al.",
+    "en": "Seven brain games in one app, from Number Merge to Logic Flow. Play a round on a short break, solve a new puzzle every day, ride the level line and claim your place on the leaderboards."
   },
   "status": {
     "tr": "Google Play’de yayında",
@@ -40,8 +40,8 @@
         "en": "Seven stops on the line"
       },
       "text": {
-        "tr": "Number Merge, Block Puzzle, Memory Rush, Sudoku Mini, Kelime Avı, Nonogram ve Logic Flow. Her birinin kendi rengi ve tahtası var.",
-        "en": "Number Merge, Block Puzzle, Memory Rush, Sudoku Mini, Word Hunt, Nonogram and Logic Flow. Each with its own colour and board."
+        "tr": "Number Merge, Block Puzzle, Memory Rush, Sudoku Mini, Kelime Avı, Nonogram ve Logic Flow. Logic Flow'da 100 bölüm, Nonogram'da 90 resim, Kelime Avı'nda 12 konu.",
+        "en": "Number Merge, Block Puzzle, Memory Rush, Sudoku Mini, Word Search, Nonogram and Logic Flow. 100 Logic Flow levels, 90 Nonogram pictures and 12 Word Search themes."
       }
     },
     {
@@ -50,30 +50,30 @@
         "en": "A new trip every day"
       },
       "text": {
-        "tr": "Her gün üç görev, bir ödül çarkı ve günün bulmacası. Bitirince XP kazanırsın.",
-        "en": "Three quests, a prize wheel and a puzzle of the day, every day. Finish them to earn XP."
+        "tr": "Her gün üç görev, bir ödül çarkı ve günün bulmacası. Bir günü kaçırırsan ertesi gün kısa bir reklamla serini kurtarabilirsin.",
+        "en": "Three quests, a prize wheel and a puzzle of the day, every day. Missed a day? Watch a short ad the next day to save your streak."
       }
     },
     {
       "title": {
-        "tr": "Seviye ve rozetler",
-        "en": "Levels and badges"
+        "tr": "Seviye hattı ve sıralamalar",
+        "en": "Level line and leaderboards"
       },
       "text": {
-        "tr": "Oynadığın her oyun XP getirir. Seviye atla, rozetleri aç, giriş serini büyüt.",
-        "en": "Every game you play earns XP. Level up, unlock badges and grow your streak."
+        "tr": "Oynadıkça XP kazan, hattaki duraklarda unvan, avatar ve çerçeve aç. Google Play Games sıralamaları isteğe bağlı.",
+        "en": "Earn XP as you play and unlock titles, avatars and frames at each stop on the line. Google Play Games leaderboards are optional."
       }
     }
   ],
   "privacy_facts": [
     {
       "title": {
-        "tr": "Hesap yok",
-        "en": "No account"
+        "tr": "MetroPlay hesabı yok",
+        "en": "No MetroPlay account"
       },
       "text": {
-        "tr": "Kayıt, giriş, e-posta veya telefon numarası istenmez.",
-        "en": "No sign-up, sign-in, email or phone number."
+        "tr": "Kayıt, e-posta veya telefon numarası istenmez. Sıralamalar için Google Play Games isteğe bağlıdır.",
+        "en": "No sign-up, email or phone number. Leaderboards optionally use Google Play Games."
       }
     },
     {
@@ -111,7 +111,7 @@
   "theme_color": "#12112A",
   "style_vars": "--bg:#F6F4FF;--surface:#FFFFFF;--sunk:#ECE9FB;--ink:#17152E;--muted:#55527A;--line:rgba(23,21,46,.12);--line-strong:rgba(23,21,46,.24);--dot:rgba(105,86,216,.08);--accent:#6956D8;--link:#5443C4;--link-hover:#2E2380;--btn:#6956D8;--btn-ink:#FFFFFF;--shadow:0 12px 30px rgba(23,21,46,.06);--display:\"Barlow Condensed\",system-ui,sans-serif;--display-weight:800;--radius:16px;",
   "style_extra": ".app-hero-band{background:#12112A;color:#F6F4FF}.app-hero-band .lead,.app-hero-band .app-id span,.app-hero-band .status{color:#A9A6CF}.app-hero-band .status i{background:#2FD3A4}.app-hero-band .btn.ghost{color:#F6F4FF;border-color:#6E6BB8}.app-hero h1{letter-spacing:0;text-transform:none}.mline{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;max-width:420px;margin-top:4px}.mline i{position:relative;height:4px;background:var(--c)}.mline i::after{content:\"\";position:absolute;right:-6px;top:-5px;width:14px;height:14px;border-radius:50%;background:#12112A;border:3px solid var(--c);box-sizing:border-box;z-index:1}.route{list-style:none;margin:0 auto;padding:22px 24px;max-width:420px;background:#1D1B3F;border:1px solid #34326A;border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.35);position:relative}.route::before{content:\"\";position:absolute;left:42px;top:40px;bottom:40px;width:4px;border-radius:2px;background:linear-gradient(#FF8562,#3C8BFF,#2FD3A4,#B7A6FF,#F24C8C,#C6E24A,#52E6F7)}.route li{position:relative;display:flex;align-items:baseline;gap:14px;padding:9px 0 9px 36px;color:#F6F4FF}.route li i{position:absolute;left:8px;top:13px;width:16px;height:16px;border-radius:50%;background:#12112A;border:4px solid var(--c);box-sizing:border-box;transition:transform .3s ease}.route li:hover i{transform:scale(1.25)}.route b{font:800 22px/1.1 \"Barlow Condensed\",system-ui,sans-serif}.route small{margin-left:auto;color:#A9A6CF;font-size:13px}",
-  "visual_html": "<ol class=\"route\" aria-label=\"Oyunlar / Games\"><li style=\"--c:#FF8562\"><i></i><b>Number Merge</b><small><span class=\"tr\">Sayıları birleştir</span><span class=\"en\">Merge the numbers</span></small></li><li style=\"--c:#3C8BFF\"><i></i><b>Block Puzzle</b><small><span class=\"tr\">10×10 tahta</span><span class=\"en\">10×10 board</span></small></li><li style=\"--c:#2FD3A4\"><i></i><b>Memory Rush</b><small><span class=\"tr\">Kart çiftleri</span><span class=\"en\">Card pairs</span></small></li><li style=\"--c:#B7A6FF\"><i></i><b>Sudoku Mini</b><small><span class=\"tr\">Klasik 9×9</span><span class=\"en\">Classic 9×9</span></small></li><li style=\"--c:#F24C8C\"><i></i><b>Kelime Avı</b><small><span class=\"tr\">Gizli kelimeler</span><span class=\"en\">Hidden words</span></small></li><li style=\"--c:#C6E24A\"><i></i><b>Nonogram</b><small><span class=\"tr\">Gizli resim</span><span class=\"en\">Hidden picture</span></small></li><li style=\"--c:#52E6F7\"><i></i><b>Logic Flow</b><small><span class=\"tr\">70 seviye</span><span class=\"en\">70 levels</span></small></li></ol>",
+  "visual_html": "<ol class=\"route\" aria-label=\"Oyunlar / Games\"><li style=\"--c:#FF8562\"><i></i><b>Number Merge</b><small><span class=\"tr\">Sayıları birleştir</span><span class=\"en\">Merge the numbers</span></small></li><li style=\"--c:#3C8BFF\"><i></i><b>Block Puzzle</b><small><span class=\"tr\">10×10 tahta</span><span class=\"en\">10×10 board</span></small></li><li style=\"--c:#2FD3A4\"><i></i><b>Memory Rush</b><small><span class=\"tr\">Kart çiftleri</span><span class=\"en\">Card pairs</span></small></li><li style=\"--c:#B7A6FF\"><i></i><b>Sudoku Mini</b><small><span class=\"tr\">Klasik 9×9</span><span class=\"en\">Classic 9×9</span></small></li><li style=\"--c:#F24C8C\"><i></i><b><span class=\"tr\">Kelime Avı</span><span class=\"en\">Word Search</span></b><small><span class=\"tr\">12 konu</span><span class=\"en\">12 themes</span></small></li><li style=\"--c:#C6E24A\"><i></i><b>Nonogram</b><small><span class=\"tr\">90 resim</span><span class=\"en\">90 pictures</span></small></li><li style=\"--c:#52E6F7\"><i></i><b>Logic Flow</b><small><span class=\"tr\">100 bölüm</span><span class=\"en\">100 levels</span></small></li></ol>",
   "under_lead_html": "<div class=\"mline\" aria-hidden=\"true\"><i style=\"--c:#FF8562\"></i><i style=\"--c:#3C8BFF\"></i><i style=\"--c:#2FD3A4\"></i><i style=\"--c:#B7A6FF\"></i><i style=\"--c:#F24C8C\"></i><i style=\"--c:#C6E24A\"></i><i style=\"--c:#52E6F7\"></i></div>",
   "dark_hero_band": true
 }
