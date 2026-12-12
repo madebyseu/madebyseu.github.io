@@ -22,12 +22,12 @@
     "en": "Android game · Ad-free"
   },
   "description": {
-    "tr": "Karo4: İznik çini karolarla ücretsiz ve reklamsız 4×4 kaydırmalı bulmaca. Beş mod, 7 tema.",
-    "en": "Karo4: a free, ad-free 4×4 sliding tile puzzle with Iznik-style tiles. Five modes, seven themes."
+    "tr": "Karo4: dünya çinileriyle ücretsiz ve reklamsız 4×4 kaydırmalı bulmaca. Beş mod, dört çini teması.",
+    "en": "Karo4: a free, ad-free 4×4 sliding tile puzzle with tiles from around the world. Five modes, four tile themes."
   },
   "lead": {
-    "tr": "İznik çini karolardan bir 4×4 bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, 7 tema. Reklam yok, acele yok.",
-    "en": "A 4×4 puzzle made of Iznik-style glazed tiles. Classic, Daily, Casual, Tempo and Zen; five modes, seven themes. No ads, no rush."
+    "tr": "İznik çini karolardan bir 4×4 bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, dört çini teması. Reklam yok, acele yok.",
+    "en": "A 4×4 puzzle made of Iznik-style glazed tiles. Classic, Daily, Casual, Tempo and Zen; five modes, four tile themes. No ads, no rush."
   },
   "status": {
     "tr": "Şu an kapalı testte",
@@ -56,12 +56,12 @@
     },
     {
       "title": {
-        "tr": "7 tema",
-        "en": "Seven themes"
+        "tr": "Dünya Çinileri",
+        "en": "World Tiles"
       },
       "text": {
-        "tr": "İznik Çini'den Saf OLED'e yedi görünüm, tek dokunuşla değişir.",
-        "en": "From Iznik Tile to Pure OLED, seven looks that switch in one tap."
+        "tr": "İznik Çini baştan açık. Azulejo, Talavera ve Delft, Classic'te rütbe atladıkça açılır.",
+        "en": "Iznik Tile is open from the start. Azulejo, Talavera and Delft open as you rank up in Classic."
       }
     }
   ],
