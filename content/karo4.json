@@ -8,8 +8,8 @@
   "privacy": "/karo4-privacy/",
   "play_url": null,
   "card": {
-    "tr": "4×4 kaydırmalı bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, tamamı internetsiz.",
-    "en": "A 4×4 sliding tile puzzle. Classic, Daily, Casual, Tempo and Zen; five modes, all offline."
+    "tr": "4×4 kaydırmalı bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, tamamı reklamsız.",
+    "en": "A 4×4 sliding tile puzzle. Classic, Daily, Casual, Tempo and Zen; five modes, all ad-free."
   },
   "home_status": {
     "tr": "Kapalı test",
@@ -22,12 +22,12 @@
     "en": "Android game · Ad-free"
   },
   "description": {
-    "tr": "Karo4: İznik çini karolarla ücretsiz ve reklamsız 4×4 kaydırmalı bulmaca. Beş mod, 7 tema, tamamı internetsiz.",
-    "en": "Karo4: a free, ad-free 4×4 sliding tile puzzle with Iznik-style tiles. Five modes, seven themes, all offline."
+    "tr": "Karo4: İznik çini karolarla ücretsiz ve reklamsız 4×4 kaydırmalı bulmaca. Beş mod, 7 tema.",
+    "en": "Karo4: a free, ad-free 4×4 sliding tile puzzle with Iznik-style tiles. Five modes, seven themes."
   },
   "lead": {
-    "tr": "İznik çini karolardan bir 4×4 bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, 7 tema, uçakta bile oynanır. Reklam yok, acele yok.",
-    "en": "A 4×4 puzzle made of Iznik-style glazed tiles. Classic, Daily, Casual, Tempo and Zen; five modes, seven themes, playable even on a plane. No ads, no rush."
+    "tr": "İznik çini karolardan bir 4×4 bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, 7 tema. Reklam yok, acele yok.",
+    "en": "A 4×4 puzzle made of Iznik-style glazed tiles. Classic, Daily, Casual, Tempo and Zen; five modes, seven themes. No ads, no rush."
   },
   "status": {
     "tr": "Şu an kapalı testte",
@@ -56,12 +56,12 @@
     },
     {
       "title": {
-        "tr": "İnternetsiz",
-        "en": "Offline"
+        "tr": "7 tema",
+        "en": "Seven themes"
       },
       "text": {
-        "tr": "Beş modun tamamı uçakta ve çevrimdışı ortamlarda kesintisiz çalışır.",
-        "en": "All five modes run without a connection, even on a plane."
+        "tr": "İznik Çini'den Saf OLED'e yedi görünüm, tek dokunuşla değişir.",
+        "en": "From Iznik Tile to Pure OLED, seven looks that switch in one tap."
       }
     }
   ],
@@ -94,16 +94,6 @@
       "text": {
         "tr": "Ayarlar > Kullanım İstatistikleri ile kapattığınızda hiçbir veri gönderilmez.",
         "en": "Turn it off in Settings > Usage Statistics and nothing is sent."
-      }
-    },
-    {
-      "title": {
-        "tr": "İnternetsiz oynanabilir",
-        "en": "Plays offline"
-      },
-      "text": {
-        "tr": "Oyunun tamamı internet bağlantısı olmadan çalışır.",
-        "en": "The whole game works without an internet connection."
       }
     }
   ],
