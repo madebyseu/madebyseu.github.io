@@ -40,8 +40,8 @@
         "en": "A heads-up before renewal"
       },
       "text": {
-        "tr": "Abonelik yenilenmeden önce haber alın.",
-        "en": "Hear about a subscription before it renews."
+        "tr": "Her abonelik için kaç gün önce haber almak istediğinizi seçin.",
+        "en": "Choose how many days ahead you want to hear about each subscription."
       }
     },
     {
