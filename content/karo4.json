@@ -1,0 +1,117 @@
+{
+  "_note": "Bu dosya Karo4 sayfasının ve ana sayfadaki kartının içeriğidir. Düzenledikten sonra: python3 tools/build.py",
+  "order": 6,
+  "slug": "karo4",
+  "name": "Karo4",
+  "has_page": true,
+  "link": "/karo4/",
+  "privacy": "/karo4-privacy/",
+  "play_url": null,
+  "card": {
+    "tr": "4×4 kaydırmalı bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, tamamı internetsiz.",
+    "en": "A 4×4 sliding tile puzzle. Classic, Daily, Casual, Tempo and Zen; five modes, all offline."
+  },
+  "home_status": {
+    "tr": "Android · Reklamsız",
+    "en": "Android · Ad-free"
+  },
+  "name_style": "",
+  "line_color": "#295FA8",
+  "kicker": {
+    "tr": "Android oyunu · Reklamsız",
+    "en": "Android game · Ad-free"
+  },
+  "description": {
+    "tr": "Karo4: ücretsiz ve reklamsız 4×4 kaydırmalı bulmaca. Beş mod, tamamı internetsiz.",
+    "en": "Karo4: a free, ad-free 4×4 sliding tile puzzle. Five modes, all offline."
+  },
+  "lead": {
+    "tr": "Seramik karolardan bir 4×4 bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, uçakta bile oynanır. Reklam yok, acele yok.",
+    "en": "A 4×4 puzzle made of ceramic tiles. Classic, Daily, Casual, Tempo and Zen; five modes, playable even on a plane. No ads, no rush."
+  },
+  "status": {
+    "tr": "Ücretsiz · Reklamsız",
+    "en": "Free · Ad-free"
+  },
+  "features": [
+    {
+      "title": {
+        "tr": "Beş mod",
+        "en": "Five modes"
+      },
+      "text": {
+        "tr": "Klasik, Günlük, Rahat, Tempo ve Zen. Her ruh haline bir oyun.",
+        "en": "Classic, Daily, Casual, Tempo and Zen. A game for every mood."
+      }
+    },
+    {
+      "title": {
+        "tr": "Her gün yeni bulmaca",
+        "en": "A new puzzle daily"
+      },
+      "text": {
+        "tr": "Günlük modda her gün herkes aynı tahtayla başlar.",
+        "en": "In Daily mode everyone starts the same board each day."
+      }
+    },
+    {
+      "title": {
+        "tr": "İnternetsiz",
+        "en": "Offline"
+      },
+      "text": {
+        "tr": "Beş modun tamamı uçakta ve çevrimdışı ortamlarda kesintisiz çalışır.",
+        "en": "All five modes run without a connection, even on a plane."
+      }
+    }
+  ],
+  "privacy_facts": [
+    {
+      "title": {
+        "tr": "Oyun kayıtları cihazda",
+        "en": "Saves on device"
+      },
+      "text": {
+        "tr": "Yarım kalan tahtalar, skorlar ve ayarlar yalnızca telefonunuzda saklanır.",
+        "en": "Unfinished boards, scores and settings stay only on your phone."
+      }
+    },
+    {
+      "title": {
+        "tr": "Reklam yok · AD_ID yok",
+        "en": "No ads · No AD_ID"
+      },
+      "text": {
+        "tr": "Reklam SDK'sı yoktur; Android Reklam Kimliği izni kaldırılmıştır.",
+        "en": "No ad SDK; the Android advertising ID permission is removed."
+      }
+    },
+    {
+      "title": {
+        "tr": "İstatistik tek dokunuşla kapanır",
+        "en": "Statistics off in one tap"
+      },
+      "text": {
+        "tr": "Ayarlar > Kullanım İstatistikleri ile kapattığınızda hiçbir veri gönderilmez.",
+        "en": "Turn it off in Settings > Usage Statistics and nothing is sent."
+      }
+    },
+    {
+      "title": {
+        "tr": "İnternetsiz oynanabilir",
+        "en": "Plays offline"
+      },
+      "text": {
+        "tr": "Oyunun tamamı internet bağlantısı olmadan çalışır.",
+        "en": "The whole game works without an internet connection."
+      }
+    }
+  ],
+  "screenshots": [],
+  "theme_color": "#F5F1E9",
+  "style_vars": "--bg:#F5F1E9;--surface:#FFFFFF;--sunk:#EEE7D8;--ink:#1C1A17;--muted:#5C5549;--line:rgba(28,26,23,.12);--line-strong:rgba(28,26,23,.24);--dot:rgba(28,26,23,.065);--accent:#9E6D18;--link:#225496;--link-hover:#143766;--btn:#1C1A17;--btn-ink:#FFFFFF;--shadow:0 12px 30px rgba(28,26,23,.05);--radius:16px;",
+  "style_extra": ".board{background:#FFFFFF;border:1px solid var(--line-strong);border-radius:22px;padding:16px;box-shadow:0 30px 60px rgba(28,26,23,.12);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:440px;margin-inline:auto}.board span{aspect-ratio:1;border-radius:10px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.14);transition:transform .3s ease}.board span:hover{transform:translateY(-3px)}.board span.e{background:#EEE7D8;box-shadow:inset 0 2px 6px rgba(28,26,23,.12)}.bars{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;max-width:420px}.bars i{height:4px;border-radius:2px}",
+  "visual_html": "<div class=\"board\" aria-hidden=\"true\"><span style=\"background:#DC5644\"></span><span style=\"background:#2F8F61\"></span><span style=\"background:#295FA8\"></span><span style=\"background:#D49014\"></span><span style=\"background:#984680\"></span><span style=\"background:#D49014\"></span><span style=\"background:#414042\"></span><span style=\"background:#2F8F61\"></span><span style=\"background:#295FA8\"></span><span style=\"background:#DC5644\"></span><span style=\"background:#2F8F61\"></span><span style=\"background:#984680\"></span><span style=\"background:#414042\"></span><span style=\"background:#295FA8\"></span><span style=\"background:#D49014\"></span><span class=\"e\"></span></div>",
+  "under_lead_html": "<div class=\"bars\" aria-hidden=\"true\"><i style=\"background:#DC5644\"></i><i style=\"background:#2F8F61\"></i><i style=\"background:#295FA8\"></i><i style=\"background:#D49014\"></i><i style=\"background:#984680\"></i><i style=\"background:#414042\"></i></div>",
+  "dark_hero_band": false
+}

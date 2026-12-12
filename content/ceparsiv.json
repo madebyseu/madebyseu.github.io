@@ -1,0 +1,117 @@
+{
+  "_note": "Bu dosya CepArşiv sayfasının ve ana sayfadaki kartının içeriğidir. Düzenledikten sonra: python3 tools/build.py",
+  "order": 7,
+  "slug": "ceparsiv",
+  "name": "CepArşiv",
+  "has_page": true,
+  "link": "/ceparsiv/",
+  "privacy": "/ceparsiv-privacy/",
+  "play_url": null,
+  "card": {
+    "tr": "Belge, fatura ve eşyalar için kişisel arşiv. İnternetsiz fatura okuma, şifreli kayıt, parolalı yedek.",
+    "en": "A personal archive for documents, invoices and items. Offline invoice reading, encryption, password-protected backups."
+  },
+  "home_status": {
+    "tr": "Android",
+    "en": "Android"
+  },
+  "name_style": "font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif; font-weight: 700; letter-spacing: -0.01em",
+  "line_color": "#2E5B45",
+  "kicker": {
+    "tr": "Kişisel arşiv",
+    "en": "Personal archive"
+  },
+  "description": {
+    "tr": "CepArşiv: belge, fatura ve eşyalarınız için kişisel arşiv. İnternetsiz fatura okuma, şifreli kayıt ve parolalı yedek.",
+    "en": "CepArşiv: a personal archive for documents, invoices and belongings. Offline invoice reading, encryption and password-protected backups."
+  },
+  "lead": {
+    "tr": "Garanti belgeleri, faturalar, eşyalar ve evraklar tek bir cep arşivinde. Fatura internetsiz okunur, belge taranır, her şey cihazda şifreli kalır.",
+    "en": "Warranties, invoices, belongings and paperwork in one pocket archive. Invoices are read offline, documents scanned, everything kept encrypted on the device."
+  },
+  "status": {
+    "tr": "Android uygulaması",
+    "en": "Android app"
+  },
+  "features": [
+    {
+      "title": {
+        "tr": "İnternetsiz fatura okuma",
+        "en": "Offline invoice reading"
+      },
+      "text": {
+        "tr": "Faturanın fotoğrafını çekin; tutar ve tarih internete çıkmadan okunur.",
+        "en": "Snap an invoice; the amount and date are read without going online."
+      }
+    },
+    {
+      "title": {
+        "tr": "Belge tarama ve etiket",
+        "en": "Scanning and labels"
+      },
+      "text": {
+        "tr": "Belgeleri tarayın, eşyalara barkod ya da QR etiket basın, kolayca bulun.",
+        "en": "Scan documents, print barcode or QR labels for items, find them fast."
+      }
+    },
+    {
+      "title": {
+        "tr": "Hatırlatma ve yedek",
+        "en": "Reminders and backups"
+      },
+      "text": {
+        "tr": "Garanti bitişlerini hatırlatır. Parolalı yedeği istediğiniz yere kaydedin.",
+        "en": "Get reminded before warranties end. Save a password-protected backup wherever you like."
+      }
+    }
+  ],
+  "privacy_facts": [
+    {
+      "title": {
+        "tr": "Hesap yok",
+        "en": "No account"
+      },
+      "text": {
+        "tr": "Kullanıcı hesabı oluşturma veya oturum açma bulunmaz.",
+        "en": "No user account or sign-in."
+      }
+    },
+    {
+      "title": {
+        "tr": "İnternet izni yok",
+        "en": "No internet permission"
+      },
+      "text": {
+        "tr": "INTERNET izni kaldırılmıştır; arşiv içerikleri hiçbir sunucuya gönderilmez.",
+        "en": "The INTERNET permission is removed; nothing in the archive is sent to a server."
+      }
+    },
+    {
+      "title": {
+        "tr": "Cihazda şifreli",
+        "en": "Encrypted on device"
+      },
+      "text": {
+        "tr": "Kayıtlar SQLCipher (AES-256), belgeler ve fotoğraflar AES-256-GCM ile şifrelenir.",
+        "en": "Records use SQLCipher (AES-256); documents and photos use AES-256-GCM."
+      }
+    },
+    {
+      "title": {
+        "tr": "Yedek sizin elinizde",
+        "en": "Your backup, your place"
+      },
+      "text": {
+        "tr": "Parola korumalı yedek dosyası yalnızca seçtiğiniz konuma kaydedilir.",
+        "en": "The password-protected backup is saved only where you choose."
+      }
+    }
+  ],
+  "screenshots": [],
+  "theme_color": "#14281E",
+  "style_vars": "--bg:#F7F5EF;--surface:#FFFFFF;--sunk:#F1EFE8;--ink:#1A1C1A;--muted:#565C57;--line:#E6E2D8;--line-strong:#D2CCBE;--dot:rgba(20,40,30,.05);--accent:#9E6E2D;--link:#24543C;--link-hover:#14281E;--btn:#14281E;--btn-ink:#F4F1EA;--shadow:0 1px 2px rgba(20,40,30,.06),0 8px 24px rgba(20,40,30,.05);--display:\"Iowan Old Style\",\"Palatino Linotype\",Palatino,\"Book Antiqua\",Georgia,serif;--display-weight:700;--body:system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif;--radius:14px;",
+  "style_extra": ".app-hero-band{background:#14281E;color:#F4F1EA}.app-hero-band .lead,.app-hero-band .app-id span,.app-hero-band .status{color:#C9D3CB}.app-hero-band .badge{background:rgba(244,241,234,.08);border-color:rgba(244,241,234,.18);color:#F4F1EA}.app-hero-band .badge i{background:#D9BC8C}.app-hero-band .btn.ghost{color:#F4F1EA;border-color:rgba(244,241,234,.35)}.app-hero-band .status i{background:#D9BC8C}.folder{position:relative;padding-top:34px}.tabs{position:absolute;top:0;left:18px;right:18px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.tabs i{height:40px;border-radius:10px 10px 0 0}.doc{position:relative;background:#F4F1EA;color:#1A1C1A;border-radius:14px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.35)}.doc .h{font:700 24px/1.1 \"Iowan Old Style\",Palatino,Georgia,serif}.doc .r{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #E6E2D8;font-size:15px}.doc .lock{display:inline-flex;gap:8px;align-items:center;margin-top:14px;font-size:13px;font-weight:600;color:#9E6E2D}",
+  "visual_html": "<div class=\"folder\" aria-hidden=\"true\"><div class=\"tabs\"><i style=\"background:#2E5B45\"></i><i style=\"background:#9E6E2D\"></i><i style=\"background:#7A5644\"></i><i style=\"background:#F4F1EA\"></i><i style=\"background:#A65C17\"></i></div><div class=\"doc\"><div class=\"h\"><span class=\"tr\">Çamaşır makinesi</span><span class=\"en\">Washing machine</span></div><div class=\"r\"><span><span class=\"tr\">Fatura</span><span class=\"en\">Invoice</span></span><span>₺24.900</span></div><div class=\"r\"><span><span class=\"tr\">Garanti bitişi</span><span class=\"en\">Warranty ends</span></span><span>03.2028</span></div><div class=\"r\"><span><span class=\"tr\">Etiket</span><span class=\"en\">Label</span></span><span>QR · <span class=\"tr\">Mutfak</span><span class=\"en\">Kitchen</span></span></div><span class=\"lock\">AES-256 · <span class=\"tr\">cihazda şifreli</span><span class=\"en\">encrypted on device</span></span><br><small style=\"color:#565C57\"><span class=\"tr\">Örnek kayıt</span><span class=\"en\">Sample record</span></small></div></div>",
+  "under_lead_html": "",
+  "dark_hero_band": true
+}

@@ -1,0 +1,20 @@
+{
+  "_note": "MetroPlay kendi sitesinde (metroplay.web.app). Burada yalnızca ana sayfa kartı var.",
+  "order": 3,
+  "slug": "metroplay",
+  "name": "MetroPlay",
+  "has_page": false,
+  "link": "https://metroplay.web.app/",
+  "privacy": "/metroplay-privacy-policy/",
+  "play_url": "https://play.google.com/store/apps/details?id=com.metroplay.app",
+  "card": {
+    "tr": "Yedi bulmaca, tek hat. Number Merge'den Logic Flow'a zeka oyunları; ücretsiz ve internetsiz.",
+    "en": "Seven puzzles, one line. Brain games from Number Merge to Logic Flow; free and offline."
+  },
+  "home_status": {
+    "tr": "Google Play",
+    "en": "Google Play"
+  },
+  "name_style": "font-family: 'Barlow Condensed', var(--body); font-size: 27px; letter-spacing: 0",
+  "line_color": "#6956D8"
+}

@@ -1,0 +1,117 @@
+{
+  "_note": "Bu dosya AfterRoll sayfasının ve ana sayfadaki kartının içeriğidir. Düzenledikten sonra: python3 tools/build.py",
+  "order": 5,
+  "slug": "afterroll",
+  "name": "AfterRoll",
+  "has_page": true,
+  "link": "/afterroll/",
+  "privacy": "/afterroll-privacy/",
+  "play_url": null,
+  "card": {
+    "tr": "Etkinlikler için tek kullanımlık kamera. Herkes aynı rulo filme çeker, kareler açılış saatine kadar gizli kalır.",
+    "en": "A disposable camera for events. Everyone shoots to one roll; photos stay hidden until it opens."
+  },
+  "home_status": {
+    "tr": "Android",
+    "en": "Android"
+  },
+  "name_style": "font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 800",
+  "line_color": "#FF6A1A",
+  "kicker": {
+    "tr": "Etkinlikler için tek kullanımlık kamera",
+    "en": "A disposable camera for events"
+  },
+  "description": {
+    "tr": "AfterRoll: düğün, doğum günü ve geziler için tek kullanımlık kamera. Herkes aynı rulo filme çeker, kareler açılış saatine kadar gizli kalır.",
+    "en": "AfterRoll: a disposable camera for weddings, birthdays and trips. Everyone shoots to one roll; photos stay hidden until it opens."
+  },
+  "lead": {
+    "tr": "Bir kişi oda kurar, diğerleri davet koduyla katılır. Herkes sınırlı sayıda kareyi aynı rulo filme çeker; kareler açılış saatine kadar, odayı kuran dahil kimseye gösterilmez.",
+    "en": "One person opens a room, the others join with an invite code. Everyone shoots a few frames to the same roll; nobody sees them until the roll opens, not even the host."
+  },
+  "status": {
+    "tr": "Android uygulaması",
+    "en": "Android app"
+  },
+  "features": [
+    {
+      "title": {
+        "tr": "Davet koduyla oda",
+        "en": "Rooms with an invite code"
+      },
+      "text": {
+        "tr": "Etkinlik için oda açın, kodu paylaşın; misafirler saniyeler içinde katılır.",
+        "en": "Open a room for the event and share the code; guests join in seconds."
+      }
+    },
+    {
+      "title": {
+        "tr": "Sınırlı kare",
+        "en": "Limited frames"
+      },
+      "text": {
+        "tr": "Her kişinin sınırlı karesi var. Fotoğraf çekmek yeniden anlam kazanır.",
+        "en": "Everyone gets a few frames, so each shot counts again."
+      }
+    },
+    {
+      "title": {
+        "tr": "Açılış saati",
+        "en": "Opening time"
+      },
+      "text": {
+        "tr": "Rulo, belirlediğiniz saatte herkese birlikte açılır; sürpriz bozulmaz.",
+        "en": "The roll opens for everyone at the time you set; the surprise stays intact."
+      }
+    }
+  ],
+  "privacy_facts": [
+    {
+      "title": {
+        "tr": "Hesap yok",
+        "en": "No account"
+      },
+      "text": {
+        "tr": "Kayıt, e-posta veya şifre istenmez; uygulama size rastgele bir kimlik verir.",
+        "en": "No sign-up, email or password; the app gives you a random identity."
+      }
+    },
+    {
+      "title": {
+        "tr": "Konum fotoğrafta kalmaz",
+        "en": "No location in photos"
+      },
+      "text": {
+        "tr": "Konum ve cihaz bilgisi (EXIF), kare telefonunuzdan çıkmadan silinir.",
+        "en": "Location and device data (EXIF) are removed before a frame leaves your phone."
+      }
+    },
+    {
+      "title": {
+        "tr": "Reklam ve analiz yok",
+        "en": "No ads or analytics"
+      },
+      "text": {
+        "tr": "Reklam, kullanım analizi veya çökme raporlama SDK'sı yoktur.",
+        "en": "No ads, usage analytics or crash-reporting SDKs."
+      }
+    },
+    {
+      "title": {
+        "tr": "Yalnızca kamera izni",
+        "en": "Camera permission only"
+      },
+      "text": {
+        "tr": "Konum, rehber, mikrofon veya galeri izni istenmez.",
+        "en": "No location, contacts, microphone or gallery permission."
+      }
+    }
+  ],
+  "screenshots": [],
+  "theme_color": "#14110F",
+  "style_vars": "color-scheme:dark;--bg:#14110F;--surface:#1D1814;--sunk:#262019;--ink:#F1E6D2;--muted:#BDB09B;--line:#3A3129;--line-strong:#54483C;--dot:rgba(241,230,210,.035);--accent:#FF6A1A;--link:#FF9A57;--link-hover:#FFB347;--btn:#FF6A1A;--btn-ink:#14110F;--shadow:0 16px 36px rgba(0,0,0,.4);--body:system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif;--radius:14px;",
+  "style_extra": ".film{background:#0A0807;border-radius:12px;padding:22px 14px;box-shadow:0 30px 60px rgba(0,0,0,.5);position:relative}.film::before,.film::after{content:\"\";position:absolute;left:14px;right:14px;height:8px;background:repeating-linear-gradient(90deg,#3A3129 0 12px,transparent 12px 24px);border-radius:2px}.film::before{top:7px}.film::after{bottom:7px}.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.frames span{aspect-ratio:3/4;border-radius:4px;background:#1D1814;border:1px solid #2A231D}.frames span.lit{background:radial-gradient(circle at 75% 25%,#FFB347,#FF6A1A 45%,#1D1814 85%)}.film small{display:block;margin-top:12px;font:12px/1 ui-monospace,\"SF Mono\",Menlo,monospace;color:#7A6E60;letter-spacing:.08em}@keyframes dev{0%,40%{opacity:.25}100%{opacity:1}}.frames span.lit{animation:dev 4s ease-in-out infinite alternate}@media(prefers-reduced-motion:reduce){.frames span.lit{animation:none}}",
+  "visual_html": "<div class=\"film\" aria-hidden=\"true\"><div class=\"frames\"><span></span><span></span><span></span><span></span><span></span><span class=\"lit\"></span></div><small>AFTERROLL 400 · 27</small></div>",
+  "under_lead_html": "",
+  "dark_hero_band": false
+}
