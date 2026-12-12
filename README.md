@@ -21,6 +21,7 @@ Adımlar:
 
 1. `content/<uygulama>.json` içindeki metni değiştir. Her metin `{"tr": "...", "en": "..."}` şeklindedir; ikisini birlikte güncelle.
    - `card`, `home_status`: ana sayfadaki kart.
+   - `line_color`: uygulama hattındaki renk; kartın üst şeridi de bu renkle çizilir. Renk koyu temada çok soluk kalıyorsa isteğe bağlı `card_accent` yaz (kart şeridi bunu kullanır, hat yine `line_color`ı kullanır).
    - `kicker`, `lead`, `status`, `features`, `privacy_facts`, `description`: uygulama sayfası.
    - `play_url`: Google Play'e çıkınca mağaza linkini yaz; sayfaya "Google Play'den indir" düğmesi ve ana sayfa kartına Play linki kendiliğinden eklenir. Yayında değilse `null` bırak.
    - `screenshots`: ekran görüntüsü yolları (en fazla 2 gösterilir), ör. `["img/ana.webp", "img/detay.webp"]`. Görselleri `<uygulama>/img/` klasörüne 540×960 WebP olarak koy. Liste boşsa sayfada uygulamaya özel çizim gösterilir.
