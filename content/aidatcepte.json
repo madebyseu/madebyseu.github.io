@@ -6,6 +6,7 @@
   "has_page": true,
   "link": "/aidatcepte/",
   "privacy": "/aidatcepte-privacy/",
+  "privacy_extra": ["delete-account.html", "en/delete-account.html"],
   "play_url": null,
   "card": {
     "tr": "Apartman aidatı, ödeme, gider ve kasa takibi. Sakinler apartman koduyla katılır, yalnızca kendi dairesini görür.",
