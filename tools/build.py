@@ -55,6 +55,21 @@ def visual(a):
     return a.get('visual_html', '')
 
 
+def faq_section(a):
+    """Optional "faq" list ({"q": .., "a": ..}) and "faq_note" in content/<slug>.json."""
+    if not a.get('faq'):
+        return ''
+    items = ''.join(f'<details class="faq-item"><summary>{t(q["q"])}</summary><p>{t(q["a"])}</p></details>' for q in a['faq'])
+    note = f'<p class="faq-note muted rv">{t(a["faq_note"])}</p>' if a.get('faq_note') else ''
+    return f'''
+<section class="wrap section" style="padding-top:0">
+  <div class="section-head rv"><h2>{T('Sık sorulanlar', 'Questions')}</h2></div>
+  <div class="faq rv">{items}</div>
+  {note}
+</section>
+'''
+
+
 def app_page(a):
     others = ''.join(f'<a href="{href(o)}"><img src="{logo(o)}" alt="" width="26" height="26">{o["name"]}</a>'
                      for o in APPS if o['slug'] != a['slug'] and o.get('link'))
@@ -130,7 +145,7 @@ def app_page(a):
     <div class="facts">{facts}</div>
   </div>
 </section>
-
+{faq_section(a)}
 <section class="wrap section" style="padding-top:0">
   <div class="section-head rv"><h2 style="font-size:24px">{T('Diğer SEU Studios uygulamaları', 'More from SEU Studios')}</h2></div>
   <div class="others rv">{others}</div>

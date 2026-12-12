@@ -31,3 +31,12 @@
   .privacy { grid-template-columns: minmax(0, 1fr); }
   .privacy .intro { position: static; }
 }
+/* Sık sorulanlar (isteğe bağlı "faq" alanı) */
+.faq { max-width: 760px; border-top: 1px solid var(--line); }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-item summary { cursor: pointer; padding: 16px 0; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; color: var(--muted); font-weight: 400; }
+.faq-item[open] summary::after { content: "–"; }
+.faq-item p { color: var(--muted); padding: 0 0 18px; max-width: 680px; }
+.faq-note { font-size: 14px; margin-top: 20px; max-width: 680px; }

@@ -26,6 +26,7 @@ Adımlar:
    - `play_url`: Google Play'e çıkınca mağaza linkini yaz; sayfaya "Google Play'den indir" düğmesi ve ana sayfa kartına Play linki kendiliğinden eklenir. Yayında değilse `null` bırak.
    - `screenshots`: ekran görüntüsü yolları (en fazla 2 gösterilir), ör. `["img/ana.webp", "img/detay.webp"]`. Görselleri `<uygulama>/img/` klasörüne 540×960 WebP olarak koy. Liste boşsa sayfada uygulamaya özel çizim gösterilir.
    - `privacy_facts`: gizlilik sayfasındaki maddelerin kısa özeti. Gizlilik politikası değişirse bunu da güncelle.
+   - `faq` (isteğe bağlı): `[{"q": {...}, "a": {...}}]` listesi; doluysa sayfada gizlilik bölümünden sonra "Sık sorulanlar" bölümü çıkar. Altına küçük bir not için `faq_note`.
 2. Sayfaları yeniden üret: `python3 tools/build.py` (yalnızca Python 3, kurulum gerekmez).
 3. Değişen `content/`, `<uygulama>/` ve `index.html` dosyalarını commit'le ve `main`'e gönder.
 
