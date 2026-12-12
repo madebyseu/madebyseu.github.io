@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Makas Gizlilik Politikası | SEU Studios</title>
-  <meta name="description" content="SEU Studios tarafından geliştirilen Makas: Berber Randevu Defteri Android uygulamasının gizlilik politikası: cihazda kalan randevu verileri, anonim Google Analytics (Firebase) kullanım istatistikleri, izinsiz rehber seçici, pano kontrolü, hatırlatıcılar ve JSON yedekleme.">
+  <meta name="description" content="SEU Studios tarafından geliştirilen Makas: Berber Randevu Defteri Android uygulamasının gizlilik politikası: cihazda kalan randevu verileri, kişiyi tanımlamayan Google Analytics (Firebase) kullanım istatistikleri, izinsiz rehber seçici, pano kontrolü, hatırlatıcılar ve JSON yedekleme.">
   <meta name="theme-color" content="#1E293B">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://madebyseu.github.io/makas-privacy/">
@@ -255,8 +255,8 @@
             <span class="ledger-value is-good">Yok</span>
           </li>
           <li>
-            <span class="ledger-label">Anonim kullanım istatistikleri<small>Uygulamayı iyileştirmek için Firebase (Google Analytics) üzerinden yalnızca anonim ekran/olay sayımı; müşteri verisi gönderilmez.</small></span>
-            <span class="ledger-value">Google Analytics</span>
+            <span class="ledger-label">Kullanım istatistikleri<small>Firebase (Google Analytics) ile hangi ekranların ve özelliklerin kullanıldığı sayılır; ad, telefon veya randevu bilgisi gönderilmez. Google Signals ve veri paylaşımı kapalı.</small></span>
+            <span class="ledger-value">2 ay</span>
           </li>
           <li>
             <span class="ledger-label">Rehber erişimi<small>Tüm rehber izni (<code>READ_CONTACTS</code>) istenmez; yalnızca seçtiğiniz tek kişi okunur.</small></span>
@@ -279,13 +279,17 @@
           <li><a href="#yayinci">Yayıncı ve İletişim</a></li>
           <li><a href="#cevrimdisi">Çevrimdışı Çalışma ve Reklamsız Yapı</a></li>
           <li><a href="#yerel-veriler">Cihazda Tutulan Veriler</a></li>
-          <li><a href="#analitik">Anonim Kullanım İstatistikleri (Google Analytics)</a></li>
+          <li><a href="#analitik">Kullanım İstatistikleri (Google Analytics)</a></li>
+          <li><a href="#yurtdisi">Sunucular ve Yurt Dışı Aktarım</a></li>
           <li><a href="#bildirim-alarm">Bildirim ve Alarm İzinleri</a></li>
           <li><a href="#rehber">Rehber Seçimi</a></li>
           <li><a href="#pano">Pano (Clipboard) Numara Önerisi</a></li>
           <li><a href="#paylasim-yedek">WhatsApp, Paylaşım ve Yedekleme</a></li>
+          <li><a href="#guvenlik">Veri Güvenliği</a></li>
           <li><a href="#cocuklar">Çocukların Gizliliği</a></li>
           <li><a href="#silme">Verilerin Saklanması ve Silinmesi</a></li>
+          <li><a href="#haklar">KVKK Kapsamındaki Haklarınız</a></li>
+          <li><a href="#barindirma">Bu Sayfanın Barındırılması</a></li>
           <li><a href="#degisiklikler">Politika Değişiklikleri</a></li>
         </ol>
       </nav>
@@ -293,13 +297,13 @@
       <div class="policy">
         <section id="yayinci">
           <h2><span class="sec-num">01</span> Yayıncı ve İletişim</h2>
-          <p><strong>Makas: Berber Randevu Defteri</strong> (<code>com.seustudios.makas</code>), <strong>SEU Studios</strong> tarafından geliştirilmiş ve yayımlanmıştır.</p>
+          <p><strong>Makas: Berber Randevu Defteri</strong> (<code>com.seustudios.makas</code>), <strong>SEU Studios</strong> tarafından geliştirilmiş ve yayımlanmıştır. SEU Studios, uygulamayı geliştiren ve yayımlayan bağımsız geliştiricinin (Madebyseu) kullandığı stüdyo adıdır; tescilli bir şirket veya ayrı bir tüzel kişilik değildir.</p>
           <p>Bu gizlilik politikası veya uygulama ile ilgili her türlü sorunuz için bizimle <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresinden iletişime geçebilirsiniz.</p>
         </section>
 
         <section id="cevrimdisi">
           <h2><span class="sec-num">02</span> Çevrimdışı Çalışma ve Reklamsız Yapı</h2>
-          <p>Makas'ın randevu defteri tamamen cihaz üzerinde, internet bağlantısı olmadan çalışır:</p>
+          <p>Makas'ın randevu defteri tamamen cihaz üzerinde, internet bağlantısı olmadan çalışır. Uygulamanın internete çıktığı tek durum, 4. bölümde anlatılan kullanım istatistiklerinin gönderilmesidir:</p>
           <ul>
             <li>Kullanıcı hesabı, oturum açma veya bulut senkronizasyonu yoktur.</li>
             <li>Uygulamada reklam gösterilmez; reklam kimliği (<code>AD_ID</code>), Privacy Sandbox reklam izinleri, reklam depolama ve kişiselleştirme sinyalleri manifest düzeyinde kapalıdır.</li>
@@ -319,19 +323,33 @@
         </section>
 
         <section id="analitik">
-          <h2><span class="sec-num">04</span> Anonim Kullanım İstatistikleri (Google Analytics for Firebase)</h2>
-          <p>Makas, hangi özelliklerin kullanıldığını anlayıp uygulamayı geliştirebilmek amacıyla yalnızca anonim kullanım istatistikleri için <strong>Google Analytics for Firebase</strong> (Google LLC) kullanır:</p>
+          <h2><span class="sec-num">04</span> Kullanım İstatistikleri (Google Analytics for Firebase)</h2>
+          <p>Kaç kişinin uygulamayı kullandığını ve hangi özelliklerin işe yaradığını görerek Makas'ı iyileştirebilmek için <strong>Google Analytics for Firebase</strong> (Google LLC) kullanılır. Bu veriler sizi adınızla veya telefon numaranızla tanımlamaz; SEU Studios bu verilerden kim olduğunuzu öğrenemez.</p>
+          <p><strong>Toplanan bilgiler:</strong></p>
           <ul>
-            <li><strong>Toplanan veriler:</strong> Anonim ekran görüntülenmeleri (kurulum, ana ekran, ayarlar), temel etkileşim olayları (ör. hızlı doldurma, boş saat paylaşımı, yedekleme tetiklenmesi — içerik olmadan), uygulama sürümü, cihaz modeli/Android sürümü ve Firebase uygulama örneği kimliği.</li>
-            <li><strong>Gönderilmeyen veriler:</strong> Müşteri adları, telefon numaraları, randevu tarih/saatleri, WhatsApp mesaj metinleri ve yedek içerikleri kesinlikle analitik servisine gönderilmez.</li>
-            <li><strong>Reklam ve takip kısıtlamaları:</strong> Reklam kimliği (<code>AD_ID</code>) toplama, reklam kişiselleştirme ve reklam depolama varsayılan olarak kapalıdır. Veriler aktarım sırasında şifrelenir (HTTPS/TLS) ve reklam amaçlı üçüncü taraflarla paylaşılmaz.</li>
-            <li><strong>İnternet izni:</strong> <code>INTERNET</code> ve <code>ACCESS_NETWORK_STATE</code> izinleri yalnızca bu anonim analitik verilerinin internet bağlantısı olduğunda iletilmesi için kullanılır; uygulama internet yokken tüm işlevleriyle çalışmaya devam eder.</li>
+            <li><strong>Açılan ekranlar ve oturumlar:</strong> kurulum, ana ekran ve ayarlar ekranlarının açılması, oturumun başlama zamanı ve süresi.</li>
+            <li><strong>Özellik kullanım olayları (içerik olmadan):</strong> kurulumun tamamlanması (seçilen tıraş süresi ve haftalık tatil günü olup olmadığı), boş saati tek dokunuşla doldurma, randevuyu ayrıntılarla kaydetme, mola açma/kapama, randevu silme ve geri alma, boş saatleri paylaşma, WhatsApp'ı açma, yedek gönderme, kaydetme ve geri yükleme. Ayrıntılı kayıtta yalnızca ad ve telefon alanının <em>dolu olup olmadığı</em> ve hatırlatmanın açık olup olmadığı (evet/hayır) gönderilir; adın veya numaranın kendisi gönderilmez.</li>
+            <li><strong>Uygulama ve cihaz bilgileri:</strong> uygulama sürümü, cihaz modeli, Android sürümü ve cihaz dili.</li>
+            <li><strong>Yaklaşık konum:</strong> Google'ın, cihazın IP adresinden çıkardığı ülke ve şehir düzeyindeki konum. IP adresinin kendisi Google Analytics'te saklanmaz; hassas (GPS) konum toplanmaz ve konum izni istenmez.</li>
+            <li><strong>Uygulama örneği kimliği:</strong> Firebase'in her kuruluma verdiği rastgele kimlik. Uygulamayı kaldırdığınızda veya verilerini temizlediğinizde yenilenir.</li>
           </ul>
-          <p>Google'ın veri işleme uygulamaları hakkında ayrıntılı bilgi için <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Gizlilik Politikası</a> sayfasını inceleyebilirsiniz.</p>
+          <p><strong>Gönderilmeyen bilgiler:</strong> Müşteri adları, telefon numaraları, randevu tarih ve saatleri, WhatsApp mesaj metinleri, pano içeriği ve yedek dosyalarının içeriği analitik servisine kesinlikle gönderilmez.</p>
+          <ul>
+            <li><strong>Reklam ve takip kısıtlamaları:</strong> Reklam kimliği (<code>AD_ID</code>) toplanmaz; reklam depolama ve reklam kişiselleştirme kapalıdır. Google Signals ve Google ürünleriyle veri paylaşımı ayarları kullanılmaz. Veriler reklam amacıyla kimseyle paylaşılmaz ve satılmaz.</li>
+            <li><strong>Saklama süresi:</strong> Olay düzeyindeki veriler Google Analytics'te <strong>2 ay</strong> sonra otomatik olarak silinir; yalnızca kimseyi tanımlamayan toplu sayılar (ör. "bu ay kaç kurulum yapıldı") raporlarda kalır.</li>
+            <li><strong>İnternet izni:</strong> <code>INTERNET</code> ve <code>ACCESS_NETWORK_STATE</code> izinleri yalnızca bu istatistiklerin, bağlantı olduğunda gönderilmesi için kullanılır. İnternet yokken uygulama tüm işlevleriyle çalışmaya devam eder; bekleyen istatistikler bağlantı geldiğinde gönderilir.</li>
+          </ul>
+          <p>Google'ın veri işleme uygulamaları için <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Gizlilik ve Güvenlik</a> ve <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Gizlilik Politikası</a> sayfalarına bakabilirsiniz.</p>
+        </section>
+
+        <section id="yurtdisi">
+          <h2><span class="sec-num">05</span> Sunucular ve Yurt Dışı Aktarım</h2>
+          <p>Randevu ve müşteri kayıtlarınız telefonunuzdan hiçbir sunucuya gönderilmez; bu nedenle yurt dışına da aktarılmaz.</p>
+          <p>4. bölümdeki kullanım istatistikleri ise Google'ın Amerika Birleşik Devletleri başta olmak üzere yurt dışındaki sunucularında, SEU Studios adına işlenir ve saklanır. Bu istatistikler müşteri bilgisi içermez.</p>
         </section>
 
         <section id="bildirim-alarm">
-          <h2><span class="sec-num">05</span> Bildirim ve Alarm İzinleri</h2>
+          <h2><span class="sec-num">06</span> Bildirim ve Alarm İzinleri</h2>
           <p>Makas, yalnızca cihaz içi randevu hatırlatıcılarını zamanında gösterebilmek için aşağıdaki Android izinlerini kullanır:</p>
           <ul>
             <li><code>POST_NOTIFICATIONS</code> (Android 13+): Yaklaşan randevular için cihazınızda hatırlatma bildirimi göstermek amacıyla.</li>
@@ -342,19 +360,19 @@
         </section>
 
         <section id="rehber">
-          <h2><span class="sec-num">06</span> Rehber Seçimi (<code>READ_CONTACTS</code> İzni Yok)</h2>
+          <h2><span class="sec-num">07</span> Rehber Seçimi (<code>READ_CONTACTS</code> İzni Yok)</h2>
           <p>Randevu detay penceresinde <strong>"Rehberden Seç"</strong> düğmesine dokunduğunuzda uygulama Android'in yerleşik kişi seçici arayüzünü (<code>ACTION_PICK</code>) açar.</p>
           <p>Makas tüm telefon rehberinizi okumak için <code>READ_CONTACTS</code> izni istemez. Yalnızca o an elle seçtiğiniz tek kişinin adı ve telefon numarası geçici sistem izniyle okunur ve siz kaydettiğinizde ilgili randevu kaydına cihaz içinde yazılır.</p>
         </section>
 
         <section id="pano">
-          <h2><span class="sec-num">07</span> Pano (Clipboard) Numara Önerisi</h2>
+          <h2><span class="sec-num">08</span> Pano (Clipboard) Numara Önerisi</h2>
           <p>Müşteri detay penceresini açtığınızda uygulama, arama geçmişinden kopyaladığınız bir numarayı hızlıca ekleyebilmeniz için yalnızca son 15 dakika içinde panoya kopyalanmış metni cihaz içinde kontrol eder.</p>
           <p>Pano içeriği yalnızca telefon numarası biçimine uyuyorsa size tek dokunuşluk bir öneri düğmesi olarak gösterilir; siz dokunmadıkça kaydedilmez, arka planda okunmaz ve hiçbir yere aktarılmaz.</p>
         </section>
 
         <section id="paylasim-yedek">
-          <h2><span class="sec-num">08</span> WhatsApp Yönlendirmesi, Paylaşım ve Yedekleme</h2>
+          <h2><span class="sec-num">09</span> WhatsApp Yönlendirmesi, Paylaşım ve Yedekleme</h2>
           <ul>
             <li><strong>WhatsApp'tan Yaz / Hatırlat:</strong> Yalnızca siz düğmeye bastığınızda, seçilen numara ve hazırlanan mesaj metni ile WhatsApp uygulamasına (<code>wa.me</code> bağlantısı üzerinden) yönlendirme yapılır. Mesajı gönderip göndermemek tamamen sizin kontrolünüzdedir.</li>
             <li><strong>Boş Saatleri Paylaş:</strong> Yalnızca siz düğmeye bastığınızda, o günün kalan boş saatleri metin olarak Android paylaşım menüsüne iletilir.</li>
@@ -363,22 +381,44 @@
           </ul>
         </section>
 
-        <section id="cocuklar">
-          <h2><span class="sec-num">09</span> Çocukların Gizliliği</h2>
-          <p>Makas, yetişkin berber ve kuaför esnafının günlük iş takibi için geliştirilmiş bir iş uygulamasıdır; 13 yaş altındaki çocuklara yönelik değildir ve 13 yaş altındaki çocuklardan bilerek herhangi bir kişisel veri toplamaz.</p>
-        </section>
-
-        <section id="silme">
-          <h2><span class="sec-num">10</span> Verilerin Saklanması ve Silinmesi</h2>
-          <p>Tüm veriler cihazınızda tutulduğu için silme kontrolü tamamen sizdedir:</p>
+        <section id="guvenlik">
+          <h2><span class="sec-num">10</span> Veri Güvenliği</h2>
           <ul>
-            <li>Tek bir randevuyu saat kutucuğundan veya detay penceresindeki <strong>"Randevuyu Sil (Boş Yap)"</strong> düğmesinden anında silebilirsiniz.</li>
-            <li>Tüm uygulama verilerini kalıcı olarak temizlemek için Android <strong>Ayarlar → Uygulamalar → Makas → Depolama → Verileri temizle</strong> yolunu kullanabilir veya uygulamayı cihazınızdan kaldırabilirsiniz.</li>
+            <li>Randevu kayıtları telefonunuzun uygulamaya özel alanında durur; diğer uygulamalar bu alana erişemez.</li>
+            <li>Kullanım istatistikleri telefonunuzdan Google'a HTTPS (TLS) ile şifrelenerek gönderilir.</li>
+            <li>Yedek (<code>.json</code>) dosyası şifrelenmez ve müşteri adları ile telefon numaralarını içerir. Bu dosyayı yalnızca kendinize veya güvendiğiniz bir yere gönderin.</li>
+            <li>Hiçbir yazılım veya saklama yöntemi mutlak güvenlik garantisi veremez; telefonunuzu ekran kilidiyle korumanızı öneririz.</li>
           </ul>
         </section>
 
+        <section id="cocuklar">
+          <h2><span class="sec-num">11</span> Çocukların Gizliliği</h2>
+          <p>Makas, yetişkin berber ve kuaför esnafının günlük iş takibi için geliştirilmiş bir iş uygulamasıdır; 13 yaş altındaki çocuklara yönelik değildir ve 13 yaş altındaki çocuklardan bilerek herhangi bir kişisel veri toplamaz. 13 yaşından küçük birinin uygulamayı kullandığını düşünüyorsanız <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine yazabilirsiniz.</p>
+        </section>
+
+        <section id="silme">
+          <h2><span class="sec-num">12</span> Verilerin Saklanması ve Silinmesi</h2>
+          <p>Tüm veriler cihazınızda tutulduğu için silme kontrolü tamamen sizdedir:</p>
+          <ul>
+            <li>Tek bir randevuyu saat kutucuğundan veya detay penceresindeki <strong>"Randevuyu Sil (Boş Yap)"</strong> düğmesinden anında silebilirsiniz.</li>
+            <li>Tüm uygulama verilerini kalıcı olarak temizlemek için Android <strong>Ayarlar → Uygulamalar → Makas → Depolama → Verileri temizle</strong> yolunu kullanabilir veya uygulamayı cihazınızdan kaldırabilirsiniz. Bu işlem uygulama örneği kimliğini de yeniler.</li>
+            <li>Google Analytics'teki kullanım istatistikleri 2 ay sonra kendiliğinden silinir. Daha erken silinmesini isterseniz <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine <em>"Makas veri silme"</em> konusuyla yazabilirsiniz. Uygulamada hesap olmadığı için bu verileri size bağlayabilmemiz sınırlıdır; talebiniz en geç 30 gün içinde ücretsiz olarak yanıtlanır.</li>
+          </ul>
+        </section>
+
+        <section id="haklar">
+          <h2><span class="sec-num">13</span> KVKK Kapsamındaki Haklarınız</h2>
+          <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesinde sayılan haklarınızı (verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme ve itiraz etme dahil) kullanmak için <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine yazabilirsiniz.</p>
+          <p>Müşterilerinizin adını ve telefon numarasını Makas'a kaydettiğinizde bu bilgiler yalnızca sizin telefonunuzda durur ve onları siz yönetirsiniz; SEU Studios bu kayıtları görmez.</p>
+        </section>
+
+        <section id="barindirma">
+          <h2><span class="sec-num">14</span> Bu Sayfanın Barındırılması</h2>
+          <p>Bu sayfa GitHub Pages üzerinde barındırılır. GitHub, sayfaya erişimle ilgili teknik verileri (örneğin IP adresi) kendi gizlilik politikası kapsamında işleyebilir. Bu sayfada çerez, analitik, reklam veya JavaScript kullanılmaz.</p>
+        </section>
+
         <section id="degisiklikler">
-          <h2><span class="sec-num">11</span> Politika Değişiklikleri</h2>
+          <h2><span class="sec-num">15</span> Politika Değişiklikleri</h2>
           <p>Uygulamaya yeni özellikler eklendiğinde veya yasal gereksinimler değiştiğinde bu gizlilik politikası güncellenebilir. Güncel sürüm her zaman bu sayfada, en üstteki "Son güncelleme" tarihi yenilenerek yayımlanır.</p>
         </section>
       </div>
