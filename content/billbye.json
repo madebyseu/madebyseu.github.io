@@ -22,12 +22,12 @@
     "en": "Subscriptions and instalments"
   },
   "description": {
-    "tr": "Billbye: abonelik ve taksitlerinizi takip eder, yenilenmeden önce haber verir. Hesap yok, veriler telefonda kalır.",
-    "en": "Billbye: tracks your subscriptions and instalments and warns you before renewals. No account; data stays on the phone."
+    "tr": "Billbye: aboneliklerin ve taksitlerin tek yerde. Yenilenmeden önce hatırlatır, taksitlerin hangi ay bittiğini gösterir. Hesap yok, banka şifresi yok, reklam yok.",
+    "en": "Billbye: your subscriptions and instalments in one place. Reminds you before a renewal and shows when each instalment ends. No account, no bank login, no ads."
   },
   "lead": {
-    "tr": "Unuttuğunuz abonelik kartınızdan çekilmeden haber alın. Taksitlerin ne zaman biteceğini, ayda toplam ne ödediğinizi tek ekranda görün.",
-    "en": "Hear about a forgotten subscription before it hits your card. See when instalments end and what you pay each month on one screen."
+    "tr": "Ödemeni faturalanmadan önce yakala, taksitlerin ne zaman bittiğini gör. Banka şifresi vermeden.",
+    "en": "Catch a payment before it is billed and see when your instalments end. Without giving away a bank password."
   },
   "status": {
     "tr": "Şu an kapalı testte",
@@ -36,32 +36,52 @@
   "features": [
     {
       "title": {
-        "tr": "Yenilenmeden önce uyarı",
-        "en": "A heads-up before renewal"
+        "tr": "Nefes Takvimi",
+        "en": "Breathing calendar"
       },
       "text": {
-        "tr": "Her abonelik için kaç gün önce haber almak istediğinizi seçin.",
-        "en": "Choose how many days ahead you want to hear about each subscription."
+        "tr": "Bu ayın sabit ödemesi, abonelik ve taksit ayrı ayrı. Önümüzdeki 12 ayda hangi taksitin ne zaman bittiğini ve ne kadar nefes açıldığını görürsün; yıllık ödemelerin hangi aya düştüğü de işaretli.",
+        "en": "This month's fixed payments, subscriptions and instalments apart. See which instalment ends when over the next 12 months and how much room it frees up; yearly payments are marked too."
       }
     },
     {
       "title": {
-        "tr": "Taksit bitiş tarihi",
-        "en": "When instalments end"
+        "tr": "Karar Kartı",
+        "en": "Decision Card"
       },
       "text": {
-        "tr": "Kaçıncı taksitte olduğunuzu ve son ödemenin ne zaman olduğunu görün.",
-        "en": "See which instalment you are on and when the last payment is."
+        "tr": "Yenilemeden önce haber verir; kaç gün önce olacağını her abonelik için sen seçersin. Sağa kaydır, devam etsin; sola kaydır, kapatacağım. Kaydırmak istemezsen düğmesi var.",
+        "en": "A reminder before each renewal; you choose how many days ahead for every subscription. Swipe right to keep it, left if you'll cancel it; there are buttons if you'd rather not swipe."
       }
     },
     {
       "title": {
-        "tr": "Aylık toplam",
-        "en": "Monthly total"
+        "tr": "Taksit takibi",
+        "en": "Instalments"
       },
       "text": {
-        "tr": "Bu ay ödeyeceklerinizin toplamı tek bakışta.",
-        "en": "What you pay this month, at a glance."
+        "tr": "Kredi kartı, operatör faturası, kredi ve diğer taksitler. Ekstrendeki aylık tutarı ve taksit sayısını yaz, son ayı hemen gör. Birkaç taksit ödediysen planın ortasından başla.",
+        "en": "Credit card, phone bill, loan and other instalments. Type the monthly amount from your statement and the number of instalments, and see the last month at once. Already paid some? Start in the middle."
+      }
+    },
+    {
+      "title": {
+        "tr": "Ücretsiz deneme hatırlatıcı",
+        "en": "Free trial reminder"
+      },
+      "text": {
+        "tr": "Deneme bitmeden 3 gün ve 1 gün önce haber verir. Kullanmayacaksan ücret çıkmadan kapatırsın.",
+        "en": "A reminder 3 days and 1 day before a trial ends, so you can close it before it charges you."
+      }
+    },
+    {
+      "title": {
+        "tr": "Kasa",
+        "en": "Vault"
+      },
+      "text": {
+        "tr": "Kapattığın bir abonelik, her yenileme gününde ödemediğin tutarı Kasa'ya ekler. Şimdiye kadar ne kadarının cebinde kaldığını görürsün.",
+        "en": "Each renewal day of a subscription you cancelled adds what you didn't pay to the Vault. See how much has stayed in your pocket so far."
       }
     }
   ],
@@ -92,7 +112,7 @@
         "en": "Data on device"
       },
       "text": {
-        "tr": "Abonelikleriniz ve taksitleriniz telefonunuzda saklanır.",
+        "tr": "Aboneliklerin ve taksitlerin telefonunda saklanır.",
         "en": "Your subscriptions and instalments are stored on your phone."
       }
     },
@@ -102,17 +122,17 @@
         "en": "Statistics only with consent"
       },
       "text": {
-        "tr": "Varsayılan kapalı. İzin verirseniz yalnızca kullanım sayıları gider; tutar ve ad gitmez.",
+        "tr": "Varsayılan kapalı. İzin verirsen yalnızca kullanım sayıları gider; tutar ve ad gitmez.",
         "en": "Off by default. With consent only usage counts are sent, never amounts or names."
       }
     },
     {
       "title": {
-        "tr": "Yedek sizin elinizde",
+        "tr": "Yedek senin elinde",
         "en": "Your backup stays yours"
       },
       "text": {
-        "tr": "Yedek dosyasını siz kaydedersiniz; Billbye onu hiçbir yere göndermez.",
+        "tr": "Yedek dosyasını sen kaydedersin; Billbye onu hiçbir yere göndermez.",
         "en": "You save the backup file yourself; Billbye never sends it anywhere."
       }
     }
@@ -120,8 +140,84 @@
   "screenshots": [],
   "theme_color": "#F3EEE3",
   "style_vars": "--bg:#F3EEE3;--surface:#FBF8F1;--sunk:#EAE3D4;--ink:#1E1C18;--muted:#5B5449;--line:#DDD4C2;--line-strong:#C9BEA8;--dot:rgba(30,28,24,.05);--accent:#5A3F8F;--link:#5A3F8F;--link-hover:#3F2B66;--btn:#1E1C18;--btn-ink:#FBF8F1;--shadow:0 12px 30px rgba(30,28,24,.06);--display:Newsreader,Georgia,serif;--display-weight:600;--radius:18px;",
-  "style_extra": ".sheet{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px 30px;box-shadow:0 30px 60px rgba(30,28,24,.12)}.sheet .ln{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px dashed var(--line-strong);font-size:17px}.sheet .ln:last-of-type{border:0}.sheet .tot{font-family:Newsreader,Georgia,serif;font-size:44px;font-weight:600;letter-spacing:-.02em}.stamp{position:absolute;right:10px;top:-40px;width:132px;height:132px;border-radius:50%;border:3px solid #5A3F8F;display:grid;place-items:center;transform:rotate(-12deg);background:color-mix(in srgb,var(--surface) 90%,transparent);color:#5A3F8F;font:600 24px/1 Newsreader,Georgia,serif;text-align:center}.stamp::before{content:\"\";position:absolute;inset:7px;border-radius:50%;border:1.5px solid #5A3F8F}",
-  "visual_html": "<div class=\"sheet\" aria-hidden=\"true\"><div class=\"stamp\"><span class=\"tr\">Cihazda<br>kalır</span><span class=\"en\">Stays on<br>device</span></div><small class=\"muted\"><span class=\"tr\">Bu ay</span><span class=\"en\">This month</span></small><div class=\"tot\">₺1.248</div><div class=\"ln\"><span><span class=\"tr\">Müzik aboneliği</span><span class=\"en\">Music subscription</span></span><b style=\"color:#5A3F8F\"><span class=\"tr\">2 gün</span><span class=\"en\">2 days</span></b></div><div class=\"ln\"><span><span class=\"tr\">Dizi platformu</span><span class=\"en\">Streaming service</span></span><span class=\"muted\"><span class=\"tr\">12 gün</span><span class=\"en\">12 days</span></span></div><div class=\"ln\"><span><span class=\"tr\">Telefon taksiti</span><span class=\"en\">Phone instalment</span></span><span class=\"muted\">8 / 12</span></div><small class=\"muted\"><span class=\"tr\">Örnek ekran</span><span class=\"en\">Sample screen</span></small></div>",
-  "under_lead_html": "",
-  "dark_hero_band": false
+  "style_extra": ".sheet{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px 30px;box-shadow:0 30px 60px rgba(30,28,24,.12)}.sheet .ln{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px dashed var(--line-strong);font-size:17px}.sheet .ln:last-of-type{border:0}.sheet .tot{font-family:Newsreader,Georgia,serif;font-size:44px;font-weight:600;letter-spacing:-.02em}.stamp{position:absolute;right:10px;top:-40px;width:132px;height:132px;border-radius:50%;border:3px solid #5A3F8F;display:grid;place-items:center;transform:rotate(-12deg);background:color-mix(in srgb,var(--surface) 90%,transparent);color:#5A3F8F;font:600 24px/1 Newsreader,Georgia,serif;text-align:center}.stamp::before{content:\"\";position:absolute;inset:7px;border-radius:50%;border:1.5px solid #5A3F8F}.bb-body{max-width:560px;font-size:16px}.bb-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.bb-badges .badge{align-self:auto}@media(max-width:480px){.stamp{width:108px;height:108px;top:-50px;right:2px;font-size:19px}}",
+  "visual_html": "<div class=\"sheet\" aria-hidden=\"true\"><div class=\"stamp\"><span class=\"tr\">Cihazda<br>kalır</span><span class=\"en\">Stays on<br>device</span></div><small class=\"muted\"><span class=\"tr\">Bu ay sabit ödemen</span><span class=\"en\">Fixed payments this month</span></small><div class=\"tot\">7.840 TL</div><div class=\"ln\"><span><span class=\"tr\">Müzik aboneliği</span><span class=\"en\">Music subscription</span></span><b style=\"color:#5A3F8F\"><span class=\"tr\">2 gün</span><span class=\"en\">2 days</span></b></div><div class=\"ln\"><span><span class=\"tr\">Dizi platformu</span><span class=\"en\">Streaming service</span></span><span class=\"muted\"><span class=\"tr\">12 gün</span><span class=\"en\">12 days</span></span></div><div class=\"ln\"><span><span class=\"tr\">Telefon taksiti</span><span class=\"en\">Phone instalment</span></span><span class=\"muted\">10 / 12</span></div><small class=\"muted\"><span class=\"tr\">Örnek ekran; tutarlar örnektir.</span><span class=\"en\">Sample screen; amounts are examples.</span></small></div>",
+  "under_lead_html": "<p class=\"bb-body muted\"><span class=\"tr\">Aboneliklerin ve taksitlerin aynı yerde. Billbye yenilemeden önce haber verir, bu ay ne kadar sabit ödemen olduğunu ve hangi ay rahatlayacağını gösterir.</span><span class=\"en\">Your subscriptions and instalments in one place. Billbye reminds you before a renewal and shows what your fixed payments are this month, and which month gets lighter.</span></p><div class=\"bb-badges\"><span class=\"badge\"><i></i><span class=\"tr\">Hesap yok</span><span class=\"en\">No account</span></span><span class=\"badge\"><i></i><span class=\"tr\">Banka şifresi yok</span><span class=\"en\">No bank login</span></span><span class=\"badge\"><i></i><span class=\"tr\">Reklam yok</span><span class=\"en\">No ads</span></span></div>",
+  "dark_hero_band": false,
+  "faq": [
+    {
+      "q": {
+        "tr": "Billbye aboneliğimi benim yerime iptal eder mi?",
+        "en": "Does Billbye cancel subscriptions for me?"
+      },
+      "a": {
+        "tr": "Hayır. Billbye iptal gününü hatırlatır; iptali servisin kendi sitesinden ya da uygulamasından sen yaparsın. Sonra \"İptal ettim\" dersin ve kart \"Kapandı\" diye mühürlenir.",
+        "en": "No. Billbye reminds you when to cancel; you cancel on the service's own website or app. Then you tap \"I cancelled it\" and the card gets a \"Closed\" stamp."
+      }
+    },
+    {
+      "q": {
+        "tr": "Banka hesabıma ya da kartıma bağlanıyor mu?",
+        "en": "Does it connect to my bank or card?"
+      },
+      "a": {
+        "tr": "Hayır. Banka bağlantısı, kart numarası, SMS ya da e-posta okuma yok. Tutarı ve günü sen yazarsın.",
+        "en": "No. There is no bank connection, no card number, and it never reads messages or e-mail. You type the amount and the day."
+      }
+    },
+    {
+      "q": {
+        "tr": "Kayıtlarım nerede duruyor?",
+        "en": "Where are my records kept?"
+      },
+      "a": {
+        "tr": "Telefonunda. Hesap açmadığın için bizde bir kopyası yok. Telefonunun Android yedeklemesi açıksa kayıtların o yedeğe de girebilir.",
+        "en": "On your phone. You don't open an account, so we have no copy. If Android backup is on, your records may also be part of your phone's backup."
+      }
+    },
+    {
+      "q": {
+        "tr": "İnternet kullanıyor mu?",
+        "en": "Does it use the internet?"
+      },
+      "a": {
+        "tr": "Yalnızca sen izin verirsen, tutar ve ad içermeyen kullanım istatistiği göndermek için. Bu ayar varsayılan olarak kapalı ve Ayarlar'dan istediğin zaman değiştirilir.",
+        "en": "Only if you allow it, to send usage statistics without amounts or names. It is off by default and you can change it any time in Settings."
+      }
+    },
+    {
+      "q": {
+        "tr": "Ücretli mi?",
+        "en": "Does it cost anything?"
+      },
+      "a": {
+        "tr": "Şu an bütün özellikler ücretsiz. Reklam yok, abonelik yok.",
+        "en": "Right now every feature is free. No ads, no subscription."
+      }
+    },
+    {
+      "q": {
+        "tr": "iPhone'da var mı?",
+        "en": "Is it on iPhone?"
+      },
+      "a": {
+        "tr": "Şimdilik yalnızca Android'de.",
+        "en": "For now it's Android only."
+      }
+    },
+    {
+      "q": {
+        "tr": "Hangi servisler hazır?",
+        "en": "Which services are listed?"
+      },
+      "a": {
+        "tr": "Türkiye'de ve dünyada sık kullanılan 31 servis listede hazır; spor salonu, mobil hat ve ev interneti için şablon da var. Listede olmayanı kendi adıyla eklersin.",
+        "en": "31 services widely used in Türkiye and worldwide are ready in the list, plus templates for a gym, a mobile line and home internet. Anything else you add by name."
+      }
+    }
+  ],
+  "faq_note": {
+    "tr": "Billbye finansal tavsiye vermez; hatırlatmalar bilgi amaçlıdır, esas olan banka ekstrendir.",
+    "en": "Billbye gives no financial advice; reminders are for information and your bank statement is what counts."
+  }
 }
