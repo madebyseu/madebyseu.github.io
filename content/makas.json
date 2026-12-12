@@ -17,6 +17,7 @@
   },
   "name_style": "font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 800",
   "line_color": "#1E293B",
+  "card_accent": "#1E8E3E",
   "kicker": {
     "tr": "Berber Randevu Defteri",
     "en": "Barber appointment book"

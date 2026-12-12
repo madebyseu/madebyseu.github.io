@@ -170,8 +170,9 @@ def home_cards():
         bits = []
         if i % 2:
             bits.append('--d:.05s')
-        if not soon and a.get('line_color'):
-            bits.append(f'--app:{a["line_color"]}')  # thin top stripe in the app's own colour
+        accent = a.get('card_accent') or a.get('line_color')  # card_accent: optional override when line_color is too dark/light for a card
+        if not soon and accent:
+            bits.append(f'--app:{accent}')  # thin top stripe in the app's own colour
         delay = f' style="{";".join(bits)}"' if bits else ''
         out.append(f'''
       <article id="{a['slug']}" class="card app{' soon' if soon else ''} rv"{delay}>
