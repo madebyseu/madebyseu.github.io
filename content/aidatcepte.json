@@ -12,8 +12,8 @@
     "en": "Building dues, payments, expenses and cash box. Residents join with a code and see only their own flat."
   },
   "home_status": {
-    "tr": "Android ve web",
-    "en": "Android and web"
+    "tr": "Kapalı test",
+    "en": "Closed testing"
   },
   "name_style": "font-family: 'Atkinson Hyperlegible Next', var(--body)",
   "line_color": "#0F766E",
@@ -30,8 +30,8 @@
     "en": "The manager keeps dues, payments and expenses in one place. Residents join with a 6-digit building code and see only their own flat."
   },
   "status": {
-    "tr": "Android uygulaması ve Web Sakin Portalı",
-    "en": "Android app and web resident portal"
+    "tr": "Şu an kapalı testte",
+    "en": "Currently in closed testing"
   },
   "features": [
     {

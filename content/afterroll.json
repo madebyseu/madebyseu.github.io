@@ -12,8 +12,8 @@
     "en": "A disposable camera for events. Everyone shoots to one roll; photos stay hidden until it opens."
   },
   "home_status": {
-    "tr": "Android",
-    "en": "Android"
+    "tr": "Kapalı test",
+    "en": "Closed testing"
   },
   "name_style": "font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 800",
   "line_color": "#FF6A1A",
@@ -30,8 +30,8 @@
     "en": "One person opens a room, the others join with an invite code. Everyone shoots a few frames to the same roll; nobody sees them until the roll opens, not even the host."
   },
   "status": {
-    "tr": "Android uygulaması",
-    "en": "Android app"
+    "tr": "Şu an kapalı testte",
+    "en": "Currently in closed testing"
   },
   "features": [
     {
