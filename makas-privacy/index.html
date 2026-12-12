@@ -8,6 +8,9 @@
   <meta name="theme-color" content="#1E293B">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://seustudios.com/makas-privacy/">
+  <link rel="alternate" hreflang="tr" href="https://seustudios.com/makas-privacy/">
+  <link rel="alternate" hreflang="en" href="https://seustudios.com/makas-privacy/en/">
+  <link rel="alternate" hreflang="x-default" href="https://seustudios.com/makas-privacy/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%231E293B'/%3E%3Ccircle cx='16' cy='11' r='3.5' fill='%231E8E3E' stroke='%23FFFFFF' stroke-width='1.5'/%3E%3Ccircle cx='25' cy='29' r='3.2' fill='%23D93025' stroke='%23FFFFFF' stroke-width='1.5'/%3E%3Cpath d='M27 8L19 21l-5 8m17-16L19 21l-9 3' stroke='%23FFFFFF' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
   <style>
     :root {
@@ -96,6 +99,12 @@
     .crumbs a { color: #CBD5E1; font-weight: 500; }
     .crumbs a:hover { color: #FFFFFF; opacity: 1; }
     .crumbs [aria-current] { color: #FFFFFF; font-weight: 600; }
+    .topline { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; margin: 0 0 1.1rem; }
+    .topline .crumbs { margin: 0; }
+    .lang-switch { display: inline-flex; gap: 0.25rem; padding: 3px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); }
+    .lang-switch a { min-width: 2.75rem; padding: 0.5rem 0.7rem; border-radius: 999px; color: #E2E8F0; font-size: 0.8125rem; font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; }
+    .lang-switch a:hover { background: rgba(255, 255, 255, 0.14); opacity: 1; }
+    .lang-switch a[aria-current] { background: #FFFFFF; color: #1E293B; }
 
     .hero-band { padding: 2.75rem 0 2.25rem; }
     .eyebrow {
@@ -229,11 +238,17 @@
   <main id="icerik" tabindex="-1">
     <div class="hero-band masthead">
       <div class="container">
-        <nav class="crumbs" aria-label="Sayfa yolu">
-          <a href="/">SEU Studios</a><span aria-hidden="true">/</span>
-          <a href="/makas/">Makas</a><span aria-hidden="true">/</span>
-          <span aria-current="page">Gizlilik Politikası</span>
-        </nav>
+        <div class="topline">
+          <nav class="crumbs" aria-label="Sayfa yolu">
+            <a href="/">SEU Studios</a><span aria-hidden="true">/</span>
+            <a href="/makas/">Makas</a><span aria-hidden="true">/</span>
+            <span aria-current="page">Gizlilik Politikası</span>
+          </nav>
+          <div class="lang-switch" role="group" aria-label="Dil seçimi">
+            <a href="/makas-privacy/" hreflang="tr" lang="tr" aria-current="page">TR</a>
+            <a href="/makas-privacy/en/" hreflang="en" lang="en" aria-label="English">EN</a>
+          </div>
+        </div>
         <p class="eyebrow">
           <span class="eyebrow-dots" aria-hidden="true"><span class="dot-g"></span><span class="dot-r"></span></span>
           Android uygulaması · Makas: Berber Randevu Defteri
@@ -369,7 +384,7 @@
         </section>
 
         <section id="rehber">
-          <h2><span class="sec-num">07</span> Rehber Seçimi (<code>READ_CONTACTS</code> İzni Yok)</h2>
+          <h2><span class="sec-num">07</span> <span>Rehber Seçimi (<code>READ_CONTACTS</code> İzni Yok)</span></h2>
           <p>Randevu detay penceresinde <strong>"Rehberden Seç"</strong> düğmesine dokunduğunuzda uygulama Android'in yerleşik kişi seçici arayüzünü (<code>ACTION_PICK</code>) açar.</p>
           <p>Makas tüm telefon rehberinizi okumak için <code>READ_CONTACTS</code> izni istemez. Yalnızca o an elle seçtiğiniz tek kişinin adı ve telefon numarası geçici sistem izniyle okunur ve siz kaydettiğinizde ilgili randevu kaydına cihaz içinde yazılır.</p>
         </section>
