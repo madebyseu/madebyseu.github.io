@@ -105,6 +105,16 @@
         "tr": "Varsayılan kapalı. İzin verirseniz yalnızca kullanım sayıları gider; tutar ve ad gitmez.",
         "en": "Off by default. With consent only usage counts are sent, never amounts or names."
       }
+    },
+    {
+      "title": {
+        "tr": "Yedek sizin elinizde",
+        "en": "Your backup stays yours"
+      },
+      "text": {
+        "tr": "Yedek dosyasını siz kaydedersiniz; Billbye onu hiçbir yere göndermez.",
+        "en": "You save the backup file yourself; Billbye never sends it anywhere."
+      }
     }
   ],
   "screenshots": [],
