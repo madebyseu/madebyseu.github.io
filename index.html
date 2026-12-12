@@ -30,7 +30,7 @@
       --shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
     }
   }
-  .hero { padding-block: 80px 28px; display: flex; flex-direction: column; gap: 22px; }
+  .hero { padding-block: 56px 28px; display: flex; flex-direction: column; gap: 22px; }
   .hero h1 { font-size: clamp(40px, 6.6vw, 76px); line-height: 1.0; letter-spacing: -0.04em; max-width: 920px; }
   .hero h1 em { font-style: normal; color: var(--accent); }
   .hero .lead { font-size: clamp(17px, 1.6vw, 20px); color: var(--muted); max-width: 640px; }
@@ -38,7 +38,7 @@
   .stats b { color: var(--ink); font-weight: 600; }
 
   /* The studio line: every app is a stop on one line. */
-  .line { position: relative; padding-block: 36px 64px; }
+  .line { position: relative; padding-block: 36px 40px; }
   .line-track { position: absolute; left: 24px; right: 24px; top: 73px; height: 6px; border-radius: 3px; display: grid; grid-template-columns: repeat(var(--n, 8), minmax(0, 1fr)); gap: 6px; }
   .line-track span { border-radius: 3px; background: var(--c); }
   .line-track::after { content: ""; position: absolute; top: -3px; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); border: 3px solid var(--ink); animation: ride 14s linear infinite; }
@@ -66,7 +66,7 @@
   .app p { color: var(--muted); font-size: 15px; }
   .app .links { display: flex; gap: 18px; font-size: 15px; margin-top: 6px; flex-wrap: wrap; }
   .app .links a.main::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
-  .app .links a:not(.main) { position: relative; z-index: 1; }
+  .app .links a:not(.main) { position: relative; z-index: 1; padding-block: 10px; margin-block: -10px; } /* 44px touch target, layout unchanged */
   .app.soon { background: transparent; border-style: dashed; box-shadow: none; }
   @media (max-width: 760px) { .apps { grid-template-columns: minmax(0, 1fr); } }
 
