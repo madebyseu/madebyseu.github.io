@@ -84,6 +84,8 @@ html:not(.en) .en, html.en .tr { display: none !important; }
 /* Footer */
 .foot { border-top: 1px solid var(--line); }
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 24px; font-size: 14px; color: var(--muted); }
+/* Alt bilgi bağlantıları: 44px dokunma alanı, satır yüksekliği değişmez */
+.foot a { display: inline-block; padding-block: 12px; margin-block: -12px; }
 
 /* Gentle reveal on scroll; off without JavaScript and for reduced motion. */
 .js .rv { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0s); }
