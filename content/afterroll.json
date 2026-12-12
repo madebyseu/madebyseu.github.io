@@ -6,6 +6,7 @@
   "has_page": true,
   "link": "/afterroll/",
   "privacy": "/afterroll-privacy/",
+  "privacy_extra": ["kosullar/", "en/terms/"],
   "play_url": null,
   "card": {
     "tr": "Etkinlikler için tek kullanımlık kamera. Herkes aynı rulo filme çeker, kareler açılış saatine kadar gizli kalır.",
