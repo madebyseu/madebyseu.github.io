@@ -29,6 +29,8 @@ Adımlar:
 2. Sayfaları yeniden üret: `python3 tools/build.py` (yalnızca Python 3, kurulum gerekmez).
 3. Değişen `content/`, `<uygulama>/` ve `index.html` dosyalarını commit'le ve `main`'e gönder.
 
+`sitemap.xml` da `build.py` ile üretilir (ana sayfa, uygulama sayfaları, gizlilik sayfaları TR+EN). Gizlilik reposunda ayrıca bir sayfa varsa (örn. kullanım şartları) adresini `content/<uygulama>.json` içindeki `privacy_extra` listesine ekle. `robots.txt` elle yazılmış sabit bir dosyadır.
+
 `<uygulama>/index.html` ve ana sayfadaki `BUILD` işaretleri arasındaki bölümler **elle düzenlenmez**; `tools/build.py` onları her seferinde baştan yazar.
 
 ## Yeni uygulama eklemek
