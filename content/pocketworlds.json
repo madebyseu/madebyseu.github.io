@@ -1,0 +1,21 @@
+{
+  "_note": "Pocket Worlds henüz yayında değil; ana sayfada \"yapım aşamasında\" kartı.",
+  "order": 8,
+  "slug": "pocketworlds",
+  "name": "Pocket Worlds",
+  "has_page": false,
+  "in_development": true,
+  "link": null,
+  "privacy": null,
+  "play_url": null,
+  "card": {
+    "tr": "Köyden şehre büyüyen, sakin bir yaşam simülasyonu.",
+    "en": "A cozy life sim where a village grows into a city."
+  },
+  "home_status": {
+    "tr": "Yapım aşamasında",
+    "en": "In development"
+  },
+  "name_style": "",
+  "line_color": "#7E9C4F"
+}

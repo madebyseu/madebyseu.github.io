@@ -1,0 +1,117 @@
+{
+  "_note": "Bu dosya AidatCepte sayfasının ve ana sayfadaki kartının içeriğidir. Düzenledikten sonra: python3 tools/build.py",
+  "order": 2,
+  "slug": "aidatcepte",
+  "name": "AidatCepte",
+  "has_page": true,
+  "link": "/aidatcepte/",
+  "privacy": "/aidatcepte-privacy/",
+  "play_url": null,
+  "card": {
+    "tr": "Apartman aidatı, ödeme, gider ve kasa takibi. Sakinler apartman koduyla katılır, yalnızca kendi dairesini görür.",
+    "en": "Building dues, payments, expenses and cash box. Residents join with a code and see only their own flat."
+  },
+  "home_status": {
+    "tr": "Android ve web",
+    "en": "Android and web"
+  },
+  "name_style": "font-family: 'Atkinson Hyperlegible Next', var(--body)",
+  "line_color": "#0F766E",
+  "kicker": {
+    "tr": "Apartman aidat ve kasa takibi",
+    "en": "Building dues and cash box"
+  },
+  "description": {
+    "tr": "AidatCepte: apartman yöneticileri için aidat, ödeme, gider ve kasa takibi. Sakinler yalnızca kendi dairesini görür.",
+    "en": "AidatCepte: dues, payments, expenses and cash box for building managers. Residents see only their own flat."
+  },
+  "lead": {
+    "tr": "Yönetici aidatı, ödemeleri ve giderleri tek yerden tutar. Sakinler 6 haneli apartman koduyla katılır ve yalnızca kendi dairesinin durumunu görür.",
+    "en": "The manager keeps dues, payments and expenses in one place. Residents join with a 6-digit building code and see only their own flat."
+  },
+  "status": {
+    "tr": "Android uygulaması ve Web Sakin Portalı",
+    "en": "Android app and web resident portal"
+  },
+  "features": [
+    {
+      "title": {
+        "tr": "Aidat ve ödeme",
+        "en": "Dues and payments"
+      },
+      "text": {
+        "tr": "Her daireye aidat tanımlayın, ödeyeni işaretleyin; kimin borcu kaldığı tek listede.",
+        "en": "Set dues per flat and mark who paid; one list shows who still owes."
+      }
+    },
+    {
+      "title": {
+        "tr": "Gider ve kasa",
+        "en": "Expenses and cash"
+      },
+      "text": {
+        "tr": "Elektrik, temizlik, tamir… Giderleri fiş fotoğrafıyla kaydedin, kasa kendini günceller.",
+        "en": "Power, cleaning, repairs… Log expenses with a receipt photo; the cash box updates itself."
+      }
+    },
+    {
+      "title": {
+        "tr": "Apartman kodu",
+        "en": "Building code"
+      },
+      "text": {
+        "tr": "Sakinler kodla katılma isteği gönderir, siz onaylarsınız. Herkes yalnızca kendi dairesini görür.",
+        "en": "Residents request to join with a code and you approve. Everyone sees only their own flat."
+      }
+    }
+  ],
+  "privacy_facts": [
+    {
+      "title": {
+        "tr": "Reklam yok",
+        "en": "No ads"
+      },
+      "text": {
+        "tr": "Reklam kimliği toplanmaz, reklam kişiselleştirme kapalıdır.",
+        "en": "No advertising ID is collected; ad personalisation is off."
+      }
+    },
+    {
+      "title": {
+        "tr": "Veri satışı yok",
+        "en": "No data sales"
+      },
+      "text": {
+        "tr": "Veriler üçüncü taraflara satılmaz veya kiralanmaz.",
+        "en": "Data is never sold or rented to third parties."
+      }
+    },
+    {
+      "title": {
+        "tr": "Yalnızca kendi dairesi",
+        "en": "Only your own flat"
+      },
+      "text": {
+        "tr": "Kasa, giderler ve diğer daireler sakinlere veritabanında kapalıdır.",
+        "en": "Cash, expenses and other flats are closed to residents in the database."
+      }
+    },
+    {
+      "title": {
+        "tr": "Fiş fotoğrafları cihazda",
+        "en": "Receipts stay on device"
+      },
+      "text": {
+        "tr": "Fiş fotoğrafları hiçbir sunucuya ya da Drive'a yüklenmez.",
+        "en": "Receipt photos are never uploaded to a server or Drive."
+      }
+    }
+  ],
+  "screenshots": [],
+  "theme_color": "#115E59",
+  "style_vars": "--bg:#F4F7F6;--surface:#FFFFFF;--sunk:#EEF3F1;--ink:#10201D;--muted:#46554F;--line:#D5DEDB;--line-strong:#AFC0BB;--dot:rgba(15,118,110,.07);--accent:#0F766E;--link:#0F766E;--link-hover:#134E4A;--btn:#115E59;--btn-ink:#FFFFFF;--shadow:0 12px 30px rgba(16,32,29,.07);--body:\"Atkinson Hyperlegible Next\",\"Atkinson Hyperlegible\",system-ui,sans-serif;--radius:20px;",
+  "style_extra": ".ledger{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 60px rgba(16,32,29,.14);overflow:hidden}.ledger header{background:#115E59;color:#fff;padding:18px 22px;display:flex;justify-content:space-between;align-items:baseline}.ledger header b{font-size:20px}.ledger .cash{padding:20px 22px;border-bottom:1px solid var(--line)}.ledger .cash small{color:var(--muted)}.ledger .cash div{font-size:40px;font-weight:800;color:#0F766E;letter-spacing:-.02em}.row{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;border-bottom:1px solid var(--line)}.row:last-child{border:0}.pill{font-size:13px;font-weight:800;padding:5px 10px;border-radius:999px}.paid{background:#E7F7EC;color:#15803D}.wait{background:#FFF6E0;color:#92400E}.debt{background:#FEECEC;color:#B91C1C}",
+  "visual_html": "<div class=\"ledger\" aria-hidden=\"true\"><header><b><span class=\"tr\">Gül Apartmanı</span><span class=\"en\">Rose Apartments</span></b><span><span class=\"tr\">Aralık</span><span class=\"en\">December</span></span></header><div class=\"cash\"><small><span class=\"tr\">Kasa</span><span class=\"en\">Cash box</span></small><div>₺18.450</div></div><div class=\"row\"><span><span class=\"tr\">Daire</span><span class=\"en\">Flat</span> 1</span><span class=\"pill paid\"><span class=\"tr\">Ödendi</span><span class=\"en\">Paid</span></span></div><div class=\"row\"><span><span class=\"tr\">Daire</span><span class=\"en\">Flat</span> 2</span><span class=\"pill wait\"><span class=\"tr\">Bekliyor</span><span class=\"en\">Pending</span></span></div><div class=\"row\"><span><span class=\"tr\">Daire</span><span class=\"en\">Flat</span> 3</span><span class=\"pill debt\"><span class=\"tr\">Borçlu</span><span class=\"en\">Overdue</span></span></div><div class=\"row\"><small class=\"muted\"><span class=\"tr\">Örnek ekran</span><span class=\"en\">Sample screen</span></small></div></div>",
+  "under_lead_html": "",
+  "dark_hero_band": false
+}

@@ -1,0 +1,121 @@
+{
+  "_note": "Bu dosya Makas sayfasının ve ana sayfadaki kartının içeriğidir. Düzenledikten sonra: python3 tools/build.py",
+  "order": 1,
+  "slug": "makas",
+  "name": "Makas",
+  "has_page": true,
+  "link": "/makas/",
+  "privacy": "/makas-privacy/",
+  "play_url": null,
+  "card": {
+    "tr": "Berberin günlük randevu defteri. Saat saat boş, dolu ve mola; randevudan önce hatırlatma.",
+    "en": "A barber's daily appointment book. Free, booked and break slots at a glance, with reminders."
+  },
+  "home_status": {
+    "tr": "Kapalı test",
+    "en": "Closed testing"
+  },
+  "name_style": "font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 800",
+  "line_color": "#1E293B",
+  "kicker": {
+    "tr": "Berber Randevu Defteri",
+    "en": "Barber appointment book"
+  },
+  "description": {
+    "tr": "Makas: berberler için saat saat randevu defteri. İnternetsiz çalışır, randevular telefonda kalır.",
+    "en": "Makas: an hour-by-hour appointment book for barbers. Works offline; bookings stay on the phone."
+  },
+  "lead": {
+    "tr": "Günün randevuları saat saat önünüzde. Yeşil boş, kırmızı dolu, gri mola. Müşteri arayınca tek dokunuşla yazın, gerisini Makas hatırlatsın.",
+    "en": "Your day, hour by hour. Green is free, red is booked, grey is a break. Add a booking in one tap when a customer calls; Makas reminds you."
+  },
+  "status": {
+    "tr": "Şu an kapalı testte",
+    "en": "Currently in closed testing"
+  },
+  "features": [
+    {
+      "title": {
+        "tr": "Saat saat gün",
+        "en": "Your day in slots"
+      },
+      "text": {
+        "tr": "Çalışma saatlerinizi ve molanızı bir kez girin; gün kendiliğinden kutucuklara bölünür.",
+        "en": "Set your hours and break once; the day splits into slots by itself."
+      }
+    },
+    {
+      "title": {
+        "tr": "Hatırlatıcılar",
+        "en": "Reminders"
+      },
+      "text": {
+        "tr": "Randevudan önce bildirim gelir. Müşteriye tek dokunuşla arayın ya da mesaj atın.",
+        "en": "Get a notification before each booking. Call or message the customer in one tap."
+      }
+    },
+    {
+      "title": {
+        "tr": "Yedek al, taşı",
+        "en": "Back up, move"
+      },
+      "text": {
+        "tr": "Randevular telefonunuzda kalır. Telefon değiştirirken tek bir yedek dosyasıyla taşıyın.",
+        "en": "Bookings stay on your phone. Move them with one backup file when you change phones."
+      }
+    }
+  ],
+  "privacy_facts": [
+    {
+      "title": {
+        "tr": "Randevular cihazda",
+        "en": "Bookings on device"
+      },
+      "text": {
+        "tr": "Randevu bilgileri yalnızca telefonunuzda saklanır.",
+        "en": "Booking details are stored only on your phone."
+      }
+    },
+    {
+      "title": {
+        "tr": "Rehber izni yok",
+        "en": "No contacts permission"
+      },
+      "text": {
+        "tr": "Kişi seçerken rehberinize izin istenmez; yalnızca seçtiğiniz kişi okunur.",
+        "en": "Picking a contact needs no permission; only the one you pick is read."
+      }
+    },
+    {
+      "title": {
+        "tr": "Hesap yok",
+        "en": "No account"
+      },
+      "text": {
+        "tr": "Kayıt, giriş veya e-posta istenmez.",
+        "en": "No sign-up, sign-in or email."
+      }
+    },
+    {
+      "title": {
+        "tr": "Kişiyi tanımlamayan istatistik",
+        "en": "Anonymous statistics"
+      },
+      "text": {
+        "tr": "Uygulamayı geliştirmek için Firebase ile kişiyi tanımlamayan kullanım sayıları toplanır.",
+        "en": "Anonymous usage counts are collected with Firebase to improve the app."
+      }
+    }
+  ],
+  "screenshots": [
+    "img/ana.webp",
+    "img/detay.webp"
+  ],
+  "theme_color": "#1E293B",
+  "style_vars": "--bg:#F6F7F9;--surface:#FFFFFF;--sunk:#EEF2F6;--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--line-strong:#CBD5E1;--dot:rgba(15,23,42,.05);--accent:#1E8E3E;--link:#1E293B;--link-hover:#0F172A;--btn:#1E293B;--btn-ink:#FFFFFF;--shadow:0 12px 30px rgba(15,23,42,.07);--body:system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif;--radius:14px;",
+  "style_extra": ".slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:22px;max-width:420px}.slot{padding:10px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:14px}.slot small{display:block;font-weight:500;opacity:.85}",
+  "visual_html": "",
+  "under_lead_html": "<div class=\"slots\" aria-hidden=\"true\"><span class=\"slot\" style=\"background:#1E8E3E\">09:00<small><span class=\"tr\">Boş</span><span class=\"en\">Free</span></small></span><span class=\"slot\" style=\"background:#D93025\">09:30<small>Ahmet</small></span><span class=\"slot\" style=\"background:#64748B\">12:00<small><span class=\"tr\">Mola</span><span class=\"en\">Break</span></small></span></div>",
+  "dark_hero_band": false,
+  "screenshot_frame": "#0F172A"
+}

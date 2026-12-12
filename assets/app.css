@@ -1,0 +1,33 @@
+/* App pages: one layout, themed per app with the variables in base.css. */
+.app-hero { padding-block: 72px 80px; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.app-hero .text { display: flex; flex-direction: column; gap: 22px; }
+.app-id { display: flex; align-items: center; gap: 16px; }
+.app-id img { width: 72px; height: 72px; border-radius: 18px; box-shadow: var(--shadow); }
+.app-id span { font-size: 15px; color: var(--muted); font-weight: 500; }
+.app-hero h1 { font-size: clamp(48px, 7vw, 84px); line-height: 0.98; }
+.app-hero .lead { font-size: clamp(17px, 1.6vw, 20px); color: var(--muted); max-width: 560px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.status { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; color: var(--muted); }
+.status i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent); }
+.motif { position: relative; }
+.features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.feature { display: flex; flex-direction: column; gap: 10px; }
+.feature .num { font: 600 13px/1 var(--body); color: var(--accent); }
+.feature h3 { font-size: 22px; letter-spacing: -0.02em; }
+.feature p { color: var(--muted); font-size: 15px; }
+.privacy { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr); gap: 40px; align-items: start; }
+.privacy .intro { display: flex; flex-direction: column; gap: 14px; position: sticky; top: 104px; }
+.privacy .intro h2 { font-size: clamp(30px, 4.2vw, 42px); }
+.shots { display: flex; gap: 20px; justify-content: center; }
+.shots img { width: min(46%, 250px); height: auto; border-radius: 30px; border: 8px solid var(--frame, #0F172A); box-shadow: 0 30px 60px rgba(15, 23, 42, 0.25); }
+.shots img:nth-child(2) { margin-top: 56px; }
+.others { display: flex; flex-wrap: wrap; gap: 10px; }
+.others a { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; }
+.others img { width: 26px; height: 26px; border-radius: 7px; }
+.back { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; display: inline-flex; gap: 6px; align-items: center; }
+@media (max-width: 900px) {
+  .app-hero { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-block: 48px 64px; }
+  .features { grid-template-columns: minmax(0, 1fr); }
+  .privacy { grid-template-columns: minmax(0, 1fr); }
+  .privacy .intro { position: static; }
+}
