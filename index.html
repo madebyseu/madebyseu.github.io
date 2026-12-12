@@ -36,11 +36,11 @@
 
   /* The studio line: every app is a stop on one line. */
   .line { position: relative; padding-block: 36px 64px; }
-  .line-track { position: absolute; left: 24px; right: 24px; top: 73px; height: 6px; border-radius: 3px; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 6px; }
+  .line-track { position: absolute; left: 24px; right: 24px; top: 73px; height: 6px; border-radius: 3px; display: grid; grid-template-columns: repeat(var(--n, 8), minmax(0, 1fr)); gap: 6px; }
   .line-track span { border-radius: 3px; background: var(--c); }
   .line-track::after { content: ""; position: absolute; top: -3px; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); border: 3px solid var(--ink); animation: ride 14s linear infinite; }
   @keyframes ride { from { left: 0; } to { left: calc(100% - 12px); } }
-  .stops { position: relative; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 6px; list-style: none; margin: 0; padding: 0; }
+  .stops { position: relative; display: grid; grid-template-columns: repeat(var(--n, 8), minmax(0, 1fr)); gap: 6px; list-style: none; margin: 0; padding: 0; }
   .stops a { display: flex; flex-direction: column; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font-weight: 500; font-size: 14px; text-align: center; }
   .stops img { width: clamp(48px, 6.4vw, 76px); height: auto; border-radius: 22%; box-shadow: 0 12px 24px rgba(28, 26, 23, 0.18); transition: transform .35s cubic-bezier(.2,.7,.2,1); }
   .stops a:hover img, .stops a:focus-visible img { transform: translateY(-6px) scale(1.04); }
@@ -102,11 +102,11 @@
     </div>
   </section>
 
-  <section class="wrap line rv" style="--d:.2s" aria-label="Uygulamalar / Apps">
+  <section class="wrap line rv" style="--d:.2s; --n:8" aria-label="Uygulamalar / Apps">
     <div class="line-track" aria-hidden="true">
-      <span style="--c:#1E293B"></span><span style="--c:#0F766E"></span><span style="--c:#6956D8"></span><span style="--c:#5A3F8F"></span><span style="--c:#FF6A1A"></span><span style="--c:#295FA8"></span><span style="--c:#2E5B45"></span><span style="--c:#7E9C4F"></span>
+      <!-- BUILD:track --><span style="--c:#1E293B"></span><span style="--c:#0F766E"></span><span style="--c:#6956D8"></span><span style="--c:#5A3F8F"></span><span style="--c:#FF6A1A"></span><span style="--c:#295FA8"></span><span style="--c:#2E5B45"></span><span style="--c:#7E9C4F"></span><!-- /BUILD:track -->
     </div>
-    <ul class="stops">
+    <ul class="stops"><!-- BUILD:stops -->
       <li><a href="/makas/"><img src="/assets/logos/makas.svg" alt="" width="76" height="76">Makas</a></li>
       <li><a href="/aidatcepte/"><img src="/assets/logos/aidatcepte.svg" alt="" width="76" height="76">AidatCepte</a></li>
       <li><a href="https://metroplay.web.app/"><img src="/assets/logos/metroplay.svg" alt="" width="76" height="76">MetroPlay</a></li>
@@ -114,8 +114,8 @@
       <li><a href="/afterroll/"><img src="/assets/logos/afterroll.svg" alt="" width="76" height="76">AfterRoll</a></li>
       <li><a href="/karo4/"><img src="/assets/logos/karo4.svg" alt="" width="76" height="76">Karo4</a></li>
       <li><a href="/ceparsiv/"><img src="/assets/logos/ceparsiv.svg" alt="" width="76" height="76">CepArşiv</a></li>
-      <li><a href="#pocket-worlds"><img src="/assets/logos/pocketworlds.svg" alt="" width="76" height="76">Pocket Worlds</a></li>
-    </ul>
+      <li><a href="#pocketworlds"><img src="/assets/logos/pocketworlds.svg" alt="" width="76" height="76">Pocket Worlds</a></li>
+    <!-- /BUILD:stops --></ul>
   </section>
 
   <section id="uygulamalar" class="wrap section" style="padding-top: 8px">
@@ -123,55 +123,56 @@
       <h2><span class="tr">Uygulamalar</span><span class="en">Apps</span></h2>
       <p class="muted"><span class="tr">Her birinin kendi sayfası, kendi rengi ve kendi gizlilik politikası var.</span><span class="en">Each one has its own page, its own look and its own privacy policy.</span></p>
     </div>
-    <div class="apps">
-      <article class="card app rv">
+    <div class="apps"><!-- BUILD:cards -->
+      <article id="makas" class="card app rv">
         <img src="/assets/logos/makas.svg" alt="" width="56" height="56">
         <div class="head"><h3 style="font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 800">Makas</h3><span class="st"><span class="tr">Kapalı test</span><span class="en">Closed testing</span></span></div>
         <p><span class="tr">Berberin günlük randevu defteri. Saat saat boş, dolu ve mola; randevudan önce hatırlatma.</span><span class="en">A barber's daily appointment book. Free, booked and break slots at a glance, with reminders.</span></p>
         <div class="links"><a class="main" href="/makas/"><span class="tr">Uygulama sayfası</span><span class="en">App page</span></a><a href="/makas-privacy/"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a></div>
       </article>
-      <article class="card app rv" style="--d:.05s">
+      <article id="aidatcepte" class="card app rv" style="--d:.05s">
         <img src="/assets/logos/aidatcepte.svg" alt="" width="56" height="56">
         <div class="head"><h3 style="font-family: 'Atkinson Hyperlegible Next', var(--body)">AidatCepte</h3><span class="st"><span class="tr">Android ve web</span><span class="en">Android and web</span></span></div>
         <p><span class="tr">Apartman aidatı, ödeme, gider ve kasa takibi. Sakinler apartman koduyla katılır, yalnızca kendi dairesini görür.</span><span class="en">Building dues, payments, expenses and cash box. Residents join with a code and see only their own flat.</span></p>
         <div class="links"><a class="main" href="/aidatcepte/"><span class="tr">Uygulama sayfası</span><span class="en">App page</span></a><a href="/aidatcepte-privacy/"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a></div>
       </article>
-      <article class="card app rv">
+      <article id="metroplay" class="card app rv">
         <img src="/assets/logos/metroplay.svg" alt="" width="56" height="56">
         <div class="head"><h3 style="font-family: 'Barlow Condensed', var(--body); font-size: 27px; letter-spacing: 0">MetroPlay</h3><span class="st live">Google Play</span></div>
         <p><span class="tr">Yedi bulmaca, tek hat. Number Merge'den Logic Flow'a zeka oyunları; ücretsiz ve internetsiz.</span><span class="en">Seven puzzles, one line. Brain games from Number Merge to Logic Flow; free and offline.</span></p>
         <div class="links"><a class="main" href="https://metroplay.web.app/"><span class="tr">Uygulama sayfası</span><span class="en">App page</span></a><a href="https://play.google.com/store/apps/details?id=com.metroplay.app">Google Play</a><a href="/metroplay-privacy-policy/"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a></div>
       </article>
-      <article class="card app rv" style="--d:.05s">
+      <article id="billbye" class="card app rv" style="--d:.05s">
         <img src="/assets/logos/billbye.svg" alt="" width="56" height="56">
         <div class="head"><h3 style="font-family: Newsreader, Georgia, serif; font-weight: 600; letter-spacing: -0.01em">Billbye</h3><span class="st">Android</span></div>
         <p><span class="tr">Abonelik ve taksitleri takip eder, yenilenmeden önce haber verir. Hesap yok, banka bağlantısı yok.</span><span class="en">Tracks subscriptions and instalments and warns you before renewals. No account, no bank link.</span></p>
         <div class="links"><a class="main" href="/billbye/"><span class="tr">Uygulama sayfası</span><span class="en">App page</span></a><a href="/billbye-privacy/"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a></div>
       </article>
-      <article class="card app rv">
+      <article id="afterroll" class="card app rv">
         <img src="/assets/logos/afterroll.svg" alt="" width="56" height="56">
         <div class="head"><h3 style="font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 800">AfterRoll</h3><span class="st">Android</span></div>
         <p><span class="tr">Etkinlikler için tek kullanımlık kamera. Herkes aynı rulo filme çeker, kareler açılış saatine kadar gizli kalır.</span><span class="en">A disposable camera for events. Everyone shoots to one roll; photos stay hidden until it opens.</span></p>
         <div class="links"><a class="main" href="/afterroll/"><span class="tr">Uygulama sayfası</span><span class="en">App page</span></a><a href="/afterroll-privacy/"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a></div>
       </article>
-      <article class="card app rv" style="--d:.05s">
+      <article id="karo4" class="card app rv" style="--d:.05s">
         <img src="/assets/logos/karo4.svg" alt="" width="56" height="56">
         <div class="head"><h3>Karo4</h3><span class="st"><span class="tr">Android · Reklamsız</span><span class="en">Android · Ad-free</span></span></div>
         <p><span class="tr">4×4 kaydırmalı bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, tamamı internetsiz.</span><span class="en">A 4×4 sliding tile puzzle. Classic, Daily, Casual, Tempo and Zen; five modes, all offline.</span></p>
         <div class="links"><a class="main" href="/karo4/"><span class="tr">Uygulama sayfası</span><span class="en">App page</span></a><a href="/karo4-privacy/"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a></div>
       </article>
-      <article class="card app rv">
+      <article id="ceparsiv" class="card app rv">
         <img src="/assets/logos/ceparsiv.svg" alt="" width="56" height="56">
         <div class="head"><h3 style="font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif; font-weight: 700; letter-spacing: -0.01em">CepArşiv</h3><span class="st">Android</span></div>
         <p><span class="tr">Belge, fatura ve eşyalar için kişisel arşiv. İnternetsiz fatura okuma, şifreli kayıt, parolalı yedek.</span><span class="en">A personal archive for documents, invoices and items. Offline invoice reading, encryption, password-protected backups.</span></p>
         <div class="links"><a class="main" href="/ceparsiv/"><span class="tr">Uygulama sayfası</span><span class="en">App page</span></a><a href="/ceparsiv-privacy/"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a></div>
       </article>
-      <article id="pocket-worlds" class="card app soon rv" style="--d:.05s">
+      <article id="pocketworlds" class="card app soon rv" style="--d:.05s">
         <img src="/assets/logos/pocketworlds.svg" alt="" width="56" height="56">
         <div class="head"><h3>Pocket Worlds</h3><span class="st" style="color: var(--accent)"><span class="tr">Yapım aşamasında</span><span class="en">In development</span></span></div>
         <p><span class="tr">Köyden şehre büyüyen, sakin bir yaşam simülasyonu.</span><span class="en">A cozy life sim where a village grows into a city.</span></p>
+        
       </article>
-    </div>
+    <!-- /BUILD:cards --></div>
   </section>
 
   <section class="wrap section" style="padding-top: 0">
@@ -202,7 +203,7 @@
     <span>© 2026 SEU Studios</span>
     <nav class="privacy-list" aria-label="Gizlilik politikaları / Privacy policies">
       <span class="tr">Gizlilik:</span><span class="en">Privacy:</span>
-      <a href="/makas-privacy/">Makas</a><a href="/aidatcepte-privacy/">AidatCepte</a><a href="/metroplay-privacy-policy/">MetroPlay</a><a href="/billbye-privacy/">Billbye</a><a href="/afterroll-privacy/">AfterRoll</a><a href="/karo4-privacy/">Karo4</a><a href="/ceparsiv-privacy/">CepArşiv</a>
+      <!-- BUILD:privacy --><a href="/makas-privacy/">Makas</a><a href="/aidatcepte-privacy/">AidatCepte</a><a href="/metroplay-privacy-policy/">MetroPlay</a><a href="/billbye-privacy/">Billbye</a><a href="/afterroll-privacy/">AfterRoll</a><a href="/karo4-privacy/">Karo4</a><a href="/ceparsiv-privacy/">CepArşiv</a><!-- /BUILD:privacy -->
     </nav>
   </div>
 </footer>
