@@ -40,8 +40,8 @@
         "en": "A heads-up before renewal"
       },
       "text": {
-        "tr": "Her abonelik için kaç gün önce haber almak istediğinizi seçin.",
-        "en": "Choose how many days ahead you want to hear about each subscription."
+        "tr": "Abonelik yenilenmeden önce haber alın.",
+        "en": "Hear about a subscription before it renews."
       }
     },
     {
@@ -60,8 +60,8 @@
         "en": "Monthly total"
       },
       "text": {
-        "tr": "Bütün abonelik ve taksitlerin bu ay cebinizden ne götürdüğü tek rakamda.",
-        "en": "Everything you pay this month, in one number."
+        "tr": "Bu ay ödeyeceklerinizin toplamı tek bakışta.",
+        "en": "What you pay this month, at a glance."
       }
     }
   ],
