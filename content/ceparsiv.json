@@ -1,8 +1,8 @@
 {
-  "_note": "Bu dosya CepArşiv sayfasının ve ana sayfadaki kartının içeriğidir. Düzenledikten sonra: python3 tools/build.py",
+  "_note": "Bu dosya Homepapers (eski adıyla CepArşiv) sayfasının ve ana sayfadaki kartının içeriğidir. Düzenledikten sonra: python3 tools/build.py",
   "order": 7,
   "slug": "ceparsiv",
-  "name": "CepArşiv",
+  "name": "Homepapers",
   "has_page": true,
   "link": "/ceparsiv/",
   "privacy": "/ceparsiv-privacy/",
@@ -22,12 +22,12 @@
     "en": "Personal archive"
   },
   "description": {
-    "tr": "CepArşiv: belge, fatura ve eşyalarınız için kişisel arşiv. İnternetsiz fatura okuma, şifreli kayıt ve parolalı yedek.",
-    "en": "CepArşiv: a personal archive for documents, invoices and belongings. Offline invoice reading, encryption and password-protected backups."
+    "tr": "Homepapers (eski adıyla CepArşiv): eşya, fiş, fatura ve garantileriniz için kişisel ev arşivi. İnternetsiz fatura okuma, şifreli kayıt ve parolalı yedek.",
+    "en": "Homepapers (formerly CepArşiv): a personal home archive for your belongings, receipts, invoices and warranties. Offline invoice reading, encryption and password-protected backups."
   },
   "lead": {
-    "tr": "Garanti belgeleri, faturalar, eşyalar ve evraklar tek bir cep arşivinde. Fatura internetsiz okunur, belge taranır, her şey cihazda şifreli kalır.",
-    "en": "Warranties, invoices, belongings and paperwork in one pocket archive. Invoices are read offline, documents scanned, everything kept encrypted on the device."
+    "tr": "Garanti belgeleri, faturalar, eşyalar ve evraklar tek bir ev arşivinde. Fatura internetsiz okunur, belge taranır, her şey cihazda şifreli kalır.",
+    "en": "Warranties, invoices, belongings and paperwork in one home archive. Invoices are read offline, documents scanned, everything kept encrypted on the device."
   },
   "status": {
     "tr": "Google Play’de yayında",
