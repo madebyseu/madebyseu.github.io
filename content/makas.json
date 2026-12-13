@@ -69,12 +69,32 @@
   "privacy_facts": [
     {
       "title": {
-        "tr": "Randevular cihazda",
-        "en": "Bookings on device"
+        "tr": "Defter telefonda",
+        "en": "Book on the phone"
       },
       "text": {
-        "tr": "Randevu bilgileri yalnızca telefonunuzda saklanır.",
-        "en": "Booking details are stored only on your phone."
+        "tr": "Randevular ve müşteri bilgileri telefonda durur. Online randevu açılmadıkça sunucuya gitmez.",
+        "en": "Appointments and customer details stay on the phone. Nothing goes to a server unless online booking is on."
+      }
+    },
+    {
+      "title": {
+        "tr": "Online randevu isteğe bağlı",
+        "en": "Optional online booking"
+      },
+      "text": {
+        "tr": "Açılırsa dükkan, müşteri adı/telefonu ve istekler Firebase'de (Frankfurt) tutulur; yalnızca yetkili kişi görür.",
+        "en": "If turned on, the shop, customer name/phone and requests are kept in Firebase (Frankfurt); only authorized people see them."
+      }
+    },
+    {
+      "title": {
+        "tr": "Hesap silinebilir",
+        "en": "Deletable account"
+      },
+      "text": {
+        "tr": "Berber Google ile, müşteri anonim girer. Hesap ve online veriler uygulamadan ya da web'den silinir.",
+        "en": "Barbers sign in with Google, customers anonymously. The account and online data can be deleted in the app or on the web."
       }
     },
     {
@@ -85,16 +105,6 @@
       "text": {
         "tr": "Kişi seçerken rehberinize izin istenmez; yalnızca seçtiğiniz kişi okunur.",
         "en": "Picking a contact needs no permission; only the one you pick is read."
-      }
-    },
-    {
-      "title": {
-        "tr": "Hesap yok",
-        "en": "No account"
-      },
-      "text": {
-        "tr": "Kayıt, giriş veya e-posta istenmez.",
-        "en": "No sign-up, sign-in or email."
       }
     },
     {
