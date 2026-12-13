@@ -6,7 +6,10 @@
   "has_page": true,
   "link": "/afterroll/",
   "privacy": "/afterroll-privacy/",
-  "privacy_extra": ["kosullar/", "en/terms/"],
+  "privacy_extra": [
+    "kosullar/",
+    "en/terms/"
+  ],
   "play_url": null,
   "card": {
     "tr": "Etkinlikler için tek kullanımlık kamera. Herkes aynı rulo filme çeker, kareler açılış saatine kadar gizli kalır.",
@@ -69,12 +72,12 @@
   "privacy_facts": [
     {
       "title": {
-        "tr": "Hesap yok",
-        "en": "No account"
+        "tr": "Hesap zorunlu değil",
+        "en": "No account needed"
       },
       "text": {
-        "tr": "Kayıt, e-posta veya şifre istenmez; uygulama size rastgele bir kimlik verir.",
-        "en": "No sign-up, email or password; the app gives you a random identity."
+        "tr": "Kayıt veya şifre istenmez; uygulama size rastgele bir kimlik verir. Google ile yedekleme isteğe bağlıdır, yalnız ücretli paket alırken gerekir.",
+        "en": "No sign-up or password; the app gives you a random identity. Backing up with Google is optional and only needed to buy a package."
       }
     },
     {
@@ -89,22 +92,22 @@
     },
     {
       "title": {
-        "tr": "Reklam ve analiz yok",
-        "en": "No ads or analytics"
+        "tr": "Reklam yok, istatistik isteğe bağlı",
+        "en": "No ads, statistics optional"
       },
       "text": {
-        "tr": "Reklam, kullanım analizi veya çökme raporlama SDK'sı yoktur.",
-        "en": "No ads, usage analytics or crash-reporting SDKs."
+        "tr": "Reklam yok. İsimsiz kullanım sayıları ve çökme raporları toplanır; Ayarlar'daki tek anahtarla ikisi de kapanır.",
+        "en": "No ads. Anonymous usage counts and crash reports are collected; one switch in Settings turns both off."
       }
     },
     {
       "title": {
-        "tr": "Yalnızca kamera izni",
-        "en": "Camera permission only"
+        "tr": "Kamera ve bildirim izni",
+        "en": "Camera and notification permission"
       },
       "text": {
-        "tr": "Konum, rehber, mikrofon veya galeri izni istenmez.",
-        "en": "No location, contacts, microphone or gallery permission."
+        "tr": "Konum, rehber, mikrofon veya galeri izni istenmez. Bildirim izni isteğe bağlıdır.",
+        "en": "No location, contacts, microphone or gallery permission. Notification permission is optional."
       }
     }
   ],
@@ -114,5 +117,91 @@
   "style_extra": ".film{background:#0A0807;border-radius:12px;padding:22px 14px;box-shadow:0 30px 60px rgba(0,0,0,.5);position:relative}.film::before,.film::after{content:\"\";position:absolute;left:14px;right:14px;height:8px;background:repeating-linear-gradient(90deg,#3A3129 0 12px,transparent 12px 24px);border-radius:2px}.film::before{top:7px}.film::after{bottom:7px}.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.frames span{aspect-ratio:3/4;border-radius:4px;background:#1D1814;border:1px solid #2A231D}.frames span.lit{background:radial-gradient(circle at 75% 25%,#FFB347,#FF6A1A 45%,#1D1814 85%)}.film small{display:block;margin-top:12px;font:12px/1 ui-monospace,\"SF Mono\",Menlo,monospace;color:#7A6E60;letter-spacing:.08em}@keyframes dev{0%,40%{opacity:.25}100%{opacity:1}}.frames span.lit{animation:dev 4s ease-in-out infinite alternate}@media(prefers-reduced-motion:reduce){.frames span.lit{animation:none}}",
   "visual_html": "<div class=\"film\" aria-hidden=\"true\"><div class=\"frames\"><span></span><span></span><span></span><span></span><span></span><span class=\"lit\"></span></div><small>AFTERROLL 400 · 27</small></div>",
   "under_lead_html": "",
-  "dark_hero_band": false
+  "dark_hero_band": false,
+  "packages": [
+    {
+      "name": {
+        "tr": "Ücretsiz",
+        "en": "Free"
+      },
+      "price": {
+        "tr": "0 TL",
+        "en": "$0"
+      },
+      "lines": [
+        {
+          "tr": "10 kişi, kişi başı 5 poz",
+          "en": "10 people, 5 shots each"
+        },
+        {
+          "tr": "Açılıştan sonra 7 gün saklama",
+          "en": "Kept for 7 days after opening"
+        }
+      ]
+    },
+    {
+      "name": {
+        "tr": "Parti",
+        "en": "Party"
+      },
+      "price": {
+        "tr": "129 TL",
+        "en": "$3.99"
+      },
+      "lines": [
+        {
+          "tr": "30 kişi, kişi başı 15 poz",
+          "en": "30 people, 15 shots each"
+        },
+        {
+          "tr": "30 gün saklama",
+          "en": "Kept for 30 days"
+        }
+      ]
+    },
+    {
+      "name": {
+        "tr": "Düğün",
+        "en": "Wedding"
+      },
+      "price": {
+        "tr": "500 TL",
+        "en": "$14.99"
+      },
+      "lines": [
+        {
+          "tr": "100 kişi, kişi başı 25 poz",
+          "en": "100 people, 25 shots each"
+        },
+        {
+          "tr": "1 yıl saklama",
+          "en": "Kept for a year"
+        }
+      ]
+    },
+    {
+      "name": {
+        "tr": "Kurumsal",
+        "en": "Corporate"
+      },
+      "price": {
+        "tr": "1.250 TL",
+        "en": "$39.99"
+      },
+      "lines": [
+        {
+          "tr": "250 kişi, kişi başı 25 poz, 1 yıl saklama",
+          "en": "250 people, 25 shots each, kept for a year"
+        },
+        {
+          "tr": "Şirket logosu davet kartında ve film şeridinde; en çok üç ortak ev sahibi ruloyu birlikte yönetir.",
+          "en": "Your company logo on the invite card and film strip; up to three co-hosts run the roll with you."
+        }
+      ]
+    }
+  ],
+  "packages_note": {
+    "tr": "Her rulo ücretsiz kurulur; paket, rulo açılmadan önce Google Play'den tek seferlik satın alınır. Fiyatlar Google Play'de gösterilir ve ülkeye göre değişebilir.",
+    "en": "Every roll starts free; a package is a one-time Google Play purchase made before the roll opens. Prices are shown in Google Play and may vary by country."
+  }
 }
