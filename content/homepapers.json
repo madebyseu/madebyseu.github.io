@@ -78,12 +78,12 @@
     },
     {
       "title": {
-        "tr": "İnternet izni yok",
-        "en": "No internet permission"
+        "tr": "Sunucu yok",
+        "en": "No server"
       },
       "text": {
-        "tr": "INTERNET izni kaldırılmıştır; arşiv içerikleri hiçbir sunucuya gönderilmez.",
-        "en": "The INTERNET permission is removed; nothing in the archive is sent to a server."
+        "tr": "İnternet yalnız isteğe bağlı aile paylaşımında, ailenin Google Drive klasörü için kullanılır; arşiv içerikleri şifreli gider ve hiçbir Homepapers sunucusuna gönderilmez.",
+        "en": "The internet is used only by optional family sharing, for the family's Google Drive folder; archive contents travel encrypted and are never sent to a Homepapers server."
       }
     },
     {
