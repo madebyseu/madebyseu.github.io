@@ -8,27 +8,27 @@
   "privacy": "/makas-privacy/",
   "play_url": null,
   "card": {
-    "tr": "Berberin günlük randevu defteri. Saat saat boş, dolu ve mola; randevudan önce hatırlatma.",
-    "en": "A barber's daily appointment book. Free, booked and break slots at a glance, with reminders."
+    "tr": "Berberin randevu defteri. Saat saat boş, dolu ve mola; isterseniz müşteriler linkten randevu ister, siz onaylarsınız.",
+    "en": "A barber's appointment book. Free, booked and break slots at a glance; if you like, customers request bookings from a link and you approve."
   },
   "home_status": {
     "tr": "Kapalı test",
     "en": "Closed testing"
   },
-  "name_style": "font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 800",
-  "line_color": "#1E293B",
-  "card_accent": "#1E8E3E",
+  "name_style": "font-family: Manrope, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 800; letter-spacing: -0.02em",
+  "line_color": "#16181D",
+  "card_accent": "#0F6B3F",
   "kicker": {
     "tr": "Berber Randevu Defteri",
     "en": "Barber appointment book"
   },
   "description": {
-    "tr": "Makas: berberler için saat saat randevu defteri. İnternetsiz çalışır, randevular telefonda kalır.",
-    "en": "Makas: an hour-by-hour appointment book for barbers. Works offline; bookings stay on the phone."
+    "tr": "Makas: berberler için saat saat randevu defteri. Defter internetsiz çalışır; isteğe bağlı online randevu ve çok çalışanlı dükkan desteği var.",
+    "en": "Makas: an hour-by-hour appointment book for barbers. The book works offline; optional online booking and multi-staff shops."
   },
   "lead": {
-    "tr": "Günün randevuları saat saat önünüzde. Yeşil boş, kırmızı dolu, gri mola. Müşteri arayınca tek dokunuşla yazın, gerisini Makas hatırlatsın.",
-    "en": "Your day, hour by hour. Green is free, red is booked, grey is a break. Add a booking in one tap when a customer calls; Makas reminds you."
+    "tr": "Günün randevuları saat saat önünüzde. Yeşil boş, kırmızı dolu. Müşteri arayınca tek dokunuşla yazın. İsterseniz müşteriler linkten ya da QR'dan saat istesin, siz onaylayın.",
+    "en": "Your day, hour by hour. Green is free, red is booked. Add a booking in one tap when a customer calls. If you like, customers request a time from your link or QR code and you approve."
   },
   "status": {
     "tr": "Şu an kapalı testte",
@@ -41,8 +41,28 @@
         "en": "Your day in slots"
       },
       "text": {
-        "tr": "Çalışma saatlerinizi ve molanızı bir kez girin; gün kendiliğinden kutucuklara bölünür.",
-        "en": "Set your hours and break once; the day splits into slots by itself."
+        "tr": "Çalışma saatlerinizi, öğle aranızı ve tatil günlerinizi bir kez girin; gün kendiliğinden kutucuklara bölünür.",
+        "en": "Set your hours, lunch break and days off once; the day splits into slots by itself."
+      }
+    },
+    {
+      "title": {
+        "tr": "Online randevu, isteğe bağlı",
+        "en": "Online booking, optional"
+      },
+      "text": {
+        "tr": "Dükkan linkinizi ya da QR'ınızı paylaşın. Müşteri boş saati seçer, siz tek dokunuşla onaylarsınız. iPhone'lu müşteri tarayıcıdan ister.",
+        "en": "Share your shop link or QR code. Customers pick a free time and you approve in one tap. iPhone users request from the browser."
+      }
+    },
+    {
+      "title": {
+        "tr": "Çok çalışanlı dükkan",
+        "en": "Multi-staff shops"
+      },
+      "text": {
+        "tr": "Kalfa ve çıraklar kendi defterini tutar, usta herkesi yan yana görür. Telefonu olmayan çalışanın defterini usta tutar.",
+        "en": "Each barber keeps their own book and the owner sees everyone side by side. The owner can keep the book for staff without a phone."
       }
     },
     {
@@ -51,8 +71,8 @@
         "en": "Reminders"
       },
       "text": {
-        "tr": "Randevudan önce bildirim gelir. Müşteriye tek dokunuşla arayın ya da mesaj atın.",
-        "en": "Get a notification before each booking. Call or message the customer in one tap."
+        "tr": "Randevudan önce bildirim gelir. Müşteriyi tek dokunuşla arayın ya da WhatsApp'tan yazın.",
+        "en": "Get a notification before each booking. Call or WhatsApp the customer in one tap."
       }
     },
     {
@@ -61,8 +81,18 @@
         "en": "Back up, move"
       },
       "text": {
-        "tr": "Randevular telefonunuzda kalır. Telefon değiştirirken tek bir yedek dosyasıyla taşıyın.",
-        "en": "Bookings stay on your phone. Move them with one backup file when you change phones."
+        "tr": "Randevular telefonunuzda kalır. İsterseniz Google hesabınıza yedeklenir ya da tek dosyayla yeni telefona taşınır.",
+        "en": "Bookings stay on your phone. Optionally back them up to your Google account, or move them with one file."
+      }
+    },
+    {
+      "title": {
+        "tr": "Önce göz atın",
+        "en": "Try it first"
+      },
+      "text": {
+        "tr": "Kurmadan önce örnek bir dükkanla berber ve müşteri gözünden deneyin. Demo hiçbir şey kaydetmez.",
+        "en": "Before setting up, try a sample shop as barber and as customer. The demo saves nothing."
       }
     }
   ],
@@ -122,11 +152,11 @@
     "img/ana.webp",
     "img/detay.webp"
   ],
-  "theme_color": "#1E293B",
-  "style_vars": "--bg:#F6F7F9;--surface:#FFFFFF;--sunk:#EEF2F6;--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--line-strong:#CBD5E1;--dot:rgba(15,23,42,.05);--accent:#1E8E3E;--link:#1E293B;--link-hover:#0F172A;--btn:#1E293B;--btn-ink:#FFFFFF;--shadow:0 12px 30px rgba(15,23,42,.07);--body:system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif;--radius:14px;",
-  "style_extra": ".slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:22px;max-width:420px}.slot{padding:10px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:14px}.slot small{display:block;font-weight:500;opacity:.85}",
+  "theme_color": "#16181D",
+  "style_vars": "--bg:#F7F5F0;--surface:#FFFFFF;--sunk:#EFEDE8;--ink:#16181D;--muted:#5E584E;--line:#E2DDD3;--line-strong:#CFC8BA;--dot:rgba(22,24,29,.05);--accent:#0F6B3F;--link:#16181D;--link-hover:#000000;--btn:#16181D;--btn-ink:#FFFFFF;--shadow:0 1px 2px rgba(22,24,29,.05),0 10px 28px rgba(22,24,29,.06);--display:\"Manrope\",system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif;--display-weight:800;--body:\"Manrope\",system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif;--radius:20px;",
+  "style_extra": ".slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:22px;max-width:420px}.slot{padding:10px 12px;border-radius:14px;font-weight:800;font-size:15px;font-variant-numeric:tabular-nums;box-sizing:border-box}.slot small{display:block;font-weight:700;font-size:13px}.slot.free{background:#E4F1E9;color:#0B5A35;border:1.5px solid #B9D8C5}.slot.booked{background:#A9271F;color:#fff}.slot.brk{background:#fff;color:#3F444C;border:1.5px dashed #9C9586}",
   "visual_html": "",
-  "under_lead_html": "<div class=\"slots\" aria-hidden=\"true\"><span class=\"slot\" style=\"background:#1E8E3E\">09:00<small><span class=\"tr\">Boş</span><span class=\"en\">Free</span></small></span><span class=\"slot\" style=\"background:#D93025\">09:30<small>Ahmet</small></span><span class=\"slot\" style=\"background:#64748B\">12:00<small><span class=\"tr\">Mola</span><span class=\"en\">Break</span></small></span></div>",
+  "under_lead_html": "<div class=\"slots\" aria-hidden=\"true\"><span class=\"slot free\">09:00<small><span class=\"tr\">+ Boş</span><span class=\"en\">+ Free</span></small></span><span class=\"slot booked\">09:30<small>Ahmet Y.</small></span><span class=\"slot brk\">12:00<small><span class=\"tr\">Mola</span><span class=\"en\">Break</span></small></span></div>",
   "dark_hero_band": false,
-  "screenshot_frame": "#0F172A"
+  "screenshot_frame": "#16181D"
 }
