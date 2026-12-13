@@ -22,12 +22,12 @@
     "en": "Android game · Ad-free"
   },
   "description": {
-    "tr": "Karo4: dünya çinileriyle ücretsiz ve reklamsız 4×4 kaydırmalı bulmaca. Beş mod, dört çini teması.",
-    "en": "Karo4: a free, ad-free 4×4 sliding tile puzzle with tiles from around the world. Five modes, four tile themes."
+    "tr": "Karo4: dünya çinileriyle ücretsiz ve reklamsız 4×4 kaydırmalı bulmaca. Beş mod, yedi çini teması.",
+    "en": "Karo4: a free, ad-free 4×4 sliding tile puzzle with tiles from around the world. Five modes, seven tile themes."
   },
   "lead": {
-    "tr": "İznik çini karolardan bir 4×4 bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, dört çini teması. Reklam yok, acele yok.",
-    "en": "A 4×4 puzzle made of Iznik-style glazed tiles. Classic, Daily, Casual, Tempo and Zen; five modes, four tile themes. No ads, no rush."
+    "tr": "İznik çini karolardan bir 4×4 bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, yedi çini teması. Reklam yok, acele yok.",
+    "en": "A 4×4 puzzle made of Iznik-style glazed tiles. Classic, Daily, Casual, Tempo and Zen; five modes, seven tile themes. No ads, no rush."
   },
   "status": {
     "tr": "Şu an kapalı testte",
@@ -60,8 +60,8 @@
         "en": "World Tiles"
       },
       "text": {
-        "tr": "İznik Çini baştan açık. Azulejo, Talavera ve Delft, Classic'te rütbe atladıkça açılır.",
-        "en": "Iznik Tile is open from the start. Azulejo, Talavera and Delft open as you rank up in Classic."
+        "tr": "İznik Çini baştan açık. Azulejo, Talavera, Delft, Zellige, İsfahan ve Imari, Classic'te rütbe atladıkça açılır.",
+        "en": "Iznik Tile is open from the start. Azulejo, Talavera, Delft, Zellige, Isfahan and Imari open as you rank up in Classic."
       }
     }
   ],
