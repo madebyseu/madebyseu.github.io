@@ -99,12 +99,12 @@
     },
     {
       "title": {
-        "tr": "Kişiyi tanımlamayan istatistik",
-        "en": "Anonymous statistics"
+        "tr": "Kişiyi tanımlamayan istatistik ve çökme raporu",
+        "en": "Anonymous statistics and crash reports"
       },
       "text": {
-        "tr": "Uygulamayı geliştirmek için Firebase ile kişiyi tanımlamayan kullanım sayıları toplanır.",
-        "en": "Anonymous usage counts are collected with Firebase to improve the app."
+        "tr": "Uygulamayı geliştirmek için Firebase ile kişiyi tanımlamayan kullanım sayıları ve çökme raporları toplanır. Müşteri adı ve telefonu bunlara girmez.",
+        "en": "Anonymous usage counts and crash reports are collected with Firebase to improve the app. Customer names and phone numbers are never included."
       }
     }
   ],
