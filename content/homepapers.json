@@ -1,11 +1,11 @@
 {
   "_note": "Bu dosya Homepapers (eski adıyla CepArşiv) sayfasının ve ana sayfadaki kartının içeriğidir. Düzenledikten sonra: python3 tools/build.py",
   "order": 7,
-  "slug": "ceparsiv",
+  "slug": "homepapers",
   "name": "Homepapers",
   "has_page": true,
-  "link": "/ceparsiv/",
-  "privacy": "/ceparsiv-privacy/",
+  "link": "/homepapers/",
+  "privacy": "/homepapers-privacy/",
   "play_url": "https://play.google.com/store/apps/details?id=com.seustudios.ceparsiv",
   "card": {
     "tr": "Belge, fatura ve eşyalar için kişisel arşiv. İnternetsiz fatura okuma, şifreli kayıt, parolalı yedek.",
