@@ -150,7 +150,7 @@
   ],
   "screenshots": [
     "img/ana.webp",
-    "img/detay.webp"
+    "img/musteri.webp"
   ],
   "theme_color": "#16181D",
   "style_vars": "--bg:#F7F5F0;--surface:#FFFFFF;--sunk:#EFEDE8;--ink:#16181D;--muted:#5E584E;--line:#E2DDD3;--line-strong:#CFC8BA;--dot:rgba(22,24,29,.05);--accent:#0F6B3F;--link:#16181D;--link-hover:#000000;--btn:#16181D;--btn-ink:#FFFFFF;--shadow:0 1px 2px rgba(22,24,29,.05),0 10px 28px rgba(22,24,29,.06);--display:\"Manrope\",system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif;--display-weight:800;--body:\"Manrope\",system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif;--radius:20px;",
