@@ -70,6 +70,24 @@ def faq_section(a):
 '''
 
 
+def packages_section(a):
+    """Optional "packages" list ({"name", "price", "lines": [..]}) and "packages_note" in content/<slug>.json."""
+    if not a.get('packages'):
+        return ''
+    cards = ''.join(
+        f'<div class="card feature rv" style="--d:{i * 0.06:.2f}s"><span class="num">{t(p["price"])}</span>'
+        f'<h3>{t(p["name"])}</h3>' + ''.join(f'<p>{t(line)}</p>' for line in p['lines']) + '</div>'
+        for i, p in enumerate(a['packages']))
+    note = f'<p class="muted rv" style="margin-top:14px;font-size:14px">{t(a["packages_note"])}</p>' if a.get('packages_note') else ''
+    return f'''
+<section class="wrap section" style="padding-top:0">
+  <div class="section-head rv"><h2>{T('Paketler', 'Packages')}</h2></div>
+  <div class="features" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">{cards}</div>
+  {note}
+</section>
+'''
+
+
 def app_page(a):
     others = ''.join(f'<a href="{href(o)}"><img src="{logo(o)}" alt="" width="26" height="26">{o["name"]}</a>'
                      for o in APPS if o['slug'] != a['slug'] and o.get('link'))
@@ -134,7 +152,7 @@ def app_page(a):
   <div class="section-head rv"><h2>{T('Neler yapar?', 'What it does')}</h2></div>
   <div class="features">{feats}</div>
 </section>
-
+{packages_section(a)}
 <section id="gizlilik" class="wrap section" style="padding-top:0">
   <div class="privacy">
     <div class="intro rv">
