@@ -82,8 +82,8 @@
         "en": "No server"
       },
       "text": {
-        "tr": "İnternet yalnız isteğe bağlı aile paylaşımında, ailenin Google Drive klasörü için kullanılır; arşiv içerikleri şifreli gider ve hiçbir Homepapers sunucusuna gönderilmez.",
-        "en": "The internet is used only by optional family sharing, for the family's Google Drive folder; archive contents travel encrypted and are never sent to a Homepapers server."
+        "tr": "İnternet yalnız isteğe bağlı aile paylaşımı (ailenin Google Drive klasörü) ve Ayarlar'dan kapatabileceğiniz kullanım istatistikleri için kullanılır. Arşiv içerikleri istatistiklere girmez; aile paylaşımında şifreli gider ve hiçbir Homepapers sunucusuna gönderilmez.",
+        "en": "The internet is used only for optional family sharing (the family's Google Drive folder) and for usage statistics, which you can switch off in Settings. Archive contents are never part of the statistics; in family sharing they travel encrypted and are never sent to a Homepapers server."
       }
     },
     {
