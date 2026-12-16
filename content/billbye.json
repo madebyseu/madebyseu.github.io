@@ -181,8 +181,8 @@
         "en": "Does it use the internet?"
       },
       "a": {
-        "tr": "Yalnızca sen izin verirsen, tutar ve ad içermeyen kullanım istatistiği göndermek için. Bu ayar varsayılan olarak kapalı ve Ayarlar'dan istediğin zaman değiştirilir.",
-        "en": "Only if you allow it, to send usage statistics without amounts or names. It is off by default and you can change it any time in Settings."
+        "tr": "Çok az. Açılınca Google Play'e yeni bir sürüm olup olmadığını sorar; tutar ve ad içermeyen kullanım istatistiğini ise yalnızca sen izin verirsen gönderir. Yazdıkların telefonunda kalır ve uygulama internet olmadan da çalışır.",
+        "en": "Very little. When it opens, it asks Google Play whether there is a new version, and it sends usage statistics without amounts or names only if you allow it. What you enter stays on your phone, and the app works without internet too."
       }
     },
     {
