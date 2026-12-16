@@ -256,7 +256,7 @@
         <h1>Privacy Policy</h1>
         <p class="lead">This privacy policy explains how the Android app <strong>Makas: Berber Randevu Defteri</strong> (“Barber Appointment Book”), developed by SEU Studios, and its customer web page handle data, which device permissions it uses and why, and what control you have over your data.</p>
         <ul class="meta">
-          <li><strong>Last updated:</strong> <time datetime="2026-12-13">December 13, 2026</time></li>
+          <li><strong>Last updated:</strong> <time datetime="2026-12-16">December 16, 2026</time></li>
           <li><strong>Developer:</strong> SEU Studios</li>
           <li><strong>Package name:</strong> <code>com.seustudios.makas</code></li>
         </ul>
@@ -295,6 +295,10 @@
             <span class="ledger-value">90 days</span>
           </li>
           <li>
+            <span class="ledger-label">Update check<small>When opened, the app asks Google Play whether a new version exists; no appointment or customer data is sent.</small></span>
+            <span class="ledger-value">Google Play</span>
+          </li>
+          <li>
             <span class="ledger-label">Contacts access<small>The full contacts permission (<code>READ_CONTACTS</code>) is not requested; only the single contact you pick is read.</small></span>
             <span class="ledger-value">System picker</span>
           </li>
@@ -317,6 +321,7 @@
           <li><a href="#web">Customer Web Page (makas-seu.web.app)</a></li>
           <li><a href="#analitik">Usage Statistics (Google Analytics for Firebase)</a></li>
           <li><a href="#cokme">Crash Reports (Firebase Crashlytics)</a></li>
+          <li><a href="#guncelleme">App Updates (Google Play)</a></li>
           <li><a href="#yurtdisi">Servers and International Transfers</a></li>
           <li><a href="#bildirim-alarm">Notification and Alarm Permissions</a></li>
           <li><a href="#rehber">Picking a Contact (No <code>READ_CONTACTS</code> Permission)</a></li>
@@ -341,7 +346,7 @@
           <h2><span class="sec-num">02</span> Two Ways to Use Makas and Ad-Free Design</h2>
           <p>Makas's appointment book works on the phone without an internet connection. Online booking is optional; a barber who does not turn it on uses the app without an account.</p>
           <ul>
-            <li><strong>Book only (default):</strong> There is no account, sign-in or cloud sync. Appointments, customer names and phone numbers stay only on the phone. The app goes online only for the statistics and crash reports in sections 8 and 9.</li>
+            <li><strong>Book only (default):</strong> There is no account, sign-in or cloud sync. Appointments, customer names and phone numbers stay only on the phone. The app goes online only for the statistics and crash reports in sections 8 and 9 and for the Google Play update check in section 10.</li>
             <li><strong>Online booking (optional):</strong> If a barber signs in with Google and opens a shop, or a customer joins a shop with its code, the data listed in section 4 goes to Google Firebase servers.</li>
             <li><strong>Google backup (optional):</strong> If the barber turns it on, a copy of the book is backed up to the Makas account they signed in to with Google (section 5).</li>
             <li>The app shows no ads; the advertising ID (<code>AD_ID</code>), Privacy Sandbox advertising permissions, ad storage and personalization signals are turned off at the manifest level.</li>
@@ -412,8 +417,14 @@
           <h2><span class="sec-num">09</span> Crash Reports (Firebase Crashlytics)</h2>
           <p>If the app crashes, Firebase Crashlytics (Google LLC) sends a crash report so that we can find and fix the error: the stack trace (where in the code it crashed), app version, device model, Android version and a random installation ID assigned by Crashlytics. No customer name, phone number or appointment detail is added to the report. Reports are deleted after <strong>90 days</strong>.</p>
         </section>
+        <section id="guncelleme">
+          <h2><span class="sec-num">10</span> App Updates (Google Play)</h2>
+          <p>When Makas is opened or brought back to the foreground, it asks the Google Play Store app on the phone whether a newer version of Makas is available for this device (Google Play In-App Updates). Every new version published on Google Play is required: if there is one, the app shows an “Update to continue” screen, and Google Play downloads and installs the update.</p>
+          <p>Google Play sends this question to Google over its own connection. According to Google, it uses device information (for example the device model and Android version), the app version and the installed app modules; the data is encrypted in transit, is not shared with third parties and is deleted after a fixed retention period. This is governed by the <a href="https://play.google.com/about/play-terms/" rel="noopener noreferrer" target="_blank">Google Play Terms of Service</a> and <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google’s Privacy Policy</a>.</p>
+          <p>This information does not reach SEU Studios. Appointments, customer names, phone numbers and account details are never added to it. If there is no internet, no Google Play, or the app was not installed from Google Play, the question goes unanswered and the app opens normally.</p>
+        </section>
         <section id="yurtdisi">
-          <h2><span class="sec-num">10</span> Servers and International Transfers</h2>
+          <h2><span class="sec-num">11</span> Servers and International Transfers</h2>
           <ul>
             <li>When only the book is used, appointment and customer records are not sent from the phone to any server.</li>
             <li>Online booking and Google backup data are stored on Google's Firebase servers in Frankfurt (Germany, europe-west3) on behalf of SEU Studios. Notifications are delivered with Firebase Cloud Messaging.</li>
@@ -422,7 +433,7 @@
           <p>For Google's data processing terms for these services, see <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Privacy and Security</a> and the <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
         </section>
         <section id="bildirim-alarm">
-          <h2><span class="sec-num">11</span> Notification and Alarm Permissions</h2>
+          <h2><span class="sec-num">12</span> Notification and Alarm Permissions</h2>
           <p>Makas uses the following Android permissions so that on-device appointment reminders can be shown on time and online booking notifications (section 6) can be shown:</p>
           <ul>
             <li><code>POST_NOTIFICATIONS</code> (Android 13+): to show reminder notifications on your device for upcoming appointments.</li>
@@ -432,17 +443,17 @@
           <p>These permissions are not used for any other purpose. Reminders are set up entirely on the device.</p>
         </section>
         <section id="rehber">
-          <h2><span class="sec-num">12</span> <span>Picking a Contact (No <code>READ_CONTACTS</code> Permission)</span></h2>
+          <h2><span class="sec-num">13</span> <span>Picking a Contact (No <code>READ_CONTACTS</code> Permission)</span></h2>
           <p>When you tap the <strong>“Rehberden Seç”</strong> (“Pick from contacts”) button in the appointment details window, the app opens Android’s built-in contact picker (<code>ACTION_PICK</code>).</p>
           <p>Makas does not ask for the <code>READ_CONTACTS</code> permission to read your whole phone book. Only the name and phone number of the single contact you pick by hand at that moment are read, using a temporary system permission, and they are written into the related appointment record on the device when you save.</p>
         </section>
         <section id="pano">
-          <h2><span class="sec-num">13</span> Clipboard Phone Number Suggestion</h2>
+          <h2><span class="sec-num">14</span> Clipboard Phone Number Suggestion</h2>
           <p>When you open the customer details window, the app checks, on the device, only the text copied to the clipboard within the last 15 minutes, so that you can quickly add a number you copied from your call history.</p>
           <p>If the clipboard content matches a phone number format, it is shown to you as a one-tap suggestion button; unless you tap it, it is not saved, not read in the background and not transferred anywhere.</p>
         </section>
         <section id="paylasim-yedek">
-          <h2><span class="sec-num">14</span> WhatsApp Redirect, Sharing and Backup</h2>
+          <h2><span class="sec-num">15</span> WhatsApp Redirect, Sharing and Backup</h2>
           <ul>
             <li><strong>Write / Remind on WhatsApp (“WhatsApp'tan Yaz / Hatırlat”):</strong> Only when you tap the button, you are redirected to the WhatsApp app (through a <code>wa.me</code> link) with the selected number and the prepared message text. Whether to send the message is entirely under your control.</li>
             <li><strong>Share Free Slots (“Boş Saatleri Paylaş”):</strong> Only when you tap the button, the remaining free slots of that day are passed as text to the Android share menu.</li>
@@ -451,7 +462,7 @@
           </ul>
         </section>
         <section id="guvenlik">
-          <h2><span class="sec-num">15</span> Data Security</h2>
+          <h2><span class="sec-num">16</span> Data Security</h2>
           <ul>
             <li>Appointment records on the phone are kept in the app's private storage; other apps cannot access it.</li>
             <li>All communication with the server is encrypted with HTTPS (TLS). On the server, data is stored encrypted by Google.</li>
@@ -461,11 +472,11 @@
           </ul>
         </section>
         <section id="cocuklar">
-          <h2><span class="sec-num">16</span> Children’s Privacy</h2>
+          <h2><span class="sec-num">17</span> Children’s Privacy</h2>
           <p>Makas is a business app built for the daily work of adult barbers and hairdressers; it is not directed at children under 13 and does not knowingly collect any personal data from children under 13. If you believe someone under 13 is using the app, you can write to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>.</p>
         </section>
         <section id="silme">
-          <h2><span class="sec-num">17</span> Data Retention and Deletion</h2>
+          <h2><span class="sec-num">18</span> Data Retention and Deletion</h2>
           <ul>
             <li><strong>The book on the phone:</strong> You can delete an appointment from its time slot or details window. For all phone data, use Android <strong>Settings → Apps → Makas → Storage → Clear data</strong> or uninstall the app.</li>
             <li><strong>Automatic cleanup:</strong> Appointment requests (approved, declined, cancelled or unanswered) are deleted from the server automatically <strong>30 days</strong> after the appointment time, and unanswered shop and staff join requests after <strong>30 days</strong>. Customer (anonymous) accounts that are not opened for <strong>180 days</strong> are deleted together with their memberships and requests; the customer can join again at any time. The barber's book on their phone is not affected.</li>
@@ -477,16 +488,16 @@
           </ul>
         </section>
         <section id="haklar">
-          <h2><span class="sec-num">18</span> Your Rights Under the KVKK</h2>
+          <h2><span class="sec-num">19</span> Your Rights Under the KVKK</h2>
           <p>To exercise your rights listed in Article 11 of Türkiye's Personal Data Protection Law No. 6698 (KVKK), including learning whether your data is processed, requesting information, correction, deletion and objection, write to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>.</p>
           <p>A barber records customers' names and phone numbers for their own business and manages those records. For online booking, SEU Studios stores this data only to provide the service; it does not read, sell or use it for advertising. A customer can send requests about their record in a barber's book directly to that barber.</p>
         </section>
         <section id="barindirma">
-          <h2><span class="sec-num">19</span> Hosting of This Page</h2>
+          <h2><span class="sec-num">20</span> Hosting of This Page</h2>
           <p>This page is hosted on GitHub Pages. GitHub may process technical data related to accessing the page (for example, your IP address) under its own privacy policy. No cookies, analytics, ads or JavaScript are used on this page.</p>
         </section>
         <section id="degisiklikler">
-          <h2><span class="sec-num">20</span> Policy Changes</h2>
+          <h2><span class="sec-num">21</span> Policy Changes</h2>
           <p>This privacy policy may be updated when new features are added to the app or when legal requirements change. The current version is always published on this page, with the “Last updated” date at the top refreshed.</p>
         </section>
       </div>
