@@ -139,6 +139,16 @@
     },
     {
       "title": {
+        "tr": "Güncelleme denetimi",
+        "en": "Update check"
+      },
+      "text": {
+        "tr": "Uygulama açılınca Google Play'e yeni sürüm olup olmadığını sorar. Randevu ve müşteri bilgisi bu soruya girmez.",
+        "en": "When opened, the app asks Google Play whether a new version exists. No appointment or customer data is included."
+      }
+    },
+    {
+      "title": {
         "tr": "Kişiyi tanımlamayan istatistik ve çökme raporu",
         "en": "Anonymous statistics and crash reports"
       },
