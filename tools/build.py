@@ -49,7 +49,8 @@ def play_button(a):
 
 def visual(a):
     if a.get('screenshots'):
-        imgs = ''.join(f'<img src="{s}" alt="" width="540" height="960">' for s in a['screenshots'][:2])
+        w, h = a.get('screenshot_size', [540, 960])
+        imgs = ''.join(f'<img src="{s}" alt="" width="{w}" height="{h}">' for s in a['screenshots'][:2])
         frame = a.get('screenshot_frame', '#0F172A')
         return f'<div class="shots" style="--frame:{frame}">{imgs}</div>'
     return a.get('visual_html', '')
