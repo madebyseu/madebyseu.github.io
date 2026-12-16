@@ -1,0 +1,136 @@
+{
+  "_note": "Woven Roads sayfası ve ana sayfadaki durağı. Metinler gizlilik politikasından alınmış TASLAKTIR; oyunun anlatımını sahibi gözden geçirmeli. Düzenledikten sonra: python3 tools/build.py",
+  "order": 8,
+  "slug": "wovenroads",
+  "name": "Woven Roads",
+  "has_page": true,
+  "link": "/wovenroads/",
+  "privacy": "/wovenroads-privacy/",
+  "play_url": null,
+  "card": {
+    "tr": "Çevrimdışı oynanan oyun: haritaları aç, kilimlerini topla, başarımları kazan.",
+    "en": "An offline game: unlock maps, collect kilims, earn achievements."
+  },
+  "home_status": {
+    "tr": "Kapalı test",
+    "en": "Closed testing"
+  },
+  "line_color": "#C9473F",
+  "card_accent": "#B3342F",
+  "kicker": {
+    "tr": "Çevrimdışı oyun · Android",
+    "en": "Offline game · Android"
+  },
+  "description": {
+    "tr": "Woven Roads: çevrimdışı çalışan Android oyunu. Hesap, reklam ve analiz aracı yok; skorların ve kayıtların yalnızca telefonunda durur.",
+    "en": "Woven Roads: an Android game that works offline. No account, ads or analytics; your scores and saves stay on your phone."
+  },
+  "lead": {
+    "tr": "Haritaları aç, kilimlerini topla, başarımları kazan. Oyun internet izni istemez; skorların, kayıtların ve yarım kalan oyunun yalnızca telefonunda durur.",
+    "en": "Unlock maps, collect kilims, earn achievements. The game asks for no internet permission; your scores, saves and unfinished game stay on your phone."
+  },
+  "status": {
+    "tr": "Şu an kapalı testte",
+    "en": "Currently in closed testing"
+  },
+  "features": [
+    {
+      "title": {
+        "tr": "Çevrimdışı oynanır",
+        "en": "Plays offline"
+      },
+      "text": {
+        "tr": "Oyun internet izni istemez ve hiçbir sunucuya bağlanmaz.",
+        "en": "The game asks for no internet permission and connects to no server."
+      }
+    },
+    {
+      "title": {
+        "tr": "Haritalar, kilimler, başarımlar",
+        "en": "Maps, kilims, achievements"
+      },
+      "text": {
+        "tr": "Açtığın haritalar, kilimlerin, başarımların ve skorların oyunda tutulur; yarım kalan oyun kaldığı yerden devam eder.",
+        "en": "Your unlocked maps, kilims, achievements and scores are kept in the game, and an unfinished game picks up where you left it."
+      }
+    },
+    {
+      "title": {
+        "tr": "Resim ve video paylaş",
+        "en": "Share pictures and videos"
+      },
+      "text": {
+        "tr": "Paylaş düğmesi resmi ya da videoyu cihazına kaydeder ve Android’in paylaşım menüsünü açar; nereye göndereceğini sen seçersin.",
+        "en": "The Share button saves the picture or video on your device and opens the Android share menu; you choose where it goes."
+      }
+    },
+    {
+      "title": {
+        "tr": "Arkadaş kodu",
+        "en": "Friend code"
+      },
+      "text": {
+        "tr": "Arkadaş kodunu kopyalayıp istediğin yere yapıştırırsın. Oyun bu kodu bize göndermez.",
+        "en": "Copy your friend code and paste it wherever you like. The game does not send it to us."
+      }
+    }
+  ],
+  "privacy_facts": [
+    {
+      "title": {
+        "tr": "Çevrimdışı çalışır",
+        "en": "Works offline"
+      },
+      "text": {
+        "tr": "İnternet izni yoktur; oyun hiçbir sunucuya bağlanmaz ve bize bilgi gönderemez.",
+        "en": "There is no internet permission; the game connects to no server and cannot send us anything."
+      }
+    },
+    {
+      "title": {
+        "tr": "Hesap, reklam, analiz yok",
+        "en": "No account, ads or analytics"
+      },
+      "text": {
+        "tr": "Üyelik ya da giriş yok. Reklam, analiz, çökme raporlama veya izleme aracı yok.",
+        "en": "No sign-up or sign-in. No advertising, analytics, crash reporting or tracking tools."
+      }
+    },
+    {
+      "title": {
+        "tr": "Veriler cihazda",
+        "en": "Data on your device"
+      },
+      "text": {
+        "tr": "Skorların, haritaların, kilimlerin ve ayarların yalnızca cihazındaki uygulama klasöründe tutulur. Uygulamayı silince kayıtlar da silinir.",
+        "en": "Scores, maps, kilims and settings live only in the app’s folder on your device. Uninstalling removes the saves."
+      }
+    },
+    {
+      "title": {
+        "tr": "Tek izin: titreşim",
+        "en": "One permission: vibration"
+      },
+      "text": {
+        "tr": "Uygulama yalnızca titreşim iznini kullanır.",
+        "en": "The app uses only the vibration permission."
+      }
+    },
+    {
+      "title": {
+        "tr": "13 yaş ve üzeri",
+        "en": "Ages 13 and over"
+      },
+      "text": {
+        "tr": "Oyun 13 yaş ve üzeri için tasarlandı ve kimseden veri toplamaz.",
+        "en": "The game is designed for ages 13 and over and collects no data from anyone."
+      }
+    }
+  ],
+  "theme_color": "#F6EEDF",
+  "style_vars": "--bg:#F6EEDF;--surface:#FFFBF3;--sunk:#EFE2CB;--ink:#2B1D18;--muted:#6B5549;--line:rgba(43,29,24,.16);--line-strong:rgba(43,29,24,.36);--dot:rgba(43,29,24,.05);--accent:#B3342F;--link:#2B1D18;--link-hover:#000000;--btn:#B3342F;--btn-ink:#FFFFFF;--shadow:0 1px 2px rgba(43,29,24,.06),0 12px 28px rgba(43,29,24,.10);--display:\"Nunito\",\"Arial Rounded MT Bold\",system-ui,sans-serif;--display-weight:800;--track:-0.01em;--radius:20px;",
+  "style_extra": ".weave{position:relative;aspect-ratio:1;width:min(100%,380px);margin-inline:auto;border-radius:40px;background:#F6E8D1;overflow:hidden;box-shadow:var(--shadow);display:grid;place-items:center}.weave i{position:absolute;display:block;border-radius:12px}.weave .h1{left:-8%;right:-8%;top:20%;height:15%;background:#F2C979}.weave .h2{left:-8%;right:-8%;top:62%;height:15%;background:#4FA79B}.weave .v1{top:-8%;bottom:-8%;left:20%;width:15%;background:#E2655F}.weave .v2{top:-8%;bottom:-8%;left:64%;width:15%;background:#9E292A}.weave img{position:relative;width:46%;height:auto;border-radius:22%;box-shadow:0 16px 36px rgba(43,29,24,.28)}",
+  "visual_html": "<div class=\"weave\" aria-hidden=\"true\"><i class=\"h1\"></i><i class=\"h2\"></i><i class=\"v1\"></i><i class=\"v2\"></i><img src=\"/assets/logos/wovenroads.png\" alt=\"\" width=\"192\" height=\"192\"></div>",
+  "under_lead_html": "",
+  "dark_hero_band": false
+}
