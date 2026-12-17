@@ -1,5 +1,5 @@
 {
-  "_note": "Woven Roads sayfası ve ana sayfadaki durağı. Metinler gizlilik politikasından alınmış TASLAKTIR; oyunun anlatımını sahibi gözden geçirmeli. Düzenledikten sonra: python3 tools/build.py",
+  "_note": "Woven Roads sayfası. Metinler Play Console'daki mağaza açıklamasından ve gizlilik politikasından alındı. Düzenledikten sonra: python3 tools/build.py",
   "order": 8,
   "slug": "wovenroads",
   "name": "Woven Roads",
@@ -8,8 +8,8 @@
   "privacy": "/wovenroads-privacy/",
   "play_url": null,
   "card": {
-    "tr": "Çevrimdışı oynanan oyun: haritaları aç, kilimlerini topla, başarımları kazan.",
-    "en": "An offline game: unlock maps, collect kilims, earn achievements."
+    "tr": "Yolları parmağınla çiz, trafiği akıt, şehrini kilim gibi doku. Reklamsız, çevrimdışı.",
+    "en": "Draw the roads with your finger, keep traffic moving, weave your city into a kilim. No ads, offline."
   },
   "home_status": {
     "tr": "Kapalı test",
@@ -18,16 +18,16 @@
   "line_color": "#C9473F",
   "card_accent": "#B3342F",
   "kicker": {
-    "tr": "Çevrimdışı oyun · Android",
-    "en": "Offline game · Android"
+    "tr": "Yol çizme oyunu · Android",
+    "en": "Road-drawing game · Android"
   },
   "description": {
-    "tr": "Woven Roads: çevrimdışı çalışan Android oyunu. Hesap, reklam ve analiz aracı yok; skorların ve kayıtların yalnızca telefonunda durur.",
-    "en": "Woven Roads: an Android game that works offline. No account, ads or analytics; your scores and saves stay on your phone."
+    "tr": "Woven Roads: yolları parmağınla çizdiğin sakin ama düşündüren bir şehir trafiği oyunu. Türkiye'den 12 şehir, reklam yok, çevrimdışı oynanır.",
+    "en": "Woven Roads: a calm but thoughtful city-traffic game where you draw the roads with your finger. 12 cities from Türkiye, no ads, plays offline."
   },
   "lead": {
-    "tr": "Haritaları aç, kilimlerini topla, başarımları kazan. Oyun internet izni istemez; skorların, kayıtların ve yarım kalan oyunun yalnızca telefonunda durur.",
-    "en": "Unlock maps, collect kilims, earn achievements. The game asks for no internet permission; your scores, saves and unfinished game stay on your phone."
+    "tr": "Her ev, kendi rengindeki binaya araba gönderir. Sen yolları çizer, siler, yeniden kurarsın. Haftalar geçtikçe şehir büyür; bir bina çok uzun beklerse şehir durur. Kaç hafta dayanabilirsin?",
+    "en": "Every house sends cars to the building of its own colour. You draw, erase and rebuild the roads. The city grows week by week, and if a building waits too long, the city stops. How many weeks can you last?"
   },
   "status": {
     "tr": "Şu an kapalı testte",
@@ -36,42 +36,62 @@
   "features": [
     {
       "title": {
-        "tr": "Çevrimdışı oynanır",
-        "en": "Plays offline"
+        "tr": "Yolları parmağınla çiz",
+        "en": "Draw the roads with your finger"
       },
       "text": {
-        "tr": "Oyun internet izni istemez ve hiçbir sunucuya bağlanmaz.",
-        "en": "The game asks for no internet permission and connects to no server."
+        "tr": "Yol karon sınırlı. Yolları çiz, sil, yeniden kur; haftalar geçtikçe yeni evler, yeni renkler ve daha çok araba gelir.",
+        "en": "Your road tiles are limited. Draw, erase and rebuild; as the weeks pass, new houses, new colours and more cars arrive."
       }
     },
     {
       "title": {
-        "tr": "Haritalar, kilimler, başarımlar",
-        "en": "Maps, kilims, achievements"
+        "tr": "Türkiye'den 12 şehir",
+        "en": "12 cities from Türkiye"
       },
       "text": {
-        "tr": "Açtığın haritalar, kilimlerin, başarımların ve skorların oyunda tutulur; yarım kalan oyun kaldığı yerden devam eder.",
-        "en": "Your unlocked maps, kilims, achievements and scores are kept in the game, and an unfinished game picks up where you left it."
+        "tr": "İzmir'den Van'a her şehir yeni bir kural getirir: vapur, teleferik, yokuşlar, tüneller, tramvay. Şehir haritaları gerçek yerlerden esinlenen, sadeleştirilmiş çizimlerdir. Yanında beş klasik harita daha var.",
+        "en": "From İzmir to Van, each city brings a new rule: ferries, cable cars, slopes, tunnels, trams. The maps are simplified drawings inspired by real places. Five classic maps come along too."
       }
     },
     {
       "title": {
-        "tr": "Resim ve video paylaş",
-        "en": "Share pictures and videos"
+        "tr": "Her oyun bir kilime dönüşür",
+        "en": "Every game turns into a kilim"
       },
       "text": {
-        "tr": "Paylaş düğmesi resmi ya da videoyu cihazına kaydeder ve Android’in paylaşım menüsünü açar; nereye göndereceğini sen seçersin.",
-        "en": "The Share button saves the picture or video on your device and opens the Android share menu; you choose where it goes."
+        "tr": "Oyun bitince yol ağın bir kilim desenine dokunur ve Kilim Defteri'nde saklanır. Şehrinin kısa videosunu izleyip paylaşabilirsin.",
+        "en": "When the game ends, your road network is woven into a kilim pattern and kept in your Kilim Book. You can watch and share a short video of your city."
       }
     },
     {
       "title": {
-        "tr": "Arkadaş kodu",
-        "en": "Friend code"
+        "tr": "Canlı bir şehir",
+        "en": "A living city"
       },
       "text": {
-        "tr": "Arkadaş kodunu kopyalayıp istediğin yere yapıştırırsın. Oyun bu kodu bize göndermez.",
-        "en": "Copy your friend code and paste it wherever you like. The game does not send it to us."
+        "tr": "Sabah ve akşam yoğun saatler, sakin geceler; sis, kar, rüzgâr. Evler zamanla apartmana döner. Köprü, tünel, ışık ve ekspres yol kullanırsın; her hafta iki karttan birini seçersin.",
+        "en": "Busy mornings and evenings, calm nights; fog, snow, wind. Houses grow into apartments. You use bridges, tunnels, lights and express roads, and pick one of two cards every week."
+      }
+    },
+    {
+      "title": {
+        "tr": "Nasıl istersen öyle oyna",
+        "en": "Play it your way"
+      },
+      "text": {
+        "tr": "Klasik modda dayanabildiğin kadar dayan. Günlük ve Haftalık Rota'da herkese aynı şehir verilir. Bulmaca modunda süre yok: 62 kısa bölüm, her biri üç yıldıza kadar. Arkadaşına kod gönder, aynı şehri o da denesin.",
+        "en": "In Classic, last as long as you can. Daily and Weekly Route give everyone the same city. Puzzle mode has no timer: 62 short levels, up to three stars each. Send a friend a code and they can try the same city."
+      }
+    },
+    {
+      "title": {
+        "tr": "Herkes için",
+        "en": "For everyone"
+      },
+      "text": {
+        "tr": "Renk körlüğüne uygun tema ve şekilli işaretler, yazı boyutu ve hareketi azaltma ayarları var. 36 başarım ve dokumacı rütbeleri. Türkçe ve İngilizce.",
+        "en": "A colour-blind-friendly theme with shaped markers, plus text size and reduced-motion settings. 36 achievements and weaver ranks. Turkish and English."
       }
     }
   ],
