@@ -1,0 +1,60 @@
+{
+  "_note": "Stüdyo (ana sayfa, üst/alt bilgi) metinleri. Uygulamaya ait her şey content/<uygulama>.json içindedir. Düzenledikten sonra: python3 tools/build.py. Her metin {tr, en} birlikte güncellenir.",
+  "email": "madebyseu@gmail.com",
+  "tagline": {"tr": "Android uygulamaları", "en": "Android apps"},
+  "title": {"tr": "SEU Studios · Sade Android uygulamaları", "en": "SEU Studios · Simple Android apps"},
+  "og_title": {"tr": "SEU Studios", "en": "SEU Studios"},
+  "og_description": {"tr": "Tek işi iyi yapan, az izin isteyen Android uygulamaları.", "en": "Android apps that do one job well and ask for little."},
+  "hero": {
+    "place": {"tr": "Bağımsız stüdyo, Türkiye", "en": "Independent studio, Türkiye"},
+    "h1": {"tr": "Tek işi iyi yapan, az izin isteyen Android uygulamaları.", "en": "Android apps that do one job well and ask for little."},
+    "lead": {"tr": "Berber randevusundan apartman aidatına, abonelik takibinden bulmacalara. Her uygulamanın gizlilik politikası sade bir dille yazılmış ve herkese açık.", "en": "From barber bookings to building dues, from subscriptions to puzzles. Every app has a privacy policy written in plain language, open to everyone."}
+  },
+  "apps": {
+    "title": {"tr": "Uygulamalar", "en": "Apps"},
+    "intro": {"tr": "Her uygulamanın kendi sayfası, rengi ve gizlilik politikası var. Düz çizgi Google Play’de yayında olanları, kesik çizgi kapalı testte olanları gösterir.", "en": "Every app has its own page, colour and privacy policy. A solid line marks apps on Google Play; a dashed line marks apps in closed testing."},
+    "group_live": {"tr": "Google Play’de", "en": "On Google Play"},
+    "group_test": {"tr": "Kapalı testte", "en": "In closed testing"},
+    "group_soon": {"tr": "Yakında", "en": "Coming soon"},
+    "map_label": {"tr": "Uygulama hattı", "en": "App line"}
+  },
+  "how": {
+    "title": {"tr": "Nasıl yapıyoruz", "en": "How we build"},
+    "items": [
+      {"title": {"tr": "Önce telefonda", "en": "Device first"}, "text": {"tr": "Verileriniz mümkün olduğunca telefonunuzda kalır.", "en": "Wherever possible, your data stays on your phone."}},
+      {"title": {"tr": "Az izin", "en": "Few permissions"}, "text": {"tr": "Yalnızca işin gerektirdiği izni ister, nedenini söyleriz.", "en": "We ask only for what the job needs, and say why."}},
+      {"title": {"tr": "Sade gizlilik", "en": "Plain privacy"}, "text": {"tr": "Her uygulamanın herkese açık, anlaşılır bir gizlilik politikası var.", "en": "Every app has a public privacy policy in plain language."}},
+      {"title": {"tr": "Tek iş", "en": "One job"}, "text": {"tr": "Az ekran, net düğmeler. Uygulama işini yapar ve yolunuzdan çekilir.", "en": "Few screens, clear buttons. The app does its job and gets out of the way."}}
+    ]
+  },
+  "contact": {
+    "title": {"tr": "Bir sorun mu var, bir fikir mi?", "en": "A problem, an idea?"},
+    "text": {"tr": "Geri bildirim, hata bildirimi, iş birliği ya da kapalı testlere katılmak için bize yazın.", "en": "Write to us for feedback, bug reports, partnerships or to join a closed test."},
+    "button": {"tr": "E-posta gönder", "en": "Send an email"}
+  },
+  "test_signup": true,
+  "test": {
+    "cta": {"tr": "Kapalı teste katıl", "en": "Join the closed test"},
+    "subject": {"tr": "{app} kapalı test", "en": "{app} closed test"},
+    "body": {"tr": "Merhaba, {app} kapalı testine katılmak istiyorum. Google Play’de kullandığım e-posta adresim: ", "en": "Hello, I would like to join the {app} closed test. The email address I use on Google Play: "},
+    "note": {"tr": "Kapalı test: Google Play davetiyle katılınır. Kullandığınız Google hesabının e-postasını bize yazın.", "en": "Closed test: you join by invitation on Google Play. Email us the address of your Google account."}
+  },
+  "nav": {
+    "apps": {"tr": "Uygulamalar", "en": "Apps"},
+    "contact": {"tr": "İletişim", "en": "Contact"},
+    "privacy": {"tr": "Gizlilik", "en": "Privacy"},
+    "skip": {"tr": "İçeriğe geç", "en": "Skip to content"},
+    "menu": {"tr": "Ana menü", "en": "Main menu"},
+    "lang": {"tr": "Dil", "en": "Language"}
+  },
+  "footer": {
+    "privacy_label": {"tr": "Gizlilik politikaları", "en": "Privacy policies"},
+    "apps_label": {"tr": "Uygulamalar", "en": "Apps"},
+    "legal": {"tr": "© 2026 SEU Studios", "en": "© 2026 SEU Studios"}
+  },
+  "lang_bar": {
+    "text": {"tr": "This site is also available in English.", "en": "Bu site Türkçe de okunabilir."},
+    "go": {"tr": "Switch to English", "en": "Türkçeye geç"},
+    "close": {"tr": "Kapat", "en": "Dismiss"}
+  }
+}
