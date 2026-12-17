@@ -8,7 +8,7 @@
   "privacy": "/karo4-privacy/",
   "play_url": null,
   "card": {
-    "tr": "4×4 kaydırmalı bulmaca. Classic, Günlük, Casual, Tempo ve Zen; beş mod, tamamı reklamsız.",
+    "tr": "4×4 kaydırmalı bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, tamamı reklamsız.",
     "en": "A 4×4 sliding tile puzzle. Classic, Daily, Casual, Tempo and Zen; five modes, all ad-free."
   },
   "home_status": {
@@ -26,7 +26,7 @@
     "en": "Karo4: a free, ad-free 4×4 sliding tile puzzle. Slide, wrap around the edge, match. Five modes, 37 themes."
   },
   "lead": {
-    "tr": "Kaydır, sar, eşleştir: kenardan çıkan karo karşı kenardan girer. Classic, Günlük, Casual, Tempo ve Zen; beş mod, 37 tema. Reklam yok, acele yok.",
+    "tr": "Kaydır, sar, eşleştir: kenardan çıkan karo karşı kenardan girer. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, 37 tema. Reklam yok, acele yok.",
     "en": "Slide, wrap, match: a tile that leaves one edge comes back on the other. Classic, Daily, Casual, Tempo and Zen; five modes, 37 themes. No ads, no rush."
   },
   "status": {
@@ -40,7 +40,7 @@
         "en": "Five modes"
       },
       "text": {
-        "tr": "Classic, Günlük, Casual, Tempo ve Zen. Her ruh haline bir oyun.",
+        "tr": "Klasik, Günlük, Rahat, Tempo ve Zen. Her ruh haline bir oyun.",
         "en": "Classic, Daily, Casual, Tempo and Zen. A game for every mood."
       }
     },
