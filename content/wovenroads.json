@@ -1,0 +1,156 @@
+{
+  "_note": "Woven Roads sayfası. Metinler Play Console'daki mağaza açıklamasından ve gizlilik politikasından alındı. Düzenledikten sonra: python3 tools/build.py",
+  "order": 8,
+  "slug": "wovenroads",
+  "name": "Woven Roads",
+  "has_page": true,
+  "link": "/wovenroads/",
+  "privacy": "/wovenroads-privacy/",
+  "play_url": null,
+  "card": {
+    "tr": "Yolları parmağınla çiz, trafiği akıt, şehrini kilim gibi doku. Reklamsız, çevrimdışı.",
+    "en": "Draw the roads with your finger, keep traffic moving, weave your city into a kilim. No ads, offline."
+  },
+  "home_status": {
+    "tr": "Kapalı test",
+    "en": "Closed testing"
+  },
+  "line_color": "#C9473F",
+  "card_accent": "#B3342F",
+  "kicker": {
+    "tr": "Yol çizme oyunu · Android",
+    "en": "Road-drawing game · Android"
+  },
+  "description": {
+    "tr": "Woven Roads: yolları parmağınla çizdiğin sakin ama düşündüren bir şehir trafiği oyunu. Türkiye'den 12 şehir, reklam yok, çevrimdışı oynanır.",
+    "en": "Woven Roads: a calm but thoughtful city-traffic game where you draw the roads with your finger. 12 cities from Türkiye, no ads, plays offline."
+  },
+  "lead": {
+    "tr": "Her ev, kendi rengindeki binaya araba gönderir. Sen yolları çizer, siler, yeniden kurarsın. Haftalar geçtikçe şehir büyür; bir bina çok uzun beklerse şehir durur. Kaç hafta dayanabilirsin?",
+    "en": "Every house sends cars to the building of its own colour. You draw, erase and rebuild the roads. The city grows week by week, and if a building waits too long, the city stops. How many weeks can you last?"
+  },
+  "status": {
+    "tr": "Şu an kapalı testte",
+    "en": "Currently in closed testing"
+  },
+  "features": [
+    {
+      "title": {
+        "tr": "Yolları parmağınla çiz",
+        "en": "Draw the roads with your finger"
+      },
+      "text": {
+        "tr": "Yol karon sınırlı. Yolları çiz, sil, yeniden kur; haftalar geçtikçe yeni evler, yeni renkler ve daha çok araba gelir.",
+        "en": "Your road tiles are limited. Draw, erase and rebuild; as the weeks pass, new houses, new colours and more cars arrive."
+      }
+    },
+    {
+      "title": {
+        "tr": "Türkiye'den 12 şehir",
+        "en": "12 cities from Türkiye"
+      },
+      "text": {
+        "tr": "İzmir'den Van'a her şehir yeni bir kural getirir: vapur, teleferik, yokuşlar, tüneller, tramvay. Şehir haritaları gerçek yerlerden esinlenen, sadeleştirilmiş çizimlerdir. Yanında beş klasik harita daha var.",
+        "en": "From İzmir to Van, each city brings a new rule: ferries, cable cars, slopes, tunnels, trams. The maps are simplified drawings inspired by real places. Five classic maps come along too."
+      }
+    },
+    {
+      "title": {
+        "tr": "Her oyun bir kilime dönüşür",
+        "en": "Every game turns into a kilim"
+      },
+      "text": {
+        "tr": "Oyun bitince yol ağın bir kilim desenine dokunur ve Kilim Defteri'nde saklanır. Şehrinin kısa videosunu izleyip paylaşabilirsin.",
+        "en": "When the game ends, your road network is woven into a kilim pattern and kept in your Kilim Book. You can watch and share a short video of your city."
+      }
+    },
+    {
+      "title": {
+        "tr": "Canlı bir şehir",
+        "en": "A living city"
+      },
+      "text": {
+        "tr": "Sabah ve akşam yoğun saatler, sakin geceler; sis, kar, rüzgâr. Evler zamanla apartmana döner. Köprü, tünel, ışık ve ekspres yol kullanırsın; her hafta iki karttan birini seçersin.",
+        "en": "Busy mornings and evenings, calm nights; fog, snow, wind. Houses grow into apartments. You use bridges, tunnels, lights and express roads, and pick one of two cards every week."
+      }
+    },
+    {
+      "title": {
+        "tr": "Nasıl istersen öyle oyna",
+        "en": "Play it your way"
+      },
+      "text": {
+        "tr": "Klasik modda dayanabildiğin kadar dayan. Günlük ve Haftalık Rota'da herkese aynı şehir verilir. Bulmaca modunda süre yok: 62 kısa bölüm, her biri üç yıldıza kadar. Arkadaşına kod gönder, aynı şehri o da denesin.",
+        "en": "In Classic, last as long as you can. Daily and Weekly Route give everyone the same city. Puzzle mode has no timer: 62 short levels, up to three stars each. Send a friend a code and they can try the same city."
+      }
+    },
+    {
+      "title": {
+        "tr": "Herkes için",
+        "en": "For everyone"
+      },
+      "text": {
+        "tr": "Renk körlüğüne uygun tema ve şekilli işaretler, yazı boyutu ve hareketi azaltma ayarları var. 36 başarım ve dokumacı rütbeleri. Türkçe ve İngilizce.",
+        "en": "A colour-blind-friendly theme with shaped markers, plus text size and reduced-motion settings. 36 achievements and weaver ranks. Turkish and English."
+      }
+    }
+  ],
+  "privacy_facts": [
+    {
+      "title": {
+        "tr": "Çevrimdışı çalışır",
+        "en": "Works offline"
+      },
+      "text": {
+        "tr": "İnternet izni yoktur; oyun hiçbir sunucuya bağlanmaz ve bize bilgi gönderemez.",
+        "en": "There is no internet permission; the game connects to no server and cannot send us anything."
+      }
+    },
+    {
+      "title": {
+        "tr": "Hesap, reklam, analiz yok",
+        "en": "No account, ads or analytics"
+      },
+      "text": {
+        "tr": "Üyelik ya da giriş yok. Reklam, analiz, çökme raporlama veya izleme aracı yok.",
+        "en": "No sign-up or sign-in. No advertising, analytics, crash reporting or tracking tools."
+      }
+    },
+    {
+      "title": {
+        "tr": "Veriler cihazda",
+        "en": "Data on your device"
+      },
+      "text": {
+        "tr": "Skorların, haritaların, kilimlerin ve ayarların yalnızca cihazındaki uygulama klasöründe tutulur. Uygulamayı silince kayıtlar da silinir.",
+        "en": "Scores, maps, kilims and settings live only in the app’s folder on your device. Uninstalling removes the saves."
+      }
+    },
+    {
+      "title": {
+        "tr": "Tek izin: titreşim",
+        "en": "One permission: vibration"
+      },
+      "text": {
+        "tr": "Uygulama yalnızca titreşim iznini kullanır.",
+        "en": "The app uses only the vibration permission."
+      }
+    },
+    {
+      "title": {
+        "tr": "13 yaş ve üzeri",
+        "en": "Ages 13 and over"
+      },
+      "text": {
+        "tr": "Oyun 13 yaş ve üzeri için tasarlandı ve kimseden veri toplamaz.",
+        "en": "The game is designed for ages 13 and over and collects no data from anyone."
+      }
+    }
+  ],
+  "theme_color": "#F6EEDF",
+  "style_vars": "--bg:#F6EEDF;--surface:#FFFBF3;--sunk:#EFE2CB;--ink:#2B1D18;--muted:#6B5549;--line:rgba(43,29,24,.16);--line-strong:rgba(43,29,24,.36);--dot:rgba(43,29,24,.05);--accent:#B3342F;--link:#2B1D18;--link-hover:#000000;--btn:#B3342F;--btn-ink:#FFFFFF;--shadow:0 1px 2px rgba(43,29,24,.06),0 12px 28px rgba(43,29,24,.10);--display:\"Nunito\",\"Arial Rounded MT Bold\",system-ui,sans-serif;--display-weight:800;--track:-0.01em;--radius:20px;",
+  "style_extra": ".weave{position:relative;aspect-ratio:1;width:min(100%,380px);margin-inline:auto;border-radius:40px;background:#F6E8D1;overflow:hidden;box-shadow:var(--shadow);display:grid;place-items:center}.weave i{position:absolute;display:block;border-radius:12px}.weave .h1{left:-8%;right:-8%;top:20%;height:15%;background:#F2C979}.weave .h2{left:-8%;right:-8%;top:62%;height:15%;background:#4FA79B}.weave .v1{top:-8%;bottom:-8%;left:20%;width:15%;background:#E2655F}.weave .v2{top:-8%;bottom:-8%;left:64%;width:15%;background:#9E292A}.weave img{position:relative;width:46%;height:auto;border-radius:22%;box-shadow:0 16px 36px rgba(43,29,24,.28)}",
+  "visual_html": "<div class=\"weave\" aria-hidden=\"true\"><i class=\"h1\"></i><i class=\"h2\"></i><i class=\"v1\"></i><i class=\"v2\"></i><img src=\"/assets/logos/wovenroads.png\" alt=\"\" width=\"192\" height=\"192\"></div>",
+  "under_lead_html": "",
+  "dark_hero_band": false
+}
