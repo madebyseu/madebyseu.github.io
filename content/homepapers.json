@@ -60,8 +60,8 @@
         "en": "Reminders and backups"
       },
       "text": {
-        "tr": "Garanti bitişlerini hatırlatır. Parolalı yedeği istediğiniz yere kaydedin.",
-        "en": "Get reminded before warranties end. Save a password-protected backup wherever you like."
+        "tr": "Garanti bitişlerini hatırlatır. Tek parolayla şifreli yedeği istediğiniz yere kaydedin.",
+        "en": "Get reminded before warranties end. Save a backup encrypted with one password wherever you like."
       }
     }
   ],
@@ -82,8 +82,8 @@
         "en": "No server"
       },
       "text": {
-        "tr": "İnternet yalnız isteğe bağlı aile paylaşımı (ailenin Google Drive klasörü) ve Ayarlar'dan kapatabileceğiniz kullanım istatistikleri için kullanılır. Arşiv içerikleri istatistiklere girmez; aile paylaşımında şifreli gider ve hiçbir Homepapers sunucusuna gönderilmez.",
-        "en": "The internet is used only for optional family sharing (the family's Google Drive folder) and for usage statistics, which you can switch off in Settings. Archive contents are never part of the statistics; in family sharing they travel encrypted and are never sent to a Homepapers server."
+        "tr": "Ağ yalnız isteğe bağlı aile paylaşımı (evde aynı Wi-Fi'deki aile telefonları, istenirse ailenin Google Drive klasörü) ve Ayarlar'dan kapatabileceğiniz kullanım istatistikleri için kullanılır. Arşiv içerikleri istatistiklere girmez; aile paylaşımında şifreli gider ve hiçbir Homepapers sunucusuna gönderilmez.",
+        "en": "The network is used only for optional family sharing (family phones on the same Wi-Fi at home and, if you like, the family's Google Drive folder) and for usage statistics, which you can switch off in Settings. Archive contents are never part of the statistics; in family sharing they travel encrypted and are never sent to a Homepapers server."
       }
     },
     {
@@ -102,8 +102,8 @@
         "en": "Your backup, your place"
       },
       "text": {
-        "tr": "Parola korumalı yedek dosyası yalnızca seçtiğiniz konuma kaydedilir.",
-        "en": "The password-protected backup is saved only where you choose."
+        "tr": "Yedek varsayılan olarak parolayla şifrelidir ve yalnızca seçtiğiniz konuma kaydedilir.",
+        "en": "Backups are encrypted with your password by default and saved only where you choose."
       }
     }
   ],
