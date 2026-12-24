@@ -10,7 +10,10 @@
     "terms/",
     "en/terms/"
   ],
-  "developer": "SEU Studios",
+  "developer": {
+    "tr": "SEU Studios / Madebyseu (Bireysel Geliştirici)",
+    "en": "SEU Studios / Madebyseu (Independent Developer)"
+  },
   "play_url": null,
   "card": {
     "tr": "4×4 kaydırmalı bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, tamamen ücretsiz ve reklamsız.",
