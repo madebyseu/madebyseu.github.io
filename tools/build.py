@@ -111,6 +111,8 @@ def legal_links(a, L):
         key = x[3:] if is_en else x
         if key in LEGAL_LABELS:
             out.append((LEGAL_LABELS[key][1 if L == 'en' else 0], a['privacy'] + x))
+    if a.get('terms'):  # terms page with its own address in this repo, e.g. /makas-terms/ (EN under en/)
+        out.append((pick({'tr': 'Kullanım şartları', 'en': 'Terms of use'}, L), a['terms'] + ('en/' if L == 'en' else '')))
     return out
 
 
@@ -558,6 +560,10 @@ def sitemap():
         pv = a.get('privacy')
         if pv:
             for x in [pv, pv + 'en/'] + [pv + e for e in a.get('privacy_extra', [])]:
+                lines.append(entry(x))
+                n += 1
+        if a.get('terms'):
+            for x in [a['terms'], a['terms'] + 'en/']:
                 lines.append(entry(x))
                 n += 1
     lines.append('</urlset>')
