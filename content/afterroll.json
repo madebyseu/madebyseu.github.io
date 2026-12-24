@@ -67,6 +67,16 @@
         "tr": "Rulo, belirlediğiniz saatte herkese birlikte açılır; sürpriz bozulmaz.",
         "en": "The roll opens for everyone at the time you set; the surprise stays intact."
       }
+    },
+    {
+      "title": {
+        "tr": "İnternetsiz de çekin",
+        "en": "Shoot offline too"
+      },
+      "text": {
+        "tr": "İnternet yoksa da çekmeye devam edebilirsiniz; kareler bağlantı gelince arka planda yüklenir. Misafirler için hesap gerekmez.",
+        "en": "You can keep shooting without a connection; frames upload in the background once you are back online. Guests need no account."
+      }
     }
   ],
   "privacy_facts": [

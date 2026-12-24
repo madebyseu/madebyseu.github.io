@@ -71,6 +71,46 @@
         "tr": "İznik Çini baştan açık. Diğer 36 tema, Klasik modda rütbe atladıkça ücretsiz açılır. Tema paketlerinin kendi eşleşme efekti ve sesi var; hiçbir tema oyunda avantaj vermez.",
         "en": "Iznik Tile is open from the start. The other 36 themes open for free as you rank up in Classic mode. Theme packs have their own match effect and sound; no theme gives a gameplay advantage."
       }
+    },
+    {
+      "title": {
+        "tr": "Sayaç ve iki aşamalı kilit",
+        "en": "Counters and two-stage locks"
+      },
+      "text": {
+        "tr": "Yalnızca kaydırdığınız hattaki karoların sayacı düşer. Son hamlesinde eşleşmeyen karo önce tek eksende, sonra tamamen kilitlenir. 4'lü eşleşme o renkteki karolara +1 hamle verir.",
+        "en": "Only the tiles in the line you slide count down. A tile that fails to match on its last move locks on one axis first, then completely. A match of four gives +1 move to every tile of that colour."
+      }
+    },
+    {
+      "title": {
+        "tr": "Özel karolar",
+        "en": "Special tiles"
+      },
+      "text": {
+        "tr": "Gizemli Karo, çapraz iki renkli Bölünmüş Karo ve birlikte kayan Bağlı İkili stratejiyi derinleştirir. Klasik'te en fazla 3 rastgele güç ve eşleşmesiz hamleyi geri alan Geri Al var.",
+        "en": "The Mystery tile, the diagonal two-colour Split tile and the Linked pair, which slides as one, deepen the strategy. Classic adds up to 3 random power-ups and an Undo that takes back a move with no match."
+      }
+    },
+    {
+      "title": {
+        "tr": "Başarımlar ve sıralamalar",
+        "en": "Achievements and leaderboards"
+      },
+      "text": {
+        "tr": "14 başarım ilk eşleşmeden Platin rütbesine uzanır. İsterseniz Google Play Games ile Klasik, Günlük ve her Tempo parçasında sıralamaya katılırsınız; giriş olmadan da oyun tam oynanır.",
+        "en": "14 achievements run from the first match to the Platinum rank. If you like, join the Klasik, Daily and every Tempo track leaderboard through Google Play Games; the game plays in full without signing in."
+      }
+    },
+    {
+      "title": {
+        "tr": "Erişilebilir tasarım",
+        "en": "Accessible design"
+      },
+      "text": {
+        "tr": "Her renk için ayrı bir motif (renk körlüğü dostu), otomatik kontrast koruması, hareketi azaltma anahtarı ve arka planda çalan müziğinizi kesmeyen ses düzeni.",
+        "en": "A distinct motif for every colour (colour-blind friendly), automatic contrast protection, a reduce-motion switch and an audio design that never cuts off the music playing in the background."
+      }
     }
   ],
   "privacy_facts": [
