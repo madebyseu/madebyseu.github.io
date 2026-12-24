@@ -6,10 +6,15 @@
   "has_page": true,
   "link": "/karo4/",
   "privacy": "/karo4-privacy/",
+  "privacy_extra": [
+    "terms/",
+    "en/terms/"
+  ],
+  "developer": "SEU Studios",
   "play_url": null,
   "card": {
-    "tr": "4×4 kaydırmalı bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, tamamı reklamsız.",
-    "en": "A 4×4 sliding tile puzzle. Classic, Daily, Casual, Tempo and Zen; five modes, all ad-free."
+    "tr": "4×4 kaydırmalı bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, tamamen ücretsiz ve reklamsız.",
+    "en": "A 4×4 sliding tile puzzle. Classic, Daily, Casual, Tempo and Zen; five modes, completely free and ad-free."
   },
   "home_status": {
     "tr": "Kapalı test",
@@ -18,16 +23,16 @@
   "name_style": "",
   "line_color": "#0E5E96",
   "kicker": {
-    "tr": "Android oyunu · Reklamsız",
-    "en": "Android game · Ad-free"
+    "tr": "Android oyunu · Ücretsiz · Reklamsız",
+    "en": "Android game · Free · Ad-free"
   },
   "description": {
-    "tr": "Karo4: ücretsiz ve reklamsız 4×4 kaydırmalı bulmaca. Kaydır, kenardan sar, eşleştir. Beş mod, 37 tema.",
-    "en": "Karo4: a free, ad-free 4×4 sliding tile puzzle. Slide, wrap around the edge, match. Five modes, 37 themes."
+    "tr": "Karo4: tamamen ücretsiz ve reklamsız 4×4 kaydırmalı bulmaca. Kaydır, kenardan sar, eşleştir. Beş mod, 37 tema, satın alma yok.",
+    "en": "Karo4: a completely free, ad-free 4×4 sliding tile puzzle. Slide, wrap around the edge, match. Five modes, 37 themes, nothing to buy."
   },
   "lead": {
-    "tr": "Kaydır, sar, eşleştir: kenardan çıkan karo karşı kenardan girer. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, 37 tema. Reklam yok, acele yok.",
-    "en": "Slide, wrap, match: a tile that leaves one edge comes back on the other. Classic, Daily, Casual, Tempo and Zen; five modes, 37 themes. No ads, no rush."
+    "tr": "Kaydır, sar, eşleştir: kenardan çıkan karo karşı kenardan girer. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, 37 tema. Reklam yok, satın alma yok, acele yok.",
+    "en": "Slide, wrap, match: a tile that leaves one edge comes back on the other. Classic, Daily, Casual, Tempo and Zen; five modes, 37 themes. No ads, nothing to buy, no rush."
   },
   "status": {
     "tr": "Şu an kapalı testte",
@@ -56,12 +61,12 @@
     },
     {
       "title": {
-        "tr": "37 tema",
-        "en": "37 themes"
+        "tr": "37 tema, hepsi ücretsiz",
+        "en": "37 themes, all free"
       },
       "text": {
-        "tr": "İznik Çini baştan açık; Azulejo, Talavera, Delft, Zellige, İsfahan ve Imari rütbe atladıkça ücretsiz açılır. 30 tema daha isteğe bağlı ücretli paketlerde; her paketin kendi eşleşme efekti ve sesi var, oyunda avantaj vermez.",
-        "en": "Iznik Tile is open from the start; Azulejo, Talavera, Delft, Zellige, Isfahan and Imari unlock free as you rank up. 30 more come in optional paid packs, each with its own match effect and sound and no gameplay advantage."
+        "tr": "İznik Çini baştan açık. Diğer 36 tema, Klasik modda rütbe atladıkça ücretsiz açılır. Tema paketlerinin kendi eşleşme efekti ve sesi var; hiçbir tema oyunda avantaj vermez.",
+        "en": "Iznik Tile is open from the start. The other 36 themes open for free as you rank up in Classic mode. Theme packs have their own match effect and sound; no theme gives a gameplay advantage."
       }
     }
   ],
@@ -72,28 +77,28 @@
         "en": "Saves on device"
       },
       "text": {
-        "tr": "Yarım kalan tahtalar, skorlar ve ayarlar telefonunuzda saklanır; SEU Studios sunucusuna gönderilmez. İsterseniz Google Play Games girişiyle ilerlemeniz kendi Google hesabınızda yedeklenir.",
-        "en": "Unfinished boards, scores and settings are kept on your phone and are not sent to any SEU Studios server. If you sign in to Google Play Games, your progress is backed up in your own Google account."
+        "tr": "Yarım kalan tahtalar, skorlar ve ayarlar telefonunuzda saklanır; SEU Studios sunucusuna gönderilmez. Hesap açmanız gerekmez.",
+        "en": "Unfinished boards, scores and settings are kept on your phone and are not sent to any SEU Studios server. You do not need an account."
       }
     },
     {
       "title": {
-        "tr": "Reklam yok · AD_ID yok",
-        "en": "No ads · No AD_ID"
+        "tr": "Reklam ve analitik yok",
+        "en": "No ads, no analytics"
       },
       "text": {
-        "tr": "Reklam SDK'sı yoktur; Android Reklam Kimliği izni kaldırılmıştır.",
-        "en": "No ad SDK; the Android advertising ID permission is removed."
+        "tr": "Oyunda reklam ve satın alma yoktur; kullanım istatistiği toplayan bir analitik aracı da yoktur. Android Reklam Kimliği izni istenmez.",
+        "en": "The game has no ads, no purchases and no analytics tool that collects usage statistics. It does not ask for the Android advertising ID permission."
       }
     },
     {
       "title": {
-        "tr": "İstatistik tek dokunuşla kapanır",
-        "en": "Statistics off in one tap"
+        "tr": "Google Play Games isteğe bağlı",
+        "en": "Google Play Games is optional"
       },
       "text": {
-        "tr": "Ayarlar > Kullanım İstatistikleri ile kapattığınızda kullanım istatistiği gönderilmez.",
-        "en": "Turn it off in Settings > Usage Statistics and no usage statistics are sent."
+        "tr": "Oyun bağlanmadan da tam oynanır. Yalnızca siz “Google Play Games’e Bağlan”a dokunursanız başarımlar, sıralamalar ve bulut kaydı açılır; bu veriler Google hesabınızla Google’da tutulur.",
+        "en": "The whole game works without it. Achievements, leaderboards and cloud save turn on only if you tap “Connect Google Play Games”; that data is kept by Google with your Google account."
       }
     }
   ],

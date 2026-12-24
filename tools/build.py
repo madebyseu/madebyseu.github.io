@@ -321,6 +321,8 @@ def faq_section(a, L):
 
 def support_section(a, L):
     links = ''.join(f'<li><a href="{u}">{label}</a></li>' for label, u in legal_links(a, L))
+    if a.get('developer'):  # optional: who is behind the app, name only (no address, no phone)
+        links += f'<li><span style="display:block;padding-block:16px">{pick({"tr": "Geliştirici: ", "en": "Developer: "}, L)}{esc(a["developer"])}</span></li>'
     links += f'<li><a href="mailto:{EMAIL}">{pick({"tr": "İletişim: ", "en": "Contact: "}, L)}{EMAIL}</a></li>'
     return f'''<section class="wrap section split support">
   <div class="split-head"><h2>{pick({'tr': 'Destek ve yasal', 'en': 'Support and legal'}, L)}</h2></div>
