@@ -6,6 +6,10 @@
   "has_page": true,
   "link": "/billbye/",
   "privacy": "/billbye-privacy/",
+  "privacy_extra": [
+    "terms/",
+    "en/terms/"
+  ],
   "play_url": null,
   "card": {
     "tr": "Abonelik ve taksitleri takip eder, yenilenmeden önce haber verir. Hesap yok, banka bağlantısı yok.",
@@ -40,8 +44,8 @@
         "en": "Breathing calendar"
       },
       "text": {
-        "tr": "Bu ayın sabit ödemesi, abonelik ve taksit ayrı ayrı. Önümüzdeki 12 ayda hangi taksitin ne zaman bittiğini ve ne kadar nefes açıldığını görürsün; yıllık ödemelerin hangi aya düştüğü de işaretli.",
-        "en": "This month's fixed payments, subscriptions and instalments apart. See which instalment ends when over the next 12 months and how much room it frees up; yearly payments are marked too."
+        "tr": "Bu ayın sabit ödemesi, abonelik ve taksit ayrı ayrı. Önümüzdeki 12 ya da 24 ayda hangi taksitin ne zaman bittiğini ve ne kadar nefes açıldığını görürsün; yıllık ödemelerin hangi aya düştüğü de işaretli.",
+        "en": "This month's fixed payments, subscriptions and instalments apart. See which instalment ends when over the next 12 or 24 months and how much room it frees up; yearly payments are marked too."
       }
     },
     {
@@ -118,12 +122,12 @@
     },
     {
       "title": {
-        "tr": "İstatistik yalnızca izinle",
-        "en": "Statistics only with consent"
+        "tr": "İnternet izni yok",
+        "en": "No internet permission"
       },
       "text": {
-        "tr": "Varsayılan kapalı. İzin verirsen yalnızca kullanım sayıları gider; tutar ve ad gitmez.",
-        "en": "Off by default. With consent only usage counts are sent, never amounts or names."
+        "tr": "Billbye kendi başına ağa bağlanamaz. Reklam ve kullanım istatistiği de yoktur.",
+        "en": "Billbye can't connect to a network by itself. There are no ads or usage statistics either."
       }
     },
     {
@@ -171,8 +175,8 @@
         "en": "Where are my records kept?"
       },
       "a": {
-        "tr": "Telefonunda. Hesap açmadığın için bizde bir kopyası yok. Telefonunun Android yedeklemesi açıksa kayıtların o yedeğe de girebilir.",
-        "en": "On your phone. You don't open an account, so we have no copy. If Android backup is on, your records may also be part of your phone's backup."
+        "tr": "Telefonunda. Hesap açmadığın için bizde bir kopyası yok. Google yedeğin açıksa ve ekran kilidin varsa kayıtların o yedeğe şifreli olarak girebilir (Android 9 ve üzeri).",
+        "en": "On your phone. You don't open an account, so we have no copy. With Google backup and a screen lock on, your records may be in that backup, encrypted (Android 9 and later)."
       }
     },
     {
@@ -181,8 +185,8 @@
         "en": "Does it use the internet?"
       },
       "a": {
-        "tr": "Çok az. Açılınca Google Play'e yeni bir sürüm olup olmadığını sorar; tutar ve ad içermeyen kullanım istatistiğini ise yalnızca sen izin verirsen gönderir. Yazdıkların telefonunda kalır ve uygulama internet olmadan da çalışır.",
-        "en": "Very little. When it opens, it asks Google Play whether there is a new version, and it sends usage statistics without amounts or names only if you allow it. What you enter stays on your phone, and the app works without internet too."
+        "tr": "Hayır, Billbye'ın internet izni yok. Yalnızca telefonundaki Google Play, yeni bir sürüm olup olmadığını kontrol eder. Yazdıkların bize gönderilmez ve uygulama internet olmadan da çalışır.",
+        "en": "No, Billbye has no internet permission. Only the Google Play app on your phone checks whether there is a new version. What you enter is not sent to us, and the app works without internet too."
       }
     },
     {
@@ -191,8 +195,8 @@
         "en": "Does it cost anything?"
       },
       "a": {
-        "tr": "Billbye'ı ücretsiz kullanırsın: 10 aboneliğe kadar, taksitler sınırsız. İstersen tek seferlik bir satın alımla Billbye Pro sınırsız abonelik ve birkaç ek özellik açar; almadan önce 7 gün ücretsiz denenebilir. Reklam yok, abonelik yok.",
-        "en": "Billbye is free to use for up to 10 subscriptions, with unlimited installments. If you like, a one-time Billbye Pro unlocks unlimited subscriptions and a few extras; you can try it free for 7 days first. No ads, no subscription."
+        "tr": "Hayır. Billbye tamamen ücretsiz; bütün özellikler herkese açık. Reklam ve uygulama içi satın alma yok.",
+        "en": "No. Billbye is completely free and every feature is open to everyone. There are no ads and no in-app purchases."
       }
     },
     {
