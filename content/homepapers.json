@@ -72,8 +72,8 @@
         "en": "No account"
       },
       "text": {
-        "tr": "Kullanıcı hesabı oluşturma veya oturum açma bulunmaz.",
-        "en": "No user account or sign-in."
+        "tr": "Homepapers hesabı yoktur. Google girişi yalnızca aile paylaşımında Drive kullanılırsa istenir.",
+        "en": "There is no Homepapers account. Google sign-in is asked for only if family sharing uses Drive."
       }
     },
     {
@@ -82,8 +82,8 @@
         "en": "No server"
       },
       "text": {
-        "tr": "Ağ yalnız isteğe bağlı aile paylaşımı (evde aynı Wi-Fi'deki aile telefonları, istenirse ailenin Google Drive klasörü) ve Ayarlar'dan kapatabileceğiniz kullanım istatistikleri için kullanılır. Arşiv içerikleri istatistiklere girmez; aile paylaşımında şifreli gider ve hiçbir Homepapers sunucusuna gönderilmez.",
-        "en": "The network is used only for optional family sharing (family phones on the same Wi-Fi at home and, if you like, the family's Google Drive folder) and for usage statistics, which you can switch off in Settings. Archive contents are never part of the statistics; in family sharing they travel encrypted and are never sent to a Homepapers server."
+        "tr": "Ağ yalnız isteğe bağlı aile paylaşımı (aynı Wi-Fi'deki aile telefonları, istenirse kurucunun Google Drive klasörü) için kullanılır. Reklam, uygulama içi satın alma ve kullanım istatistiği yoktur. Aile paylaşımında kayıtlar uçtan uca şifreli gider ve hiçbir Homepapers sunucusuna gönderilmez.",
+        "en": "The network is used only for optional family sharing (family phones on the same Wi-Fi and, if you like, the founder's Google Drive folder). There are no ads, in-app purchases or usage statistics. In family sharing records travel end-to-end encrypted and are never sent to a Homepapers server."
       }
     },
     {
