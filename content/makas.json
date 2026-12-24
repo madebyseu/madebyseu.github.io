@@ -6,6 +6,7 @@
   "has_page": true,
   "link": "/makas/",
   "privacy": "/makas-privacy/",
+  "terms": "/makas-terms/",
   "play_url": null,
   "card": {
     "tr": "Berberin randevu defteri. Saat saat boş, dolu ve mola; isterseniz müşteriler linkten randevu ister, siz onaylarsınız.",
@@ -103,8 +104,8 @@
         "en": "Book on the phone"
       },
       "text": {
-        "tr": "Randevular ve müşteri bilgileri telefonda durur. Online randevu açılmadıkça sunucuya gitmez.",
-        "en": "Appointments and customer details stay on the phone. Nothing goes to a server unless online booking is on."
+        "tr": "Randevular ve müşteri bilgileri telefonda durur. Online randevu ya da Google yedeği açılmadıkça sunucumuza gitmez.",
+        "en": "Appointments and customer details stay on the phone. They do not go to our server unless online booking or Google backup is on."
       }
     },
     {
@@ -113,8 +114,8 @@
         "en": "Optional online booking"
       },
       "text": {
-        "tr": "Açılırsa dükkan, müşteri adı/telefonu ve istekler Firebase'de (Frankfurt) tutulur; yalnızca yetkili kişi görür.",
-        "en": "If turned on, the shop, customer name/phone and requests are kept in Firebase (Frankfurt); only authorized people see them."
+        "tr": "Açılırsa dükkan, müşteri adı/telefonu ve istekler Firebase'de (Frankfurt) tutulur; giriş bilgileri Google'ın ABD sunucularındadır. Tek kişilik dükkanda deftere yazılan adlar sunucuya gitmez.",
+        "en": "If turned on, the shop, customer name/phone and requests are kept in Firebase (Frankfurt); sign-in details are on Google's servers in the US. In a one-person shop, names written in the book do not go to the server."
       }
     },
     {
@@ -149,12 +150,12 @@
     },
     {
       "title": {
-        "tr": "Kişiyi tanımlamayan istatistik ve çökme raporu",
-        "en": "Anonymous statistics and crash reports"
+        "tr": "Kullanım istatistiği yok, çökme raporu var",
+        "en": "No usage statistics, only crash reports"
       },
       "text": {
-        "tr": "Uygulamayı geliştirmek için Firebase ile kişiyi tanımlamayan kullanım sayıları ve çökme raporları toplanır. Müşteri adı ve telefonu bunlara girmez.",
-        "en": "Anonymous usage counts and crash reports are collected with Firebase to improve the app. Customer names and phone numbers are never included."
+        "tr": "Uygulama çökerse hatayı düzeltmek için Firebase Crashlytics teknik bir rapor gönderir. Müşteri adı ve telefonu rapora girmez.",
+        "en": "If the app crashes, Firebase Crashlytics sends a technical report so the error can be fixed. Customer names and phone numbers are not included."
       }
     }
   ],

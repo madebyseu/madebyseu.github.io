@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Makas Gizlilik Politikası | SEU Studios</title>
-  <meta name="description" content="SEU Studios tarafından geliştirilen Makas: Berber Randevu Defteri Android uygulamasının gizlilik politikası: cihazda kalan randevu defteri, isteğe bağlı online randevu ve Google yedeği (Firebase, Frankfurt), hesap silme, kullanım istatistikleri ve çökme raporları, izinsiz rehber seçici, hatırlatıcılar ve JSON yedekleme.">
+  <meta name="description" content="SEU Studios tarafından geliştirilen Makas: Berber Randevu Defteri uygulamasının gizlilik politikası ve KVKK aydınlatması: telefondaki defter, isteğe bağlı online randevu ve Google yedeği, bildirimler, çökme raporları, saklama süreleri, hesap silme ve haklarınız.">
   <meta name="theme-color" content="#1E293B">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://seustudios.com/makas-privacy/">
@@ -195,6 +195,20 @@
     .policy ul:last-child { margin-bottom: 0; }
     .policy li { margin-bottom: 0.4rem; }
 
+    /* KVKK table: rows become cards on narrow screens */
+    .data-table { width: 100%; margin: 0.25rem 0 1rem; border-collapse: collapse; font-size: 0.875rem; line-height: 1.5; }
+    .data-table th, .data-table td { padding: 0.6rem 0.6rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .data-table thead th { background: var(--sunk); font-weight: 700; }
+    .data-table tbody th { width: 24%; font-weight: 600; }
+    @media (max-width: 760px) {
+      .data-table, .data-table tbody, .data-table tr, .data-table th, .data-table td { display: block; }
+      .data-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      .data-table tr { margin: 0 0 0.75rem; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+      .data-table tbody th, .data-table td { border: 0; border-top: 1px solid var(--line); font-size: 0.9375rem; }
+      .data-table tbody th { width: auto; border-top: 0; background: var(--sunk); }
+      .data-table td::before { content: attr(data-label); display: block; color: var(--ink2); font-size: 0.8125rem; font-weight: 600; }
+    }
+
     .site-footer {
       margin-top: 2.25rem;
       padding: 1.75rem 0 2.5rem;
@@ -256,7 +270,7 @@
         <h1>Gizlilik Politikası</h1>
         <p class="lead">Bu gizlilik politikası, SEU Studios tarafından geliştirilen <strong>Makas: Berber Randevu Defteri</strong> Android uygulamasının ve müşteri web sayfasının verileri nasıl işlediğini, hangi cihaz izinlerini neden kullandığını ve verileriniz üzerindeki kontrolünüzü açıklar.</p>
         <ul class="meta">
-          <li><strong>Son güncelleme:</strong> <time datetime="2026-12-16">16 Aralık 2026</time></li>
+          <li><strong>Son güncelleme:</strong> <time datetime="2026-12-24">24 Aralık 2026</time></li>
           <li><strong>Geliştirici:</strong> SEU Studios</li>
           <li><strong>Paket adı:</strong> <code>com.seustudios.makas</code></li>
         </ul>
@@ -271,24 +285,24 @@
         </div>
         <ul>
           <li>
-            <span class="ledger-label">Randevu defteri<small>Randevular, müşteri adları ve telefonlar telefonda durur. Online randevu açılmadıkça sunucuya gitmez.</small></span>
+            <span class="ledger-label">Randevu defteri<small>Randevular, müşteri adları ve telefonlar telefonda tutulur. Online randevu veya Google yedeği açılmadıkça sunucumuza gitmez.</small></span>
             <span class="ledger-value is-good">Telefonda</span>
           </li>
           <li>
-            <span class="ledger-label">Online randevu (isteğe bağlı)<small>Dükkan, çalışanlar, müşteri adı/telefonu ve randevu istekleri Firebase'de (Frankfurt) tutulur; yalnızca yetkili kişi görür.</small></span>
+            <span class="ledger-label">Online randevu (isteğe bağlı)<small>Dükkan, çalışanlar, müşteri adı/telefonu ve randevu istekleri Firebase'de (Frankfurt) tutulur; yetkili kişiler görür.</small></span>
             <span class="ledger-value">İsteğe bağlı</span>
           </li>
           <li>
-            <span class="ledger-label">Hesap<small>Berber Google ile, müşteri anonim girer. Hesap ve online veriler uygulamadan veya web'den silinebilir.</small></span>
+            <span class="ledger-label">Hesap<small>Berber Google ile, müşteri anonim girer (Firebase Authentication, ABD). Hesap ve online veriler uygulamadan veya web'den silinebilir.</small></span>
             <span class="ledger-value is-good">Silinebilir</span>
           </li>
           <li>
-            <span class="ledger-label">Reklam ve reklam kimliği (AD_ID)<small>Reklam yoktur; reklam kimliği, reklam depolama ve kişiselleştirme kapalıdır.</small></span>
+            <span class="ledger-label">Reklam ve reklam kimliği (AD_ID)<small>Uygulamada ve müşteri sayfasında reklam yoktur; reklam kimliği toplanmaz.</small></span>
             <span class="ledger-value is-good">Yok</span>
           </li>
           <li>
-            <span class="ledger-label">Kullanım istatistikleri<small>Firebase (Google Analytics) ile ekran ve özellik sayıları; ad, telefon veya randevu bilgisi gönderilmez.</small></span>
-            <span class="ledger-value">2 ay</span>
+            <span class="ledger-label">Kullanım istatistiği<small>Uygulamada ve müşteri sayfasında kullanım istatistiği veya davranış takibi yapan bir araç yoktur.</small></span>
+            <span class="ledger-value is-good">Yok</span>
           </li>
           <li>
             <span class="ledger-label">Çökme raporları<small>Firebase Crashlytics: hata yığını, uygulama sürümü ve cihaz modeli; müşteri bilgisi yok.</small></span>
@@ -312,14 +326,14 @@
       <nav class="toc" aria-labelledby="toc-baslik">
         <h2 id="toc-baslik">İçindekiler</h2>
         <ol>
-          <li><a href="#yayinci">Yayıncı ve İletişim</a></li>
+          <li><a href="#yayinci">Veri Sorumlusu ve İletişim</a></li>
           <li><a href="#cevrimdisi">İki Çalışma Biçimi ve Reklamsız Yapı</a></li>
           <li><a href="#yerel-veriler">Cihazda Tutulan Veriler</a></li>
           <li><a href="#online">Online Randevu: Sunucuya Giden Veriler</a></li>
           <li><a href="#google-yedek">Google Yedeği (İsteğe Bağlı)</a></li>
           <li><a href="#anlik-bildirim">Anlık Bildirimler (Firebase Cloud Messaging)</a></li>
           <li><a href="#web">Müşteri Web Sayfası (makas-seu.web.app)</a></li>
-          <li><a href="#analitik">Kullanım İstatistikleri (Google Analytics for Firebase)</a></li>
+          <li><a href="#internet-izni">İnternet İzni ve Kullanım İstatistiği</a></li>
           <li><a href="#cokme">Çökme Raporları (Firebase Crashlytics)</a></li>
           <li><a href="#guncelleme">Uygulama Güncellemeleri (Google Play)</a></li>
           <li><a href="#yurtdisi">Sunucular ve Yurt Dışı Aktarım</a></li>
@@ -330,7 +344,7 @@
           <li><a href="#guvenlik">Veri Güvenliği</a></li>
           <li><a href="#cocuklar">Çocukların Gizliliği</a></li>
           <li><a href="#silme">Verilerin Saklanması ve Silinmesi</a></li>
-          <li><a href="#haklar">KVKK Kapsamındaki Haklarınız</a></li>
+          <li><a href="#haklar">KVKK Aydınlatması, Roller ve Haklarınız</a></li>
           <li><a href="#barindirma">Bu Sayfanın Barındırılması</a></li>
           <li><a href="#degisiklikler">Politika Değişiklikleri</a></li>
         </ol>
@@ -338,84 +352,95 @@
 
       <div class="policy">
         <section id="yayinci">
-          <h2><span class="sec-num">01</span> Yayıncı ve İletişim</h2>
-          <p><strong>Makas: Berber Randevu Defteri</strong> (<code>com.seustudios.makas</code>), <strong>SEU Studios</strong> tarafından geliştirilmiş ve yayımlanmıştır. SEU Studios, uygulamayı geliştiren ve yayımlayan bağımsız geliştiricinin (Madebyseu) kullandığı stüdyo adıdır; tescilli bir şirket veya ayrı bir tüzel kişilik değildir.</p>
-          <p>Bu gizlilik politikası veya uygulama ile ilgili her türlü sorunuz için bizimle <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresinden iletişime geçebilirsiniz.</p>
+          <h2><span class="sec-num">01</span> Veri Sorumlusu ve İletişim</h2>
+          <p><strong>Veri sorumlusu:</strong> SEU Studios · İletişim: <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>. Resmi tebligat ve yazılı başvurular için e-posta üzerinden talep edilmesi hâlinde güncel tebligat adresi paylaşılır.</p>
+          <p><strong>Makas: Berber Randevu Defteri</strong> (<code>com.seustudios.makas</code>) bu geliştirici tarafından geliştirilir ve yayımlanır. SEU Studios bir stüdyo adıdır; tescilli bir şirket veya ayrı bir tüzel kişilik değildir. Bu metindeki "SEU Studios" ve "biz" bu geliştiriciyi anlatır.</p>
+          <p>Berberin kendi müşterilerine ait randevu kayıtlarında veri sorumlusu ilgili berberdir; rol ayrımı <a href="#haklar">19. bölümdedir</a>. Uygulamayı kullanma kuralları ayrı bir sayfadadır: <a href="/makas-terms/">Kullanım Şartları</a>.</p>
         </section>
         <section id="cevrimdisi">
           <h2><span class="sec-num">02</span> İki Çalışma Biçimi ve Reklamsız Yapı</h2>
           <p>Makas'ın randevu defteri telefonda, internet olmadan çalışır. Online randevu ise isteğe bağlıdır; açmayan berber hesap açmadan kullanır.</p>
           <ul>
-            <li><strong>Yalnızca defter (varsayılan):</strong> Hesap, giriş veya bulut eşitlemesi yoktur. Randevular, müşteri adları ve telefonlar yalnızca telefonda kalır. İnternete yalnızca 8. ve 9. bölümdeki istatistik ve çökme raporları ve 10. bölümdeki Google Play güncelleme denetimi için çıkılır.</li>
-            <li><strong>Online randevu (isteğe bağlı):</strong> Berber Google hesabıyla girip dükkanını açarsa veya müşteri bir dükkan koduyla katılırsa, 4. bölümde sayılan veriler Google Firebase sunucularına gider.</li>
-            <li><strong>Google yedeği (isteğe bağlı):</strong> Berber açarsa defterin bir kopyası kendi Google hesabıyla girdiği Makas hesabına yedeklenir (5. bölüm).</li>
-            <li>Uygulamada reklam gösterilmez; reklam kimliği (<code>AD_ID</code>), Privacy Sandbox reklam izinleri, reklam depolama ve kişiselleştirme sinyalleri manifest düzeyinde kapalıdır.</li>
+            <li><strong>Yalnızca defter (varsayılan):</strong> Hesap, giriş veya bulut eşitlemesi yoktur. Randevular, müşteri adları ve telefonlar yalnızca telefonda kalır (Android sistem yedeği hariç, bkz. <a href="#paylasim-yedek">§15</a>). İnternete çökme raporları (9. bölüm), Google Play güncelleme denetimi (10. bölüm) ve Firebase'in teknik kurulum kimliği ile bildirim anahtarını alması (6. bölüm) için çıkılır; bunlara randevu veya müşteri bilgisi eklenmez.</li>
+            <li><strong>Online randevu (isteğe bağlı):</strong> Berber Google hesabıyla girip dükkanını açarsa, bir çalışan dükkana katılırsa veya müşteri bir dükkan koduyla katılırsa, 4. bölümde sayılan veriler Google Firebase sunucularına gider.</li>
+            <li><strong>Google yedeği (isteğe bağlı):</strong> Berber açarsa defterin bir kopyası, Google hesabıyla girdiği Makas hesabına yedeklenir (5. bölüm).</li>
+            <li>Uygulamada reklam gösterilmez, reklam kimliği (<code>AD_ID</code>) toplanmaz ve reklam veya kullanım istatistiği aracı bulunmaz.</li>
           </ul>
         </section>
         <section id="yerel-veriler">
           <h2><span class="sec-num">03</span> Cihazda Tutulan Veriler</h2>
-          <p>Uygulamayı kullanırken girdiğiniz tüm iş verileri yalnızca telefonunuzun yerel depolama alanında (Room SQLite veritabanı ve Android Preferences DataStore) saklanır:</p>
+          <p>Uygulamaya girdiğiniz iş verileri telefonunuzun yerel depolama alanında (Room SQLite veritabanı ve Android DataStore) saklanır. Hangi durumda telefondan ayrıldıkları 4., 5. ve 15. bölümlerde yazar.</p>
           <ul>
-            <li>Dükkan çalışma saatleri (açılış/kapanış), tıraş süresi, haftalık tatil günü ve hatırlatma tercihleri.</li>
+            <li>Dükkan çalışma saatleri (açılış/kapanış), tıraş süresi, öğle arası, haftalık tatil günü, kapalı günler ve hatırlatma tercihleri.</li>
             <li>Randevu tarihleri, saat dilimleri, dolu/mola durumları.</li>
             <li>İsteğe bağlı olarak eklediğiniz müşteri adı ve telefon numarası (dilerseniz isimsiz ve numarasız yalnızca dolu/boş olarak kullanabilirsiniz).</li>
-            <li>Kendi düzenlediğiniz WhatsApp hatırlatma mesaj şablonu ve son yedek tarihi.</li>
+            <li>Kendi düzenlediğiniz hatırlatma mesajı ve son yedek tarihi.</li>
+            <li>Online özellikleri kullanıyorsanız oturum bilginiz, dükkan bilginiz ve sunucudaki verilerin internet yokken gösterilen kopyası.</li>
           </ul>
         </section>
         <section id="online">
           <h2><span class="sec-num">04</span> Online Randevu: Sunucuya Giden Veriler</h2>
-          <p>Online randevu açıldığında veriler Google Firebase'in (Cloud Firestore, Authentication, Cloud Functions) Frankfurt (europe-west3) bölgesindeki sunucularında tutulur. Hangi verinin kime göründüğü sunucu tarafındaki güvenlik kurallarıyla sınırlanır.</p>
+          <p>Online randevu kullanıldığında veriler Google Firebase'e gider. <strong>Cloud Firestore ve Cloud Functions</strong> verileri <strong>Frankfurt'taki (Almanya, AB, europe-west3)</strong> sunucularda işlenir. <strong>Firebase Authentication</strong> (Google ile giriş ve anonim hesap) verileri ise <strong>Google'ın Amerika Birleşik Devletleri'ndeki</strong> sunucularında işlenir. Hangi verinin kime göründüğü sunucu tarafındaki güvenlik kurallarıyla sınırlanır.</p>
           <p><strong>Berber (usta, kalfa, çırak):</strong></p>
           <ul>
-            <li><strong>Hesap:</strong> Google ile girişte Google hesabının adı, e-posta adresi ve Firebase kullanıcı kimliği.</li>
-            <li><strong>Dükkan:</strong> dükkan adı, dükkan kodu ve çalışan kodu, açılış/kapanış saatleri, tıraş süresi, haftalık tatil günü.</li>
+            <li><strong>Hesap (ABD):</strong> Google ile girişte Google hesabının adı, e-posta adresi, profil resmi adresi ve Firebase kullanıcı kimliği.</li>
+            <li><strong>Dükkan:</strong> dükkan adı, dükkan kodu ve çalışan kodu, açılış/kapanış saatleri, tıraş süresi, haftalık tatil günü ve kapalı günler.</li>
             <li><strong>Çalışanlar:</strong> ad ve rol (usta/kalfa/çırak). Telefonu olmayan çalışanı usta kendisi ekler.</li>
-            <li><strong>Dolu saatler:</strong> her çalışanın günlük dolu saatleri, <em>isimsiz</em> (yalnızca saat). Dükkanın müşterileri bunları görür, kimin geldiğini göremez.</li>
-            <li><strong>Defter:</strong> her çalışanın günlük defteri müşteri adlarıyla birlikte; yalnızca usta ve o çalışan görür.</li>
+            <li><strong>Dolu saatler:</strong> her çalışanın önümüzdeki 7 gün için dolu saatleri, <em>isimsiz</em>. Dükkanın müşterileri bunları görür, kimin geldiğini göremez.</li>
             <li><strong>Müşteri listesi ve istekler:</strong> dükkana katılan müşterilerin adı ve telefonu, randevu istekleri ve kararlar (onay, ret, iptal).</li>
+          </ul>
+          <p><strong>Berberin defterine yazdığı müşteri adları:</strong></p>
+          <ul>
+            <li><strong>Tek kişilik dükkan</strong> (ustadan başka aktif çalışan yoksa; telefonu olmayan, ustanın eklediği çalışan da çalışan sayılır): Deftere yazılan müşteri adları cihazda kalır, sunucuya yalnızca dolu saatler iletilir.</li>
+            <li><strong>Çalışanlı dükkan:</strong> Dükkan içi görünüm için önümüzdeki 7 günün müşteri adları saatleriyle birlikte sunucuya gider. Bunları yalnızca usta ve o defterin sahibi çalışan görür; deftere yazılan telefon numaraları bu görünüme eklenmez.</li>
+            <li><strong>Telefonu olmayan çalışan:</strong> Defteri yalnızca sunucudadır; ustanın yazdığı müşteri adları, çalışan dükkandan çıkarılana kadar orada durur.</li>
+            <li>Google yedeği açıksa defterin tamamı ayrıca yedeğe yazılır (5. bölüm).</li>
           </ul>
           <p><strong>Müşteri:</strong></p>
           <ul>
-            <li><strong>Hesap:</strong> anonim Firebase hesabı (e-posta veya şifre istenmez).</li>
+            <li><strong>Hesap (ABD):</strong> anonim Firebase hesabı (e-posta veya şifre istenmez).</li>
             <li><strong>Katılım:</strong> adınız ve telefon numaranız; berberinizin onayı ve dükkan üyeliğiniz.</li>
             <li><strong>Randevu istekleri:</strong> seçtiğiniz berber, tarih, saat, isteğe bağlı not (en fazla 200 karakter) ve isteğin durumu.</li>
           </ul>
-          <p>Müşterinin adı, telefonu ve istekleri yalnızca katıldığı dükkanın ustasına ve isteğin gittiği çalışana görünür. Onaylanan randevu, berberin telefonundaki deftere adı ve telefonuyla yazılır.</p>
+          <p>Müşterinin adını ve telefonunu katıldığı dükkanın ustası, isteğini de usta ve isteğin gittiği çalışan görür. Müşteri "Fark etmez" seçerse isteği, biri onaylayana kadar dükkandaki bütün aktif çalışanlar görür. Onaylanan randevu, berberin telefonundaki deftere adı ve telefonuyla yazılır. Notunuza sağlık bilgisi gibi özel bilgiler yazmamanızı öneririz.</p>
         </section>
         <section id="google-yedek">
           <h2><span class="sec-num">05</span> Google Yedeği (İsteğe Bağlı)</h2>
-          <p>Berber Ayarlar'da Google yedeğini açarsa defterin bir kopyası (dükkan ayarları, randevular ve kayıtlı müşteri adları/telefonları) Makas'ın Firebase sunucusunda, yalnızca o Google hesabının erişebildiği bir alanda saklanır. Telefon değişince aynı Google hesabıyla girilerek geri yüklenir. Yedek, kapatılana kadar güncellenir ve hesap silinince silinir.</p>
+          <p>Berber Ayarlar'da otomatik yedeği açarsa defterin bir kopyası (dükkan ayarları, randevular ve kayıtlı müşteri adları/telefonları) Makas'ın Frankfurt'taki Firebase sunucusunda, yalnızca o hesabın okuyabildiği bir alanda saklanır. Telefon değişince aynı Google hesabıyla girilerek geri yüklenir.</p>
+          <p>Yedek açık olduğu sürece güncellenir ve yaklaşık 900 KB ile sınırlıdır; defter bunu aşarsa en eski kayıtlar yedeğe girmez ve uygulama uyarır. Yedeği kapatmak yeni yedek alınmasını durdurur, son yedek hesapta kalır. Hesap silinince yedek de silinir.</p>
         </section>
         <section id="anlik-bildirim">
           <h2><span class="sec-num">06</span> Anlık Bildirimler (Firebase Cloud Messaging)</h2>
-          <p>Online randevuda yeni istek, iptal, karar ve katılım bildirimleri Firebase Cloud Messaging ile gönderilir. Bunun için telefonun bildirim kimliği (FCM token) hesabınızın altında saklanır. Bildirim metninde müşterinin adı, tarih ve saat yer alabilir. Çıkış yapınca veya hesabı silince bu kimlik silinir.</p>
+          <p>Online randevu bildirimleri Google'ın Firebase Cloud Messaging hizmetiyle gönderilir. Gönderilen bildirimler:</p>
+          <ul>
+            <li><strong>Dükkana:</strong> yeni randevu isteği, iptal, iptal isteği, müşteri ve çalışan katılım istekleri.</li>
+            <li><strong>Müşteriye:</strong> katılım onayı, randevunun onayı, reddi veya iptali. Çalışana: dükkana katılım onayı.</li>
+            <li><strong>Otomatik hatırlatma:</strong> onaylı online randevudan 60, 30 ve 15 dakika önce müşteriye.</li>
+            <li><strong>"Hatırlat":</strong> berber düğmeye bastığında, berberin hatırlatma mesajı müşteriye.</li>
+            <li><strong>"Gecikiyorum":</strong> berber düğmeye bastığında, yaklaşık kaç dakika gecikeceği müşteriye.</li>
+          </ul>
+          <p>Bunun için telefonun veya tarayıcının bildirim anahtarı (FCM token) ve dili hesabınızın altında saklanır. Uygulama açılınca Firebase bu anahtarı ve rastgele bir kurulum kimliğini oluşturur; online hesabınız yoksa anahtar hesap verisi olarak sunucumuza yazılmaz.</p>
+          <p>Bildirim metninde müşterinin veya berberin adı, tarih, saat ve isteğe yazılan not yer alabilir. Uygulamanın gösterdiği bildirimlerde, telefonunuz kilit ekranında hassas içeriği gizleyecek şekilde ayarlıysa ad yerine genel bir metin görünür. Bildirimleri telefonun veya tarayıcının ayarlarından kapatabilirsiniz. Berber uygulamadan çıkış yapınca o telefonun anahtarı, hesap silinince bütün anahtarlar hesaptan silinir.</p>
         </section>
         <section id="web">
           <h2><span class="sec-num">07</span> Müşteri Web Sayfası (makas-seu.web.app)</h2>
-          <p>Uygulamayı kurmayan (ör. iPhone kullanan) müşteriler <code>makas-seu.web.app</code> sayfasından aynı işlemleri yapabilir. Sayfa Firebase Hosting üzerinde çalışır ve 4. bölümdeki müşteri verilerini aynı şekilde işler: anonim hesap açılır; ad, telefon ve dükkan bilgisi tarayıcının yerel deposunda (localStorage) tutulur. Sayfada reklam, analitik veya takip çerezi yoktur. Yazı tipi Google Fonts'tan yüklenir.</p>
+          <p>Uygulamayı kurmayan (ör. iPhone kullanan) müşteriler <code>makas-seu.web.app</code> sayfasından aynı işlemleri yapabilir. Sayfa Google'ın Firebase Hosting hizmetinde çalışır ve 4. bölümdeki müşteri verilerini aynı şekilde işler. Sayfada reklam veya kullanım istatistiği aracı yoktur. Tarayıcınızda şunlar tutulur:</p>
+          <ul>
+            <li><strong>localStorage:</strong> adınız, telefonunuz ve katıldığınız dükkanların bilgisi; sayfayı yeniden açtığınızda tekrar yazmamanız için.</li>
+            <li><strong>IndexedDB:</strong> anonim oturumunuz, randevu ve dükkan verilerinin çevrimdışı önbelleği ve güvenlik/bildirim anahtarları; sayfanın çalışması ve bağlantı zayıfken açılması için.</li>
+            <li><strong>Güvenlik çerezi (<code>_GRECAPTCHA</code>):</strong> Sayfa, botları ve kötüye kullanımı önlemek için Google'ın <strong>reCAPTCHA Enterprise</strong> hizmetini kullanır. reCAPTCHA, risk değerlendirmesi için zorunlu olan bu çerezi kurar; IP adresi, tarayıcı ve cihaz bilgisi ile sayfadaki etkileşimler gibi teknik verileri Google'a iletir.</li>
+          </ul>
+          <p>Bunlar reklam veya siteler arası takip için kullanılmaz. Tarayıcınızın ayarlarından site verilerini silerseniz bu kayıtlar silinir; sunucudaki verileriniz için <a href="#silme">18. bölüme</a> bakın. Google Firebase Hosting, sayfaya erişen IP adreslerini güvenlik için sınırlı bir süre tutar (<a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Gizlilik ve Güvenlik</a>).</p>
         </section>
-        <section id="analitik">
-          <h2><span class="sec-num">08</span> Kullanım İstatistikleri (Google Analytics for Firebase)</h2>
-          <p>Kaç kişinin uygulamayı kullandığını ve hangi özelliklerin işe yaradığını görerek Makas'ı iyileştirebilmek için <strong>Google Analytics for Firebase</strong> (Google LLC) kullanılır. Bu veriler sizi adınızla veya telefon numaranızla tanımlamaz; SEU Studios bu verilerden kim olduğunuzu öğrenemez.</p>
-          <p><strong>Toplanan bilgiler:</strong></p>
-          <ul>
-            <li><strong>Açılan ekranlar ve oturumlar:</strong> kurulum, ana ekran ve ayarlar ekranlarının açılması, oturumun başlama zamanı ve süresi.</li>
-            <li><strong>Özellik kullanım olayları (içerik olmadan):</strong> kurulumun tamamlanması (seçilen tıraş süresi ve haftalık tatil günü olup olmadığı), boş saati tek dokunuşla doldurma, randevuyu ayrıntılarla kaydetme, mola açma/kapama, randevu silme ve geri alma, boş saatleri paylaşma, WhatsApp'ı açma, yedek gönderme, kaydetme ve geri yükleme. Ayrıntılı kayıtta yalnızca ad ve telefon alanının <em>dolu olup olmadığı</em> ve hatırlatmanın açık olup olmadığı (evet/hayır) gönderilir; adın veya numaranın kendisi gönderilmez.</li>
-            <li><strong>Uygulama ve cihaz bilgileri:</strong> uygulama sürümü, cihaz modeli, Android sürümü ve cihaz dili.</li>
-            <li><strong>Yaklaşık konum:</strong> Google'ın, cihazın IP adresinden çıkardığı ülke ve şehir düzeyindeki konum. IP adresinin kendisi Google Analytics'te saklanmaz; hassas (GPS) konum toplanmaz ve konum izni istenmez.</li>
-            <li><strong>Uygulama örneği kimliği:</strong> Firebase'in her kuruluma verdiği rastgele kimlik. Uygulamayı kaldırdığınızda veya verilerini temizlediğinizde yenilenir.</li>
-          </ul>
-          <p><strong>Gönderilmeyen bilgiler:</strong> Müşteri adları, telefon numaraları, randevu tarih ve saatleri, WhatsApp mesaj metinleri, pano içeriği ve yedek dosyalarının içeriği analitik servisine kesinlikle gönderilmez.</p>
-          <ul>
-            <li><strong>Reklam ve takip kısıtlamaları:</strong> Reklam kimliği (<code>AD_ID</code>) toplanmaz; reklam depolama ve reklam kişiselleştirme kapalıdır. Google Signals ve Google ürünleriyle veri paylaşımı ayarları kullanılmaz. Veriler reklam amacıyla kimseyle paylaşılmaz ve satılmaz.</li>
-            <li><strong>Saklama süresi:</strong> Olay düzeyindeki veriler Google Analytics'te <strong>2 ay</strong> sonra otomatik olarak silinir; yalnızca kimseyi tanımlamayan toplu sayılar (ör. "bu ay kaç kurulum yapıldı") raporlarda kalır.</li>
-            <li><strong>İnternet izni:</strong> <code>INTERNET</code> ve <code>ACCESS_NETWORK_STATE</code> izinleri bu istatistikler, çökme raporları ve isteğe bağlı online randevu ile Google yedeği için kullanılır. İnternet yokken uygulama tüm işlevleriyle çalışmaya devam eder; bekleyen istatistikler bağlantı geldiğinde gönderilir.</li>
-          </ul>
-          <p>Google'ın veri işleme uygulamaları için <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Gizlilik ve Güvenlik</a> ve <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Gizlilik Politikası</a> sayfalarına bakabilirsiniz.</p>
+        <section id="internet-izni">
+          <h2><span class="sec-num">08</span> İnternet İzni ve Kullanım İstatistiği</h2>
+          <p><code>INTERNET</code> ve <code>ACCESS_NETWORK_STATE</code> izinleri isteğe bağlı online randevu, Google yedeği, bildirimler ve çökme raporları için kullanılır. İnternet yokken randevu defteri çalışmaya devam eder.</p>
+          <p>Makas hangi ekranları açtığınızı veya hangi özellikleri kullandığınızı ölçmez; konum toplamaz ve konum izni istemez. Teknik hata takibi için gönderilenler 9. bölümdedir.</p>
         </section>
         <section id="cokme">
           <h2><span class="sec-num">09</span> Çökme Raporları (Firebase Crashlytics)</h2>
-          <p>Uygulama çökerse hatayı bulup düzeltebilmek için Firebase Crashlytics (Google LLC) bir çökme raporu gönderir: hata yığını (kodun hangi satırda çöktüğü), uygulama sürümü, cihaz modeli, Android sürümü ve Crashlytics'in kuruluma verdiği rastgele kimlik. Müşteri adı, telefon numarası veya randevu bilgisi rapora eklenmez. Raporlar <strong>90 gün</strong> sonra silinir.</p>
+          <p>Uygulama çökerse veya online kısım Google'ın güvenlik kontrolünden geçemezse, hatayı bulup düzeltebilmek için Firebase Crashlytics (Google LLC) bir rapor gönderir: hata yığını (kodun hangi satırında sorun çıktığı), uygulama sürümü, cihaz modeli, Android sürümü ve Crashlytics'in kuruluma verdiği rastgele kimlik. Çökme oranını hesaplayabilmek için uygulamanın açıldığını gösteren teknik bir oturum kaydı da (rastgele kimlik, sürüm ve cihaz bilgisi) gönderilir.</p>
+          <p>Rapora ad, telefon numarası, e-posta, randevu, not veya hesap kimliği gibi sizi ya da müşterinizi tanıtan bir bilgi eklemeyiz. Raporlar yalnızca çökme ve teknik hata teşhisi için kullanılır ve <strong>90 gün</strong> sonra silinir. Google'ın uygulamaları için <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Gizlilik ve Güvenlik</a> ve <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Gizlilik Politikası</a> sayfalarına bakabilirsiniz.</p>
         </section>
         <section id="guncelleme">
           <h2><span class="sec-num">10</span> Uygulama Güncellemeleri (Google Play)</h2>
@@ -425,12 +450,14 @@
         </section>
         <section id="yurtdisi">
           <h2><span class="sec-num">11</span> Sunucular ve Yurt Dışı Aktarım</h2>
+          <p>Makas'ın kendi sunucusu yoktur; Google'ın Firebase ve Google Cloud hizmetleri kullanılır. Bu sunucular Türkiye dışında olduğundan online özellikleri kullandığınızda verileriniz yurt dışına aktarılmış olur.</p>
           <ul>
-            <li>Yalnızca defter kullanıldığında randevu ve müşteri kayıtları telefondan hiçbir sunucuya gönderilmez.</li>
-            <li>Online randevu ve Google yedeği verileri Google'ın Frankfurt'taki (Almanya, europe-west3) Firebase sunucularında, SEU Studios adına saklanır. Bildirimler Firebase Cloud Messaging ile iletilir.</li>
-            <li>Kullanım istatistikleri ve çökme raporları Google'ın Amerika Birleşik Devletleri başta olmak üzere yurt dışındaki sunucularında işlenir; müşteri bilgisi içermez.</li>
+            <li>Yalnızca defter kullanıldığında randevu ve müşteri kayıtları sunucumuza gönderilmez (Android sistem yedeği için bkz. <a href="#paylasim-yedek">§15</a>).</li>
+            <li><strong>Frankfurt (Almanya, AB):</strong> Cloud Firestore ve Cloud Functions, yani dükkan, çalışan, müşteri, randevu ve Google yedeği verileri.</li>
+            <li><strong>Amerika Birleşik Devletleri:</strong> Firebase Authentication, yani Google ile giriş bilgileri (ad, e-posta, profil resmi adresi), anonim hesap kimliği ve girişte kullanılan IP adresi ile tarayıcı/cihaz bilgisi.</li>
+            <li><strong>ABD dahil Google'ın dünya genelindeki sunucuları:</strong> bildirim iletimi (Cloud Messaging), çökme raporları (Crashlytics), uygulama doğrulama (App Check, Play Integrity, reCAPTCHA Enterprise), web sayfası barındırma ve teknik sunucu günlükleri.</li>
           </ul>
-          <p>Google'ın bu hizmetlerdeki veri işleme koşulları için <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Gizlilik ve Güvenlik</a> ve <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Gizlilik Politikası</a> sayfalarına bakabilirsiniz.</p>
+          <p>Google bu verileri SEU Studios adına, kendi veri işleme koşullarıyla işler. Ayrıntılar için <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Gizlilik ve Güvenlik</a> ve <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Gizlilik Politikası</a> sayfalarına bakabilirsiniz.</p>
         </section>
         <section id="bildirim-alarm">
           <h2><span class="sec-num">12</span> Bildirim ve Alarm İzinleri</h2>
@@ -444,7 +471,7 @@
         </section>
         <section id="rehber">
           <h2><span class="sec-num">13</span> <span>Rehber Seçimi (<code>READ_CONTACTS</code> İzni Yok)</span></h2>
-          <p>Randevu detay penceresinde <strong>"Rehberden Seç"</strong> düğmesine dokunduğunuzda uygulama Android'in yerleşik kişi seçici arayüzünü (<code>ACTION_PICK</code>) açar.</p>
+          <p>Randevu detay penceresinde <strong>"Rehberden seç"</strong> düğmesine dokunduğunuzda uygulama Android'in yerleşik kişi seçici arayüzünü (<code>ACTION_PICK</code>) açar.</p>
           <p>Makas tüm telefon rehberinizi okumak için <code>READ_CONTACTS</code> izni istemez. Yalnızca o an elle seçtiğiniz tek kişinin adı ve telefon numarası geçici sistem izniyle okunur ve siz kaydettiğinizde ilgili randevu kaydına cihaz içinde yazılır.</p>
         </section>
         <section id="pano">
@@ -455,18 +482,21 @@
         <section id="paylasim-yedek">
           <h2><span class="sec-num">15</span> WhatsApp Yönlendirmesi, Paylaşım ve Yedekleme</h2>
           <ul>
-            <li><strong>WhatsApp'tan Yaz / Hatırlat:</strong> Yalnızca siz düğmeye bastığınızda, seçilen numara ve hazırlanan mesaj metni ile WhatsApp uygulamasına (<code>wa.me</code> bağlantısı üzerinden) yönlendirme yapılır. Mesajı gönderip göndermemek tamamen sizin kontrolünüzdedir.</li>
-            <li><strong>Boş Saatleri Paylaş:</strong> Yalnızca siz düğmeye bastığınızda, o günün kalan boş saatleri metin olarak Android paylaşım menüsüne iletilir.</li>
-            <li><strong>JSON Yedekleme ve Geri Yükleme:</strong> Yedek oluşturma (<em>"Yedek al ve gönder"</em> veya <em>"Yedeği telefona kaydet"</em>) yalnızca sizin tetiklemenizle çalışır. Dışa aktardığınız <code>.json</code> dosyasını nereye kaydedeceğiniz veya kiminle paylaşacağınız (ör. kendi WhatsApp sohbetiniz veya Google Drive) tamamen kendi tercihinizdir.</li>
-            <li><strong>Android Sistem Yedeği (<code>allowBackup</code>):</strong> Uygulamada Android'in standart otomatik yedekleme desteği açıktır. Telefonunuzun sistem ayarlarında Google yedekleme açıksa, Android işletim sistemi uygulama verilerini şifreli olarak kendi Google hesabınıza yedekleyebilir. Bu yedekleme Android ve Google hesabınızın kontrolündedir; SEU Studios bu verilere erişemez.</li>
+            <li><strong>WhatsApp'tan yazma ve hatırlatma:</strong> Yalnızca siz düğmeye bastığınızda, seçilen numara ve hazırlanan mesaj metni ile WhatsApp uygulamasına (<code>wa.me</code> bağlantısı üzerinden) yönlendirme yapılır. Mesajı gönderip göndermemek sizin kontrolünüzdedir.</li>
+            <li><strong>Boş saatleri paylaş:</strong> Yalnızca siz düğmeye bastığınızda, o günün kalan boş saatleri metin olarak Android paylaşım menüsüne iletilir.</li>
+            <li><strong>Yedek dosyası (JSON):</strong> Dosya yalnızca siz istediğinizde oluşturulur. <code>.json</code> dosyasını nereye kaydedeceğiniz veya kiminle paylaşacağınız (ör. kendi WhatsApp sohbetiniz veya Google Drive) kendi tercihinizdir.</li>
+            <li><strong>Android sistem yedeği:</strong> Telefonunuzun ayarlarında Google yedeklemesi açıksa Android, Makas'ın verilerini (defterdeki müşteri adları ve telefonları dahil) kendi Google hesabınıza yedekleyebilir. Bu bulut yedeği yalnızca Android 9 ve üstünde, ekran kilidi olan ve yedeği cihazda şifreleyebilen telefonlarda alınır. <strong>Android 7–8.1'de Makas için bulut yedeği kapalıdır; ekran kilidi olmayan cihazda da yedek engellenir.</strong> Yeni telefona geçerken Android'in telefondan telefona aktarımı kullanılabilir. Bu yedek Android'in ve Google hesabınızın kontrolündedir; SEU Studios ona erişemez.</li>
           </ul>
         </section>
         <section id="guvenlik">
           <h2><span class="sec-num">16</span> Veri Güvenliği</h2>
           <ul>
             <li>Telefondaki randevu kayıtları uygulamaya özel alanda durur; diğer uygulamalar bu alana erişemez.</li>
-            <li>Sunucuyla tüm iletişim HTTPS (TLS) ile şifrelenir. Sunucuda veriler Google tarafından şifrelenmiş olarak saklanır.</li>
-            <li>Firestore güvenlik kuralları her belgeyi yalnızca yetkili kişiye açar: müşteri yalnızca kendi isteklerini ve isimsiz dolu saatleri, çalışan yalnızca kendi defterini, usta kendi dükkanını görür. Dükkana katılmak ve çalışan olmak ustanın onayını gerektirir; usta müşteriyi engelleyebilir.</li>
+            <li>Sunucuyla iletişim HTTPS (TLS) ile şifrelenir. Sunucuda veriler Google tarafından şifrelenmiş olarak saklanır.</li>
+            <li>Güvenlik kuralları her belgeyi yetkili kişiye açar: müşteri kendi isteklerini ve isimsiz dolu saatleri, çalışan kendi defterini ve kendisine gelen istekleri, usta kendi dükkanını görür. Dükkana katılmak ve çalışan olmak ustanın onayını gerektirir; usta müşteriyi engelleyebilir.</li>
+            <li><strong>Uygulama doğrulama:</strong> Sunucuya gelen isteklerin gerçek uygulamadan veya sayfadan geldiğini anlamak için Firebase App Check kullanılır. Bunun için Android'de Google Play Integrity, web'de reCAPTCHA Enterprise cihaz, uygulama ve tarayıcı hakkında teknik bilgileri Google'a iletir.</li>
+            <li><strong>Kod tahminine karşı sayaç:</strong> Hatalı dükkan veya çalışan kodu denemeleri kullanıcı kimliğine ve ağa göre sayılır. IP adresinin kendisi bu sayaca yazılmaz, tek yönlü özeti yazılır; sayaç son denemeden 2 gün sonraki gece temizliğinde silinir. Kısa sürede çok iptal edip yeniden istemeyi sınırlayan sayaç ve dükkan başına istek yoğunluğu sayacı da 2 gün tutulur.</li>
+            <li><strong>Teknik sunucu günlükleri:</strong> Google Cloud, sunucuya gelen istekler için zaman, IP adresi, tarayıcı/uygulama bilgisi ve sonuç gibi kayıtlar tutar. Bizim yazdığımız günlük satırlarında dükkan veya kullanıcı kimliği bulunabilir; ad, telefon, not veya mesaj metni yazılmaz. Günlükler Google Cloud'un standart süresi olan 30 gün boyunca saklanır.</li>
             <li>Yedek (<code>.json</code>) dosyası şifrelenmez ve müşteri adları ile telefon numaralarını içerir. Bu dosyayı yalnızca kendinize veya güvendiğiniz bir yere gönderin.</li>
             <li>Hiçbir yazılım veya saklama yöntemi mutlak güvenlik garantisi veremez; telefonunuzu ekran kilidiyle korumanızı öneririz.</li>
           </ul>
@@ -477,20 +507,72 @@
         </section>
         <section id="silme">
           <h2><span class="sec-num">18</span> Verilerin Saklanması ve Silinmesi</h2>
+          <p><strong>Kendiliğinden silinenler</strong> (temizlik her gece çalışır):</p>
           <ul>
-            <li><strong>Telefondaki defter:</strong> Bir randevuyu saat kutucuğundan veya detay penceresinden silebilirsiniz. Tüm telefon verisi için Android <strong>Ayarlar → Uygulamalar → Makas → Depolama → Verileri temizle</strong> yolunu kullanın veya uygulamayı kaldırın.</li>
-            <li><strong>Otomatik temizlik:</strong> Randevu istekleri (onaylı, reddedilmiş, iptal edilmiş ya da cevapsız) randevu saatinden <strong>30 gün</strong> sonra, cevaplanmamış dükkan ve çalışan katılım istekleri <strong>30 gün</strong> sonra sunucudan kendiliğinden silinir. <strong>180 gün</strong> boyunca hiç açılmayan müşteri (anonim) hesapları, üyelikleri ve istekleriyle birlikte silinir; müşteri isterse yeniden katılabilir. Berberin telefonundaki defter bundan etkilenmez.</li>
-            <li><strong>Online hesap ve veriler:</strong> Hesabınız durdukça saklanır. Silmek için uygulamada <strong>Ayarlar → Hesap → "Hesabımı ve online verilerimi sil"</strong> (berber) ya da müşteri ekranının altındaki aynı düğmeyi kullanın. Web müşterileri ve uygulamaya erişemeyenler için: <a href="https://makas-seu.web.app/hesap-sil.html">makas-seu.web.app/hesap-sil.html</a>. Silme; hesabı, (ustaysa) dükkanı, kodları, çalışanları, müşteri listesini ve istekleri, çalışanın sunucudaki defterini, müşterinin üyeliklerini ve isteklerini, bildirim kimliklerini ve Google yedeğini hemen ve kalıcı olarak siler.</li>
-            <li><strong>Dükkandan ayrılma:</strong> Müşteri veya çalışan dükkandan ayrıldığında o dükkandaki üyelik bilgisi silinir.</li>
-            <li><strong>Silinmeyenler:</strong> Berberin kendi telefonundaki deftere yazılmış randevular berberde kalır; müşteri bunları berberinden silmesini isteyebilir.</li>
-            <li><strong>İstatistik ve çökme raporları:</strong> Google Analytics verisi 2 ay, Crashlytics raporları 90 gün sonra kendiliğinden silinir.</li>
+            <li><strong>Randevu istekleri</strong> (onaylı, reddedilmiş, iptal edilmiş ya da cevapsız): randevu saatinden <strong>30 gün</strong> sonra.</li>
+            <li><strong>Cevaplanmamış dükkan ve çalışan katılım istekleri:</strong> <strong>30 gün</strong> sonra.</li>
+            <li><strong>Telefonlu berberlerin sunucudaki defteri ve dolu saatleri</strong> (<code>book</code>/<code>days</code>): gün bittikten sonra en geç <strong>2 gün</strong> içinde. Telefonu olmayan çalışanın defteri yalnızca sunucuda olduğundan, çalışan çıkarılana veya dükkan silinene kadar kalır.</li>
+            <li><strong>Güvenlik sayaçları</strong> (hatalı kod denemesi, IP özeti dahil): son denemeden <strong>2 gün</strong> sonra.</li>
+            <li><strong>Açılmayan müşteri (anonim) hesapları:</strong> <strong>180 gün</strong> boyunca hiç açılmazsa üyelikleri ve istekleriyle birlikte; müşteri isterse yeniden katılabilir. Google ile açılan berber hesapları kendiliğinden silinmez.</li>
+            <li><strong>Çökme raporları:</strong> <strong>90 gün</strong>; teknik sunucu günlükleri: <strong>30 gün</strong> sonra.</li>
+          </ul>
+          <p><strong>Dükkandan ayrılma:</strong></p>
+          <ul>
+            <li><strong>Müşteri ayrılınca</strong> o dükkandaki üyeliği (adı ve telefonu) ve bekleyen katılım isteği silinir. Önceki randevu istekleri yukarıdaki 30 günlük süreye kadar kalır; hesabını silerse onlar da hemen silinir.</li>
+            <li><strong>Çalışan ayrılınca veya çıkarılınca</strong> çalışan kaydı, sunucudaki defteri ve dolu saatleri silinir. Kendi telefonundaki defteri kalır.</li>
+          </ul>
+          <p><strong>Hesabı ve online verileri silme:</strong></p>
+          <ul>
+            <li>Uygulamada <strong>Ayarlar → Hesap → "Hesabı sil"</strong> (berber) ya da müşteri ekranının altındaki <strong>"Hesabımı ve online verilerimi sil"</strong>. Web müşterileri ve uygulamaya erişemeyenler için: <a href="https://makas-seu.web.app/hesap-sil.html">makas-seu.web.app/hesap-sil.html</a>.</li>
+            <li>Silme işlemi hesabı; ustaysa dükkanı, çalışanları, müşteri listesini ve istekleri; çalışanın sunucudaki defterini; müşterinin üyeliklerini ve daha önce ayrıldığı dükkanlardakiler dahil bütün randevu isteklerini; bildirim anahtarlarını, sayaçlarını ve Google yedeğini kullandığımız sunucudan hemen ve kalıcı olarak siler. Google, giriş bilgilerini kendi yedek sistemlerinden en geç 180 günde temizlediğini belirtir.</li>
             <li>E-postayla silme talebi için <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine <em>"Makas veri silme"</em> konusuyla yazabilirsiniz; talepler en geç 30 gün içinde ücretsiz yerine getirilir.</li>
+          </ul>
+          <p><strong>Telefondaki defter:</strong> Bir randevuyu saat kutucuğundan veya detay penceresinden silebilirsiniz. Tüm telefon verisi için Android <strong>Ayarlar → Uygulamalar → Makas → Depolama → Verileri temizle</strong> yolunu kullanın veya uygulamayı kaldırın.</p>
+          <p><strong>Silinmeyenler:</strong></p>
+          <ul>
+            <li>Berberin kendi telefonundaki deftere yazılmış randevular (müşteri adı ve telefonu dahil), berberin Google yedeğindeki, Android yedeğindeki ve dışa aktardığı yedek dosyalarındaki kopyalar berberde kalır. Müşterinin hesabını silmesi bu kopyaları silmez; müşteri silinmelerini doğrudan berberinden isteyebilir.</li>
+            <li>Çalışanlı dükkanda berberin defterinden sunucuya giden adlar, günü geçince yukarıdaki sürede silinir.</li>
+            <li>Kullanılmış dükkan ve çalışan kodları, başkasına verilip eski afişlerin kötüye kullanılmaması için dükkan ve kişi bilgisi olmadan "kullanılmış" olarak saklanır.</li>
           </ul>
         </section>
         <section id="haklar">
-          <h2><span class="sec-num">19</span> KVKK Kapsamındaki Haklarınız</h2>
-          <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesinde sayılan haklarınızı (verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme ve itiraz etme dahil) kullanmak için <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine yazabilirsiniz.</p>
-          <p>Berber, müşterilerinin adını ve telefonunu kendi işi için kaydeder ve bu kayıtları kendisi yönetir. Online randevuda SEU Studios bu verileri yalnızca hizmeti sunmak için saklar; okumaz, satmaz ve reklam için kullanmaz. Müşteri, berberinin defterindeki kaydıyla ilgili taleplerini doğrudan berberine iletebilir.</p>
+          <h2><span class="sec-num">19</span> KVKK Aydınlatması, Roller ve Haklarınız</h2>
+          <p>Bu bölüm, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi kapsamındaki aydınlatmadır. Veri sorumlusunun kimliği 1. bölümde, saklama süreleri 18. bölümdedir. Bu metni okumanız açık rıza verdiğiniz anlamına gelmez.</p>
+          <p><strong>Hangi veri, neden, hangi hukuki sebeple işlenir?</strong></p>
+          <table class="data-table" role="table">
+            <thead role="rowgroup">
+              <tr role="row"><th role="columnheader" scope="col">Veri grubu</th><th role="columnheader" scope="col">Amaç</th><th role="columnheader" scope="col">Hukuki sebep</th><th role="columnheader" scope="col">Toplama yöntemi</th><th role="columnheader" scope="col">Aktarılan taraf</th></tr>
+            </thead>
+            <tbody role="rowgroup">
+              <tr role="row"><th role="rowheader" scope="row">Berber hesabı: Google adı, e-posta, profil resmi adresi, kullanıcı kimliği</th><td role="cell" data-label="Amaç">Hesap açma, giriş, dükkanı yeni telefonda geri getirme</td><td role="cell" data-label="Hukuki sebep">Sözleşmenin kurulması veya ifası (m.5/2-c)</td><td role="cell" data-label="Toplama yöntemi">Google ile giriş, elektronik ortamda</td><td role="cell" data-label="Aktarılan taraf">Google Firebase (ABD)</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Müşteri hesabı ve üyelik: anonim kimlik, ad, telefon</th><td role="cell" data-label="Amaç">Dükkana katılma, berberin müşteriyi tanıması</td><td role="cell" data-label="Hukuki sebep">Sözleşmenin kurulması veya ifası (m.5/2-c)</td><td role="cell" data-label="Toplama yöntemi">Uygulama veya web formu</td><td role="cell" data-label="Aktarılan taraf">Google Firebase (ABD ve Frankfurt); katıldığınız dükkan</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Dükkan ve çalışan bilgileri: dükkan adı, kodlar, çalışma saatleri, çalışan adı ve rolü</th><td role="cell" data-label="Amaç">Online randevu sayfasını ve dükkan içi görünümü sunma</td><td role="cell" data-label="Hukuki sebep">Sözleşmenin kurulması veya ifası (m.5/2-c)</td><td role="cell" data-label="Toplama yöntemi">Uygulamadaki formlar</td><td role="cell" data-label="Aktarılan taraf">Google Firebase (Frankfurt); dükkanın üyeleri</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Randevu kayıtları: berber, tarih, saat, not, durum, defterdeki müşteri adı</th><td role="cell" data-label="Amaç">Randevu isteme, onay, iptal, hatırlatma</td><td role="cell" data-label="Hukuki sebep">Sözleşmenin kurulması veya ifası (m.5/2-c)</td><td role="cell" data-label="Toplama yöntemi">Uygulama veya web formu, berberin deftere yazması</td><td role="cell" data-label="Aktarılan taraf">Google Firebase (Frankfurt); ilgili dükkan ve çalışan</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Google yedeği: ayarlar ve defterin tamamı</th><td role="cell" data-label="Amaç">Defteri yeni telefona geri yükleme</td><td role="cell" data-label="Hukuki sebep">Sözleşmenin kurulması veya ifası (m.5/2-c)</td><td role="cell" data-label="Toplama yöntemi">Berber açarsa otomatik</td><td role="cell" data-label="Aktarılan taraf">Google Firebase (Frankfurt)</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Bildirim anahtarı, kurulum kimliği ve cihaz dili</th><td role="cell" data-label="Amaç">Randevu bildirimlerini doğru cihaza ve dilde iletme</td><td role="cell" data-label="Hukuki sebep">Sözleşmenin kurulması veya ifası (m.5/2-c)</td><td role="cell" data-label="Toplama yöntemi">Uygulama veya tarayıcıdan otomatik</td><td role="cell" data-label="Aktarılan taraf">Google Firebase (Cloud Messaging); web bildiriminde tarayıcı sağlayıcısı</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Güvenlik verileri: hatalı kod sayaçları, IP özeti, App Check / Play Integrity / reCAPTCHA sinyalleri, sunucu günlükleri</th><td role="cell" data-label="Amaç">Botları, kod tahminini ve kötüye kullanımı önleme, arıza bulma</td><td role="cell" data-label="Hukuki sebep">Meşru menfaat (m.5/2-f)</td><td role="cell" data-label="Toplama yöntemi">Uygulama, tarayıcı ve sunucudan otomatik</td><td role="cell" data-label="Aktarılan taraf">Google Firebase ve Google Cloud</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Çökme teşhisi: hata yığını, sürüm, cihaz modeli, rastgele kurulum kimliği</th><td role="cell" data-label="Amaç">Çökme ve teknik hataları bulup düzeltme</td><td role="cell" data-label="Hukuki sebep">Meşru menfaat (m.5/2-f)</td><td role="cell" data-label="Toplama yöntemi">Uygulamadan otomatik</td><td role="cell" data-label="Aktarılan taraf">Google Firebase (Crashlytics)</td></tr>
+            </tbody>
+          </table>
+          <p>Veriler satılmaz ve reklam için aktarılmaz. Google sunucularının yeri ve yurt dışına aktarım 11. bölümde anlatılır. Yetkili kamu kurumlarının hukuka uygun talepleri saklıdır.</p>
+          <p><strong>Rol ayrımı:</strong></p>
+          <ul>
+            <li><strong>Berber / işletme, veri sorumlusudur:</strong> Berberin kendi müşterilerine ait randevu kayıtlarında (ad, telefon, tarih, saat, not) veri sorumlusu ilgili berber veya işletmedir. Bu kayıtlar için müşterilerini bilgilendirmek berberin yükümlülüğüdür.</li>
+            <li><strong>SEU Studios bu kayıtlarda veri işleyendir:</strong> Teknik altyapıyı sağlar ve verileri hizmeti sunmak için berber adına saklar; bu kayıtları kendi amaçları veya reklam için kullanmaz. Google, bu altyapının alt hizmet sağlayıcısıdır.</li>
+            <li><strong>SEU Studios veri sorumlusudur:</strong> Hesap, güvenlik ve çökme teşhisi verilerinde veri sorumlusu SEU Studios'tur.</li>
+          </ul>
+          <p><strong>Haklarınız (KVKK m.11):</strong></p>
+          <ul>
+            <li>Verilerinizin işlenip işlenmediğini öğrenme ve işlenmişse bilgi isteme,</li>
+            <li>işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+            <li>yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,</li>
+            <li>eksik veya yanlış işlenmişse düzeltilmesini isteme,</li>
+            <li>kanundaki şartlar çerçevesinde silinmesini veya yok edilmesini isteme,</li>
+            <li>düzeltme ve silmenin, verinin aktarıldığı üçüncü kişilere bildirilmesini isteme,</li>
+            <li>yalnızca otomatik sistemlerle yapılan analiz sonucu aleyhinize çıkan bir sonuca itiraz etme,</li>
+            <li>kanuna aykırı işleme nedeniyle zarara uğrarsanız zararın giderilmesini isteme.</li>
+          </ul>
+          <p>Başvurularınızı <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> adresine yazabilirsiniz; en geç 30 gün içinde ücretsiz yanıtlanır. Berberinizin defterindeki kaydınızla ilgili talebinizi doğrudan berberinize iletin; bize yazarsanız sunucudaki kısmı için yardımcı oluruz. Yanıtımızı yetersiz bulursanız Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.</p>
         </section>
         <section id="barindirma">
           <h2><span class="sec-num">20</span> Bu Sayfanın Barındırılması</h2>
@@ -499,6 +581,7 @@
         <section id="degisiklikler">
           <h2><span class="sec-num">21</span> Politika Değişiklikleri</h2>
           <p>Uygulamaya yeni özellikler eklendiğinde veya yasal gereksinimler değiştiğinde bu gizlilik politikası güncellenebilir. Güncel sürüm her zaman bu sayfada, en üstteki "Son güncelleme" tarihi yenilenerek yayımlanır.</p>
+          <p><strong>1.2.9 ve önceki sürümler:</strong> Bu politika 1.2.9'dan sonraki sürümleri anlatır. 1.2.9 ve öncesi, ad ve telefon içermeyen kullanım istatistiği toplar; online dükkanı olan tek başına çalışan berberin de önümüzdeki 7 gününün müşteri adlarını sunucuya iletir. Uygulama güncellenince ikisi de durur; sunucudaki bu adlar silinir, eski istatistikler en geç 2 ay içinde kendiliğinden silinir.</p>
         </section>
       </div>
     </div>
@@ -507,7 +590,7 @@
   <footer class="site-footer">
     <div class="container">
       <span>© 2026 <a href="/">SEU Studios</a> · <a href="/makas/">Makas: Berber Randevu Defteri</a></span>
-      <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>
+      <span><a href="/makas-terms/">Kullanım Şartları</a> · <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a></span>
     </div>
   </footer>
 </body>

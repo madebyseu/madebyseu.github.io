@@ -30,7 +30,7 @@ Adımlar:
 2. Sayfaları yeniden üret: `python3 tools/build.py` (yalnızca Python 3, kurulum gerekmez). Türkçe sayfalar kökte (`/`, `/makas/`), İngilizce sayfalar `/en/` altında (`/en/`, `/en/makas/`) üretilir.
 3. Değişen `content/`, `<uygulama>/`, `en/`, `index.html` ve `sitemap.xml` dosyalarını commit'le ve `main`'e gönder.
 
-`sitemap.xml` da `build.py` ile üretilir (TR ve EN sayfalar `hreflang` karşılıklarıyla, gizlilik sayfaları TR+EN, son değişiklik tarihi git'ten). Gizlilik reposunda ayrıca bir sayfa varsa (örn. kullanım şartları) adresini `content/<uygulama>.json` içindeki `privacy_extra` listesine ekle. `robots.txt` elle yazılmış sabit bir dosyadır.
+`sitemap.xml` da `build.py` ile üretilir (TR ve EN sayfalar `hreflang` karşılıklarıyla, gizlilik sayfaları TR+EN, son değişiklik tarihi git'ten). Gizlilik reposunda ayrıca bir sayfa varsa (örn. kullanım şartları) adresini `content/<uygulama>.json` içindeki `privacy_extra` listesine ekle. Şartlar sayfası bu repoda kendi adresindeyse (örn. `/makas-terms/`) adresi `terms` alanına yazılır; bağlantısı ve sitemap kaydı oradan üretilir. `robots.txt` elle yazılmış sabit bir dosyadır.
 
 `<uygulama>/index.html` ve ana sayfadaki `BUILD` işaretleri arasındaki bölümler **elle düzenlenmez**; `tools/build.py` onları her seferinde baştan yazar.
 

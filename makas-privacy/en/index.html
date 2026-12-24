@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Makas Privacy Policy | SEU Studios</title>
-  <meta name="description" content="Privacy policy of Makas: Berber Randevu Defteri (Barber Appointment Book), an Android app by SEU Studios: an appointment book that stays on the device, optional online booking and Google backup (Firebase, Frankfurt), account deletion, usage statistics and crash reports, a permission-free contact picker, reminders and JSON backup.">
+  <meta name="description" content="Privacy policy and KVKK notice of Makas: Berber Randevu Defteri (Barber Appointment Book) by SEU Studios: the book on the phone, optional online booking and Google backup, notifications, crash reports, retention periods, account deletion and your rights.">
   <meta name="theme-color" content="#1E293B">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://seustudios.com/makas-privacy/en/">
@@ -195,6 +195,20 @@
     .policy ul:last-child { margin-bottom: 0; }
     .policy li { margin-bottom: 0.4rem; }
 
+    /* KVKK table: rows become cards on narrow screens */
+    .data-table { width: 100%; margin: 0.25rem 0 1rem; border-collapse: collapse; font-size: 0.875rem; line-height: 1.5; }
+    .data-table th, .data-table td { padding: 0.6rem 0.6rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .data-table thead th { background: var(--sunk); font-weight: 700; }
+    .data-table tbody th { width: 24%; font-weight: 600; }
+    @media (max-width: 760px) {
+      .data-table, .data-table tbody, .data-table tr, .data-table th, .data-table td { display: block; }
+      .data-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      .data-table tr { margin: 0 0 0.75rem; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+      .data-table tbody th, .data-table td { border: 0; border-top: 1px solid var(--line); font-size: 0.9375rem; }
+      .data-table tbody th { width: auto; border-top: 0; background: var(--sunk); }
+      .data-table td::before { content: attr(data-label); display: block; color: var(--ink2); font-size: 0.8125rem; font-weight: 600; }
+    }
+
     .site-footer {
       margin-top: 2.25rem;
       padding: 1.75rem 0 2.5rem;
@@ -256,7 +270,7 @@
         <h1>Privacy Policy</h1>
         <p class="lead">This privacy policy explains how the Android app <strong>Makas: Berber Randevu Defteri</strong> (“Barber Appointment Book”), developed by SEU Studios, and its customer web page handle data, which device permissions it uses and why, and what control you have over your data.</p>
         <ul class="meta">
-          <li><strong>Last updated:</strong> <time datetime="2026-12-16">December 16, 2026</time></li>
+          <li><strong>Last updated:</strong> <time datetime="2026-12-24">December 24, 2026</time></li>
           <li><strong>Developer:</strong> SEU Studios</li>
           <li><strong>Package name:</strong> <code>com.seustudios.makas</code></li>
         </ul>
@@ -271,24 +285,24 @@
         </div>
         <ul>
           <li>
-            <span class="ledger-label">Appointment book<small>Appointments, customer names and phone numbers stay on the phone. Nothing goes to a server unless online booking is turned on.</small></span>
+            <span class="ledger-label">Appointment book<small>Appointments, customer names and phone numbers are kept on the phone. They do not go to our server unless online booking or Google backup is turned on.</small></span>
             <span class="ledger-value is-good">On the phone</span>
           </li>
           <li>
-            <span class="ledger-label">Online booking (optional)<small>Shop, staff, customer name/phone and booking requests are kept in Firebase (Frankfurt); only authorized people can see them.</small></span>
+            <span class="ledger-label">Online booking (optional)<small>Shop, staff, customer name/phone and booking requests are kept in Firebase (Frankfurt); authorized people can see them.</small></span>
             <span class="ledger-value">Optional</span>
           </li>
           <li>
-            <span class="ledger-label">Account<small>Barbers sign in with Google, customers anonymously. The account and online data can be deleted in the app or on the web.</small></span>
+            <span class="ledger-label">Account<small>Barbers sign in with Google, customers anonymously (Firebase Authentication, USA). The account and online data can be deleted in the app or on the web.</small></span>
             <span class="ledger-value is-good">Deletable</span>
           </li>
           <li>
-            <span class="ledger-label">Ads and advertising ID (AD_ID)<small>There are no ads; the advertising ID, ad storage and personalization are turned off.</small></span>
+            <span class="ledger-label">Ads and advertising ID (AD_ID)<small>There are no ads in the app or on the customer page; the advertising ID is not collected.</small></span>
             <span class="ledger-value is-good">None</span>
           </li>
           <li>
-            <span class="ledger-label">Usage statistics<small>Screen and feature counts with Firebase (Google Analytics); no name, phone number or appointment detail is sent.</small></span>
-            <span class="ledger-value">2 months</span>
+            <span class="ledger-label">Usage statistics<small>There is no tool that collects usage statistics or tracks behavior in the app or on the customer page.</small></span>
+            <span class="ledger-value is-good">None</span>
           </li>
           <li>
             <span class="ledger-label">Crash reports<small>Firebase Crashlytics: stack trace, app version and device model; no customer information.</small></span>
@@ -312,14 +326,14 @@
       <nav class="toc" aria-labelledby="toc-baslik">
         <h2 id="toc-baslik">Contents</h2>
         <ol>
-          <li><a href="#yayinci">Publisher and Contact</a></li>
+          <li><a href="#yayinci">Data Controller and Contact</a></li>
           <li><a href="#cevrimdisi">Two Ways to Use Makas and Ad-Free Design</a></li>
           <li><a href="#yerel-veriler">Data Stored on Your Device</a></li>
           <li><a href="#online">Online Booking: Data Sent to the Server</a></li>
           <li><a href="#google-yedek">Google Backup (Optional)</a></li>
           <li><a href="#anlik-bildirim">Push Notifications (Firebase Cloud Messaging)</a></li>
           <li><a href="#web">Customer Web Page (makas-seu.web.app)</a></li>
-          <li><a href="#analitik">Usage Statistics (Google Analytics for Firebase)</a></li>
+          <li><a href="#internet-izni">Internet Permission and Usage Statistics</a></li>
           <li><a href="#cokme">Crash Reports (Firebase Crashlytics)</a></li>
           <li><a href="#guncelleme">App Updates (Google Play)</a></li>
           <li><a href="#yurtdisi">Servers and International Transfers</a></li>
@@ -330,7 +344,7 @@
           <li><a href="#guvenlik">Data Security</a></li>
           <li><a href="#cocuklar">Children’s Privacy</a></li>
           <li><a href="#silme">Data Retention and Deletion</a></li>
-          <li><a href="#haklar">Your Rights Under the KVKK</a></li>
+          <li><a href="#haklar">KVKK Notice, Roles and Your Rights</a></li>
           <li><a href="#barindirma">Hosting of This Page</a></li>
           <li><a href="#degisiklikler">Policy Changes</a></li>
         </ol>
@@ -338,84 +352,95 @@
 
       <div class="policy">
         <section id="yayinci">
-          <h2><span class="sec-num">01</span> Publisher and Contact</h2>
-          <p><strong>Makas: Berber Randevu Defteri</strong> (<code>com.seustudios.makas</code>) is developed and published by <strong>SEU Studios</strong>. SEU Studios is the studio name used by the independent developer (Madebyseu) who develops and publishes the app; it is not a registered company or a separate legal entity.</p>
-          <p>For any questions about this privacy policy or the app, you can contact us at <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>.</p>
+          <h2><span class="sec-num">01</span> Data Controller and Contact</h2>
+          <p><strong>Data controller:</strong> SEU Studios · Contact: <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>. For official notices and written applications, the current address for service is shared on request by email.</p>
+          <p><strong>Makas: Berber Randevu Defteri</strong> (<code>com.seustudios.makas</code>) is developed and published by this developer. SEU Studios is a studio name; it is not a registered company or a separate legal entity. In this text, “SEU Studios” and “we” refer to this developer.</p>
+          <p>For the appointment records of a barber's own customers, the data controller is that barber; the division of roles is in <a href="#haklar">section 19</a>. The rules for using the app are on a separate page: <a href="/makas-terms/en/">Terms of Use</a>.</p>
         </section>
         <section id="cevrimdisi">
           <h2><span class="sec-num">02</span> Two Ways to Use Makas and Ad-Free Design</h2>
           <p>Makas's appointment book works on the phone without an internet connection. Online booking is optional; a barber who does not turn it on uses the app without an account.</p>
           <ul>
-            <li><strong>Book only (default):</strong> There is no account, sign-in or cloud sync. Appointments, customer names and phone numbers stay only on the phone. The app goes online only for the statistics and crash reports in sections 8 and 9 and for the Google Play update check in section 10.</li>
-            <li><strong>Online booking (optional):</strong> If a barber signs in with Google and opens a shop, or a customer joins a shop with its code, the data listed in section 4 goes to Google Firebase servers.</li>
+            <li><strong>Book only (default):</strong> There is no account, sign-in or cloud sync. Appointments, customer names and phone numbers stay only on the phone (except for Android system backup, see <a href="#paylasim-yedek">§15</a>). The app goes online for crash reports (section 9), the Google Play update check (section 10) and for Firebase to obtain its technical installation ID and notification token (section 6); no appointment or customer data is added to these.</li>
+            <li><strong>Online booking (optional):</strong> If a barber signs in with Google and opens a shop, a staff member joins a shop, or a customer joins a shop with its code, the data listed in section 4 goes to Google Firebase servers.</li>
             <li><strong>Google backup (optional):</strong> If the barber turns it on, a copy of the book is backed up to the Makas account they signed in to with Google (section 5).</li>
-            <li>The app shows no ads; the advertising ID (<code>AD_ID</code>), Privacy Sandbox advertising permissions, ad storage and personalization signals are turned off at the manifest level.</li>
+            <li>The app shows no ads, does not collect the advertising ID (<code>AD_ID</code>) and contains no advertising or usage statistics tool.</li>
           </ul>
         </section>
         <section id="yerel-veriler">
           <h2><span class="sec-num">03</span> Data Stored on Your Device</h2>
-          <p>All the business data you enter while using the app is stored only in your phone’s local storage (a Room SQLite database and Android Preferences DataStore):</p>
+          <p>The business data you enter in the app is stored in your phone's local storage (a Room SQLite database and Android DataStore). Sections 4, 5 and 15 explain when it leaves the phone.</p>
           <ul>
-            <li>Shop working hours (opening/closing), haircut duration, weekly day off and reminder preferences.</li>
+            <li>Shop working hours (opening/closing), haircut duration, lunch break, weekly day off, closed days and reminder preferences.</li>
             <li>Appointment dates, time slots, and booked/break status.</li>
             <li>The customer name and phone number, if you choose to add them (you can also use slots simply as booked/free, without a name or number).</li>
-            <li>The WhatsApp reminder message template you edit yourself and the date of the last backup.</li>
+            <li>The reminder message you edit yourself and the date of the last backup.</li>
+            <li>If you use the online features, your session, your shop details and a copy of the server data that is shown when there is no internet.</li>
           </ul>
         </section>
         <section id="online">
           <h2><span class="sec-num">04</span> Online Booking: Data Sent to the Server</h2>
-          <p>When online booking is used, data is stored on Google Firebase servers (Cloud Firestore, Authentication, Cloud Functions) in the Frankfurt (europe-west3) region. Server-side security rules limit who can see which data.</p>
+          <p>When online booking is used, data goes to Google Firebase. <strong>Cloud Firestore and Cloud Functions</strong> data is processed on servers in <strong>Frankfurt (Germany, EU, europe-west3)</strong>. <strong>Firebase Authentication</strong> data (Google sign-in and anonymous accounts) is processed on <strong>Google's servers in the United States</strong>. Server-side security rules limit who can see which data.</p>
           <p><strong>Barbers (owner, staff, apprentice):</strong></p>
           <ul>
-            <li><strong>Account:</strong> the Google account name, email address and Firebase user ID when signing in with Google.</li>
-            <li><strong>Shop:</strong> shop name, shop code and staff code, opening/closing hours, haircut duration, weekly day off.</li>
+            <li><strong>Account (USA):</strong> the Google account name, email address, profile picture address and Firebase user ID when signing in with Google.</li>
+            <li><strong>Shop:</strong> shop name, shop code and staff code, opening/closing hours, haircut duration, weekly day off and closed days.</li>
             <li><strong>Staff:</strong> name and role (owner/staff/apprentice). The owner adds staff who have no phone.</li>
-            <li><strong>Busy times:</strong> each staff member's busy times per day, <em>without names</em> (times only). The shop's customers see these but cannot see who is booked.</li>
-            <li><strong>Book:</strong> each staff member's daily book with customer names; only the owner and that staff member can see it.</li>
+            <li><strong>Busy times:</strong> each staff member's busy times for the next 7 days, <em>without names</em>. The shop's customers see these but cannot see who is booked.</li>
             <li><strong>Customer list and requests:</strong> the name and phone number of customers who joined the shop, booking requests and decisions (approved, rejected, cancelled).</li>
+          </ul>
+          <p><strong>Customer names a barber writes in their book:</strong></p>
+          <ul>
+            <li><strong>One-person shop</strong> (no active staff other than the owner; a staff member without a phone added by the owner also counts as staff): Customer names written in the book stay on the device; only the busy times are sent to the server.</li>
+            <li><strong>Shop with staff:</strong> For the in-shop view, the customer names for the next 7 days go to the server together with their times. Only the owner and the staff member the book belongs to can see them; phone numbers written in the book are not added to this view.</li>
+            <li><strong>Staff member without a phone:</strong> Their book exists only on the server; customer names written by the owner stay there until the staff member is removed from the shop.</li>
+            <li>If Google backup is on, the whole book is also written to the backup (section 5).</li>
           </ul>
           <p><strong>Customers:</strong></p>
           <ul>
-            <li><strong>Account:</strong> an anonymous Firebase account (no email or password).</li>
+            <li><strong>Account (USA):</strong> an anonymous Firebase account (no email or password).</li>
             <li><strong>Joining:</strong> your name and phone number; your barber's approval and your shop membership.</li>
             <li><strong>Booking requests:</strong> the barber you choose, the date, time, an optional note (up to 200 characters) and the request status.</li>
           </ul>
-          <p>A customer's name, phone number and requests are visible only to the owner of the shop they joined and to the staff member the request goes to. An approved booking is written into the barber's book on their phone with the customer's name and phone number.</p>
+          <p>A customer's name and phone number are visible to the owner of the shop they joined, and their request to the owner and the staff member it goes to. If the customer chooses “Any barber”, all active staff in the shop can see the request until one of them approves it. An approved booking is written into the barber's book on their phone with the customer's name and phone number. We recommend not writing special information such as health details in your note.</p>
         </section>
         <section id="google-yedek">
           <h2><span class="sec-num">05</span> Google Backup (Optional)</h2>
-          <p>If the barber turns on Google backup in Settings, a copy of the book (shop settings, appointments and saved customer names/phone numbers) is stored on Makas's Firebase server in an area only that Google account can access. It is restored by signing in with the same Google account on a new phone. The backup is updated until it is turned off and is deleted when the account is deleted.</p>
+          <p>If the barber turns on automatic backup in Settings, a copy of the book (shop settings, appointments and saved customer names/phone numbers) is stored on Makas's Firebase server in Frankfurt, in an area only that account can read. It is restored by signing in with the same Google account on a new phone.</p>
+          <p>The backup is updated while it is on and is limited to about 900 KB; if the book is larger, the oldest entries are left out and the app shows a warning. Turning the backup off stops new backups, and the last backup stays in the account. When the account is deleted, the backup is deleted too.</p>
         </section>
         <section id="anlik-bildirim">
           <h2><span class="sec-num">06</span> Push Notifications (Firebase Cloud Messaging)</h2>
-          <p>In online booking, new request, cancellation, decision and join notifications are sent with Firebase Cloud Messaging. For this, the phone's notification token (FCM token) is stored under your account. A notification may contain the customer's name, date and time. The token is deleted when you sign out or delete the account.</p>
+          <p>Online booking notifications are sent with Google's Firebase Cloud Messaging service. The notifications sent are:</p>
+          <ul>
+            <li><strong>To the shop:</strong> new booking requests, cancellations, cancellation requests, and customer and staff join requests.</li>
+            <li><strong>To the customer:</strong> join approval, and approval, rejection or cancellation of a booking. To staff: approval to join the shop.</li>
+            <li><strong>Automatic reminder:</strong> to the customer 60, 30 and 15 minutes before an approved online booking.</li>
+            <li><strong>“Remind”:</strong> when the barber taps the button, the barber's reminder message is sent to the customer.</li>
+            <li><strong>“Running late”:</strong> when the barber taps the button, the customer is told about how many minutes the barber will be late.</li>
+          </ul>
+          <p>For this, the notification token (FCM token) and language of the phone or browser are stored under your account. When the app opens, Firebase creates this token and a random installation ID; if you have no online account, the token is not written to our server as account data.</p>
+          <p>A notification may contain the customer's or barber's name, the date, the time and the note written in the request. For notifications shown by the app, if your phone is set to hide sensitive content on the lock screen, a general text is shown instead of the name. You can turn notifications off in your phone or browser settings. When a barber signs out of the app, that phone's token is deleted from the account; when the account is deleted, all tokens are deleted.</p>
         </section>
         <section id="web">
           <h2><span class="sec-num">07</span> Customer Web Page (makas-seu.web.app)</h2>
-          <p>Customers who do not install the app (for example, iPhone users) can do the same things on <code>makas-seu.web.app</code>. The page runs on Firebase Hosting and processes the customer data in section 4 the same way: an anonymous account is created; your name, phone number and shop are kept in the browser's local storage (localStorage). The page has no ads, analytics or tracking cookies. Its font is loaded from Google Fonts.</p>
+          <p>Customers who do not install the app (for example, iPhone users) can do the same things on <code>makas-seu.web.app</code>. The page runs on Google's Firebase Hosting service and processes the customer data in section 4 the same way. The page has no advertising or usage statistics tool. The following is kept in your browser:</p>
+          <ul>
+            <li><strong>localStorage:</strong> your name, phone number and the shops you joined, so that you do not have to type them again when you reopen the page.</li>
+            <li><strong>IndexedDB:</strong> your anonymous session, the offline cache of booking and shop data, and security/notification tokens, so that the page works and can open on a weak connection.</li>
+            <li><strong>Security cookie (<code>_GRECAPTCHA</code>):</strong> The page uses Google's <strong>reCAPTCHA Enterprise</strong> service to prevent bots and abuse. reCAPTCHA sets this cookie, which is necessary for its risk analysis, and sends technical data such as the IP address, browser and device information and interactions with the page to Google.</li>
+          </ul>
+          <p>These are not used for advertising or cross-site tracking. If you clear the site data in your browser settings, these records are deleted; for your data on the server, see <a href="#silme">section 18</a>. Google Firebase Hosting keeps the IP addresses that access the page for a limited time for security (<a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Privacy and Security</a>).</p>
         </section>
-        <section id="analitik">
-          <h2><span class="sec-num">08</span> Usage Statistics (Google Analytics for Firebase)</h2>
-          <p>We use <strong>Google Analytics for Firebase</strong> (Google LLC) to see how many people use the app and which features are useful, so that we can improve Makas. This data does not identify you by name or phone number; SEU Studios cannot learn who you are from it.</p>
-          <p><strong>Information collected:</strong></p>
-          <ul>
-            <li><strong>Screens opened and sessions:</strong> opening of the setup, home and settings screens, and the start time and length of a session.</li>
-            <li><strong>Feature usage events (without content):</strong> completing setup (the chosen haircut duration and whether a weekly day off was selected), filling a free slot with one tap, saving an appointment with details, turning a break on or off, deleting and undoing an appointment, sharing free slots, opening WhatsApp, and sending, saving and restoring a backup. For a detailed entry, only <em>whether the name and phone fields are filled in</em> and whether the reminder is on (yes/no) are sent; the name or number itself is not sent.</li>
-            <li><strong>App and device information:</strong> app version, device model, Android version and device language.</li>
-            <li><strong>Approximate location:</strong> country- and city-level location that Google derives from the device’s IP address. The IP address itself is not stored in Google Analytics; precise (GPS) location is not collected and no location permission is requested.</li>
-            <li><strong>App instance ID:</strong> a random identifier Firebase assigns to each installation. It is renewed when you uninstall the app or clear its data.</li>
-          </ul>
-          <p><strong>Information not sent:</strong> Customer names, phone numbers, appointment dates and times, WhatsApp message texts, clipboard contents and the contents of backup files are never sent to the analytics service.</p>
-          <ul>
-            <li><strong>Advertising and tracking restrictions:</strong> The advertising ID (<code>AD_ID</code>) is not collected; ad storage and ad personalization are turned off. Google Signals and data-sharing settings with Google products are not used. Data is not shared with anyone for advertising purposes and is not sold.</li>
-            <li><strong>Retention:</strong> Event-level data is deleted automatically from Google Analytics after <strong>2 months</strong>; only aggregate counts that identify no one (for example, “how many installs this month”) remain in reports.</li>
-            <li><strong>Internet permission:</strong> The <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions are used for these statistics, crash reports, and the optional online booking and Google backup. Without internet the app keeps working with all its functions; pending statistics are sent once a connection is available.</li>
-          </ul>
-          <p>For Google’s data processing practices, see <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Privacy and Security</a> and the <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+        <section id="internet-izni">
+          <h2><span class="sec-num">08</span> Internet Permission and Usage Statistics</h2>
+          <p>The <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions are used for optional online booking, Google backup, notifications and crash reports. The appointment book keeps working without internet.</p>
+          <p>Makas does not measure which screens you open or which features you use; it does not collect location and does not ask for the location permission. What is sent for technical error tracking is listed in section 9.</p>
         </section>
         <section id="cokme">
           <h2><span class="sec-num">09</span> Crash Reports (Firebase Crashlytics)</h2>
-          <p>If the app crashes, Firebase Crashlytics (Google LLC) sends a crash report so that we can find and fix the error: the stack trace (where in the code it crashed), app version, device model, Android version and a random installation ID assigned by Crashlytics. No customer name, phone number or appointment detail is added to the report. Reports are deleted after <strong>90 days</strong>.</p>
+          <p>If the app crashes, or the online part does not pass Google's security check, Firebase Crashlytics (Google LLC) sends a report so that we can find and fix the error: the stack trace (where in the code the problem occurred), app version, device model, Android version and a random installation ID assigned by Crashlytics. To calculate the crash rate, a technical session record showing that the app was opened (random ID, version and device information) is also sent.</p>
+          <p>We do not add information that identifies you or your customer, such as a name, phone number, email, appointment, note or account ID, to the report. Reports are used only to diagnose crashes and technical errors and are deleted after <strong>90 days</strong>. For Google's practices, see <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Privacy and Security</a> and the <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
         </section>
         <section id="guncelleme">
           <h2><span class="sec-num">10</span> App Updates (Google Play)</h2>
@@ -425,12 +450,14 @@
         </section>
         <section id="yurtdisi">
           <h2><span class="sec-num">11</span> Servers and International Transfers</h2>
+          <p>Makas has no servers of its own; it uses Google's Firebase and Google Cloud services. Because these servers are outside Türkiye, your data is transferred abroad when you use the online features.</p>
           <ul>
-            <li>When only the book is used, appointment and customer records are not sent from the phone to any server.</li>
-            <li>Online booking and Google backup data are stored on Google's Firebase servers in Frankfurt (Germany, europe-west3) on behalf of SEU Studios. Notifications are delivered with Firebase Cloud Messaging.</li>
-            <li>Usage statistics and crash reports are processed on Google's servers, primarily in the United States and other countries outside Türkiye; they contain no customer information.</li>
+            <li>When only the book is used, appointment and customer records are not sent to our server (for Android system backup, see <a href="#paylasim-yedek">§15</a>).</li>
+            <li><strong>Frankfurt (Germany, EU):</strong> Cloud Firestore and Cloud Functions, meaning shop, staff, customer, booking and Google backup data.</li>
+            <li><strong>United States:</strong> Firebase Authentication, meaning Google sign-in details (name, email, profile picture address), the anonymous account ID, and the IP address and browser/device information used at sign-in.</li>
+            <li><strong>Google's servers worldwide, including the USA:</strong> notification delivery (Cloud Messaging), crash reports (Crashlytics), app verification (App Check, Play Integrity, reCAPTCHA Enterprise), web page hosting and technical server logs.</li>
           </ul>
-          <p>For Google's data processing terms for these services, see <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Privacy and Security</a> and the <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+          <p>Google processes this data on behalf of SEU Studios under its own data processing terms. For details, see <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase Privacy and Security</a> and the <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
         </section>
         <section id="bildirim-alarm">
           <h2><span class="sec-num">12</span> Notification and Alarm Permissions</h2>
@@ -444,7 +471,7 @@
         </section>
         <section id="rehber">
           <h2><span class="sec-num">13</span> <span>Picking a Contact (No <code>READ_CONTACTS</code> Permission)</span></h2>
-          <p>When you tap the <strong>“Rehberden Seç”</strong> (“Pick from contacts”) button in the appointment details window, the app opens Android’s built-in contact picker (<code>ACTION_PICK</code>).</p>
+          <p>When you tap the <strong>“Pick from contacts”</strong> button in the appointment details window, the app opens Android’s built-in contact picker (<code>ACTION_PICK</code>).</p>
           <p>Makas does not ask for the <code>READ_CONTACTS</code> permission to read your whole phone book. Only the name and phone number of the single contact you pick by hand at that moment are read, using a temporary system permission, and they are written into the related appointment record on the device when you save.</p>
         </section>
         <section id="pano">
@@ -455,18 +482,21 @@
         <section id="paylasim-yedek">
           <h2><span class="sec-num">15</span> WhatsApp Redirect, Sharing and Backup</h2>
           <ul>
-            <li><strong>Write / Remind on WhatsApp (“WhatsApp'tan Yaz / Hatırlat”):</strong> Only when you tap the button, you are redirected to the WhatsApp app (through a <code>wa.me</code> link) with the selected number and the prepared message text. Whether to send the message is entirely under your control.</li>
-            <li><strong>Share Free Slots (“Boş Saatleri Paylaş”):</strong> Only when you tap the button, the remaining free slots of that day are passed as text to the Android share menu.</li>
-            <li><strong>JSON Backup and Restore:</strong> Creating a backup (<em>“Yedek al ve gönder”</em>, “Back up and send”, or <em>“Yedeği telefona kaydet”</em>, “Save backup to phone”) runs only when you trigger it. Where you save the exported <code>.json</code> file or whom you share it with (for example, your own WhatsApp chat or Google Drive) is entirely your choice.</li>
-            <li><strong>Android System Backup (<code>allowBackup</code>):</strong> Android’s standard automatic backup support is enabled in the app. If Google backup is turned on in your phone’s system settings, the Android operating system may back up the app data, encrypted, to your own Google account. This backup is under the control of Android and your Google account; SEU Studios cannot access this data.</li>
+            <li><strong>Writing and reminding on WhatsApp:</strong> Only when you tap the button, you are redirected to the WhatsApp app (through a <code>wa.me</code> link) with the selected number and the prepared message text. Whether to send the message is under your control.</li>
+            <li><strong>Share free times:</strong> Only when you tap the button, the remaining free times of that day are passed as text to the Android share menu.</li>
+            <li><strong>Backup file (JSON):</strong> The file is created only when you ask for it. Where you save the <code>.json</code> file or whom you share it with (for example, your own WhatsApp chat or Google Drive) is your choice.</li>
+            <li><strong>Android system backup:</strong> If Google backup is on in your phone's settings, Android may back up Makas's data (including customer names and phone numbers in the book) to your own Google account. This cloud backup is taken only on Android 9 and above, on phones that have a screen lock and can encrypt the backup on the device. <strong>On Android 7–8.1, cloud backup is turned off for Makas; on a device without a screen lock, the backup is blocked too.</strong> When you move to a new phone, Android's phone-to-phone transfer can be used. This backup is under the control of Android and your Google account; SEU Studios cannot access it.</li>
           </ul>
         </section>
         <section id="guvenlik">
           <h2><span class="sec-num">16</span> Data Security</h2>
           <ul>
             <li>Appointment records on the phone are kept in the app's private storage; other apps cannot access it.</li>
-            <li>All communication with the server is encrypted with HTTPS (TLS). On the server, data is stored encrypted by Google.</li>
-            <li>Firestore security rules open each document only to authorized people: a customer sees only their own requests and anonymous busy times, a staff member only their own book, and the owner their own shop. Joining a shop and becoming staff require the owner's approval; the owner can block a customer.</li>
+            <li>Communication with the server is encrypted with HTTPS (TLS). On the server, data is stored encrypted by Google.</li>
+            <li>Security rules open each document to authorized people: a customer sees their own requests and anonymous busy times, a staff member their own book and the requests sent to them, and the owner their own shop. Joining a shop and becoming staff require the owner's approval; the owner can block a customer.</li>
+            <li><strong>App verification:</strong> Firebase App Check is used to tell whether requests to the server come from the real app or page. For this, Google Play Integrity on Android and reCAPTCHA Enterprise on the web send technical information about the device, app and browser to Google.</li>
+            <li><strong>Counter against code guessing:</strong> Wrong shop or staff code attempts are counted by user ID and by network. The IP address itself is not written to this counter, only its one-way hash; the counter is deleted in the nightly cleanup 2 days after the last attempt. The counter that limits cancelling and requesting again many times in a short period and the per-shop request volume counter are also kept for 2 days.</li>
+            <li><strong>Technical server logs:</strong> For requests to the server, Google Cloud keeps records such as the time, IP address, browser/app information and result. The log lines we write may contain a shop or user ID; names, phone numbers, notes and message texts are not written. Logs are kept for 30 days, the standard period of Google Cloud.</li>
             <li>The backup (<code>.json</code>) file is not encrypted and contains customer names and phone numbers. Send it only to yourself or somewhere you trust.</li>
             <li>No software or storage method can guarantee absolute security; we recommend protecting your phone with a screen lock.</li>
           </ul>
@@ -477,20 +507,72 @@
         </section>
         <section id="silme">
           <h2><span class="sec-num">18</span> Data Retention and Deletion</h2>
+          <p><strong>Deleted automatically</strong> (the cleanup runs every night):</p>
           <ul>
-            <li><strong>The book on the phone:</strong> You can delete an appointment from its time slot or details window. For all phone data, use Android <strong>Settings → Apps → Makas → Storage → Clear data</strong> or uninstall the app.</li>
-            <li><strong>Automatic cleanup:</strong> Appointment requests (approved, declined, cancelled or unanswered) are deleted from the server automatically <strong>30 days</strong> after the appointment time, and unanswered shop and staff join requests after <strong>30 days</strong>. Customer (anonymous) accounts that are not opened for <strong>180 days</strong> are deleted together with their memberships and requests; the customer can join again at any time. The barber's book on their phone is not affected.</li>
-            <li><strong>Online account and data:</strong> Kept as long as your account exists. To delete it, use <strong>Settings → Account → “Hesabımı ve online verilerimi sil”</strong> (“Delete my account and online data”) in the app (barbers) or the same button at the bottom of the customer screen. For web customers and anyone who cannot open the app: <a href="https://makas-seu.web.app/hesap-sil.html">makas-seu.web.app/hesap-sil.html</a>. Deletion immediately and permanently removes the account, (for owners) the shop, its codes, staff, customer list and requests, a staff member's book on the server, a customer's memberships and requests, notification tokens and the Google backup.</li>
-            <li><strong>Leaving a shop:</strong> When a customer or staff member leaves a shop, their membership in that shop is deleted.</li>
-            <li><strong>Not deleted:</strong> Bookings written into a barber's own book on their phone stay with the barber; a customer can ask the barber to delete them.</li>
-            <li><strong>Statistics and crash reports:</strong> Google Analytics data is deleted automatically after 2 months and Crashlytics reports after 90 days.</li>
+            <li><strong>Booking requests</strong> (approved, rejected, cancelled or unanswered): <strong>30 days</strong> after the appointment time.</li>
+            <li><strong>Unanswered shop and staff join requests:</strong> after <strong>30 days</strong>.</li>
+            <li><strong>The server-side book and busy times of barbers with a phone</strong> (<code>book</code>/<code>days</code>): within <strong>2 days</strong> after the day ends. Because the book of a staff member without a phone exists only on the server, it stays until the staff member is removed or the shop is deleted.</li>
+            <li><strong>Security counters</strong> (wrong code attempts, including the IP hash): <strong>2 days</strong> after the last attempt.</li>
+            <li><strong>Unopened customer (anonymous) accounts:</strong> if not opened for <strong>180 days</strong>, together with their memberships and requests; the customer can join again at any time. Barber accounts created with Google are not deleted automatically.</li>
+            <li><strong>Crash reports:</strong> after <strong>90 days</strong>; technical server logs: after <strong>30 days</strong>.</li>
+          </ul>
+          <p><strong>Leaving a shop:</strong></p>
+          <ul>
+            <li><strong>When a customer leaves,</strong> their membership in that shop (name and phone number) and any pending join request are deleted. Earlier booking requests stay until the 30-day period above; if the customer deletes their account, those are deleted immediately too.</li>
+            <li><strong>When a staff member leaves or is removed,</strong> their staff record, server-side book and busy times are deleted. The book on their own phone stays.</li>
+          </ul>
+          <p><strong>Deleting the account and online data:</strong></p>
+          <ul>
+            <li>In the app, <strong>Settings → Account → “Delete account”</strong> (barbers) or <strong>“Delete my account and online data”</strong> at the bottom of the customer screen. For web customers and anyone who cannot open the app: <a href="https://makas-seu.web.app/hesap-sil.html">makas-seu.web.app/hesap-sil.html</a>.</li>
+            <li>Deletion immediately and permanently removes from the server we use: the account; for owners, the shop, staff, customer list and requests; a staff member's book on the server; a customer's memberships and all booking requests, including those in shops they left earlier; notification tokens, counters and the Google backup. Google states that it clears sign-in details from its own backup systems within 180 days.</li>
             <li>To request deletion by email, write to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a> with the subject <em>“Makas data deletion”</em>; requests are completed free of charge within 30 days.</li>
+          </ul>
+          <p><strong>The book on the phone:</strong> You can delete an appointment from its time slot or details window. For all phone data, use Android <strong>Settings → Apps → Makas → Storage → Clear data</strong> or uninstall the app.</p>
+          <p><strong>Not deleted:</strong></p>
+          <ul>
+            <li>Bookings written in the book on the barber's own phone (including the customer's name and phone number), and the copies in the barber's Google backup, Android backup and exported backup files, stay with the barber. A customer deleting their account does not delete these copies; the customer can ask their barber directly to delete them.</li>
+            <li>In a shop with staff, names sent to the server from a barber's book are deleted within the period above once the day has passed.</li>
+            <li>Used shop and staff codes are kept marked as “used”, without shop or personal information, so that they are not given to someone else and old posters cannot be misused.</li>
           </ul>
         </section>
         <section id="haklar">
-          <h2><span class="sec-num">19</span> Your Rights Under the KVKK</h2>
-          <p>To exercise your rights listed in Article 11 of Türkiye's Personal Data Protection Law No. 6698 (KVKK), including learning whether your data is processed, requesting information, correction, deletion and objection, write to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>.</p>
-          <p>A barber records customers' names and phone numbers for their own business and manages those records. For online booking, SEU Studios stores this data only to provide the service; it does not read, sell or use it for advertising. A customer can send requests about their record in a barber's book directly to that barber.</p>
+          <h2><span class="sec-num">19</span> KVKK Notice, Roles and Your Rights</h2>
+          <p>This section is the notice required by Article 10 of Türkiye's Personal Data Protection Law No. 6698 (KVKK). The identity of the data controller is in section 1 and the retention periods are in section 18. Reading this text does not mean that you give explicit consent.</p>
+          <p><strong>Which data is processed, why and on what legal basis?</strong></p>
+          <table class="data-table" role="table">
+            <thead role="rowgroup">
+              <tr role="row"><th role="columnheader" scope="col">Data group</th><th role="columnheader" scope="col">Purpose</th><th role="columnheader" scope="col">Legal basis</th><th role="columnheader" scope="col">Collection method</th><th role="columnheader" scope="col">Recipient</th></tr>
+            </thead>
+            <tbody role="rowgroup">
+              <tr role="row"><th role="rowheader" scope="row">Barber account: Google name, email, profile picture address, user ID</th><td role="cell" data-label="Purpose">Creating an account, signing in, restoring the shop on a new phone</td><td role="cell" data-label="Legal basis">Establishing or performing a contract (Art. 5/2-c)</td><td role="cell" data-label="Collection method">Google sign-in, electronically</td><td role="cell" data-label="Recipient">Google Firebase (USA)</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Customer account and membership: anonymous ID, name, phone number</th><td role="cell" data-label="Purpose">Joining a shop, letting the barber recognize the customer</td><td role="cell" data-label="Legal basis">Establishing or performing a contract (Art. 5/2-c)</td><td role="cell" data-label="Collection method">App or web form</td><td role="cell" data-label="Recipient">Google Firebase (USA and Frankfurt); the shop you joined</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Shop and staff details: shop name, codes, working hours, staff name and role</th><td role="cell" data-label="Purpose">Providing the online booking page and the in-shop view</td><td role="cell" data-label="Legal basis">Establishing or performing a contract (Art. 5/2-c)</td><td role="cell" data-label="Collection method">Forms in the app</td><td role="cell" data-label="Recipient">Google Firebase (Frankfurt); the shop's members</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Booking records: barber, date, time, note, status, customer name in the book</th><td role="cell" data-label="Purpose">Requesting, approving, cancelling and reminding of bookings</td><td role="cell" data-label="Legal basis">Establishing or performing a contract (Art. 5/2-c)</td><td role="cell" data-label="Collection method">App or web form, the barber writing in the book</td><td role="cell" data-label="Recipient">Google Firebase (Frankfurt); the shop and staff member concerned</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Google backup: settings and the whole book</th><td role="cell" data-label="Purpose">Restoring the book on a new phone</td><td role="cell" data-label="Legal basis">Establishing or performing a contract (Art. 5/2-c)</td><td role="cell" data-label="Collection method">Automatically, if the barber turns it on</td><td role="cell" data-label="Recipient">Google Firebase (Frankfurt)</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Notification token, installation ID and device language</th><td role="cell" data-label="Purpose">Delivering booking notifications to the right device and in the right language</td><td role="cell" data-label="Legal basis">Establishing or performing a contract (Art. 5/2-c)</td><td role="cell" data-label="Collection method">Automatically from the app or browser</td><td role="cell" data-label="Recipient">Google Firebase (Cloud Messaging); the browser provider for web notifications</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Security data: wrong code counters, IP hash, App Check / Play Integrity / reCAPTCHA signals, server logs</th><td role="cell" data-label="Purpose">Preventing bots, code guessing and abuse, finding faults</td><td role="cell" data-label="Legal basis">Legitimate interest (Art. 5/2-f)</td><td role="cell" data-label="Collection method">Automatically from the app, browser and server</td><td role="cell" data-label="Recipient">Google Firebase and Google Cloud</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Crash diagnostics: stack trace, version, device model, random installation ID</th><td role="cell" data-label="Purpose">Finding and fixing crashes and technical errors</td><td role="cell" data-label="Legal basis">Legitimate interest (Art. 5/2-f)</td><td role="cell" data-label="Collection method">Automatically from the app</td><td role="cell" data-label="Recipient">Google Firebase (Crashlytics)</td></tr>
+            </tbody>
+          </table>
+          <p>Data is not sold and is not transferred for advertising. The location of Google's servers and transfers abroad are explained in section 11. Lawful requests from authorized public authorities are reserved.</p>
+          <p><strong>Division of roles:</strong></p>
+          <ul>
+            <li><strong>The barber / business is the data controller:</strong> For the appointment records of a barber's own customers (name, phone number, date, time, note), the data controller is that barber or business. Informing customers about these records is the barber's obligation.</li>
+            <li><strong>SEU Studios is the data processor for these records:</strong> It provides the technical infrastructure and stores the data on behalf of the barber to provide the service; it does not use these records for its own purposes or for advertising. Google is the sub-provider of this infrastructure.</li>
+            <li><strong>SEU Studios is the data controller:</strong> For account, security and crash diagnostics data, the data controller is SEU Studios.</li>
+          </ul>
+          <p><strong>Your rights (KVKK Art. 11):</strong></p>
+          <ul>
+            <li>To learn whether your data is processed and, if so, to request information,</li>
+            <li>to learn the purpose of processing and whether the data is used accordingly,</li>
+            <li>to know the third parties in Türkiye or abroad to whom it is transferred,</li>
+            <li>to request correction if it is processed incompletely or incorrectly,</li>
+            <li>to request its deletion or destruction under the conditions in the law,</li>
+            <li>to request that corrections and deletions be notified to the third parties to whom the data was transferred,</li>
+            <li>to object to a result against you that arises from analysis solely by automated systems,</li>
+            <li>to claim compensation if you suffer damage because of unlawful processing.</li>
+          </ul>
+          <p>You can send your applications to <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>; they are answered free of charge within 30 days. Send requests about your record in your barber's book directly to your barber; if you write to us, we will help with the part on the server. If you find our answer insufficient, you can file a complaint with the Personal Data Protection Board (Kişisel Verileri Koruma Kurulu).</p>
         </section>
         <section id="barindirma">
           <h2><span class="sec-num">20</span> Hosting of This Page</h2>
@@ -499,6 +581,7 @@
         <section id="degisiklikler">
           <h2><span class="sec-num">21</span> Policy Changes</h2>
           <p>This privacy policy may be updated when new features are added to the app or when legal requirements change. The current version is always published on this page, with the “Last updated” date at the top refreshed.</p>
+          <p><strong>Version 1.2.9 and earlier:</strong> This policy describes versions after 1.2.9. Version 1.2.9 and earlier collect usage statistics that do not contain names or phone numbers, and also send the customer names for the next 7 days to the server for a barber who works alone and has an online shop. Both stop when the app is updated; these names are deleted from the server, and old statistics are deleted automatically within 2 months.</p>
         </section>
       </div>
     </div>
@@ -507,7 +590,7 @@
   <footer class="site-footer">
     <div class="container">
       <span>© 2026 <a href="/">SEU Studios</a> · <a href="/makas/">Makas: Berber Randevu Defteri</a></span>
-      <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>
+      <span><a href="/makas-terms/en/">Terms of Use</a> · <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a></span>
     </div>
   </footer>
 </body>
