@@ -42,8 +42,8 @@
         "en": "Your day in slots"
       },
       "text": {
-        "tr": "Çalışma saatlerinizi, öğle aranızı ve tatil günlerinizi bir kez girin; gün kendiliğinden kutucuklara bölünür.",
-        "en": "Set your hours, lunch break and days off once; the day splits into slots by itself."
+        "tr": "Açılış ve kapanış saatini, tıraş süresini, öğle aranızı ve tatil günlerinizi bir kez girin; gün kendiliğinden kutucuklara bölünür. Boş saat kesik çizgili, dolu saat mavi, mola taralıdır.",
+        "en": "Enter your opening and closing times, the length of a cut, your lunch break and days off once, and the day splits into slots by itself. Free slots are dashed, booked ones blue and breaks hatched."
       }
     },
     {
@@ -94,6 +94,26 @@
       "text": {
         "tr": "Kurmadan önce örnek bir dükkanla berber ve müşteri gözünden deneyin. Demo hiçbir şey kaydetmez.",
         "en": "Before setting up, try a sample shop as barber and as customer. The demo saves nothing."
+      }
+    },
+    {
+      "title": {
+        "tr": "Müşteri bilgisi",
+        "en": "Customer details"
+      },
+      "text": {
+        "tr": "İsim ve telefonu yazın, rehberden seçin (rehber izni istemez) ya da Son müşteriler listesinden tekrar ekleyin.",
+        "en": "Type a name and phone number, pick from your contacts (no contacts permission needed) or re-add someone from the Recent customers list."
+      }
+    },
+    {
+      "title": {
+        "tr": "Boş saatleri paylaş",
+        "en": "Share free times"
+      },
+      "text": {
+        "tr": "\"Kaçta boşsun?\" diye soran müşteriye günün boş saatlerini tek tuşla gönderin.",
+        "en": "When a customer asks what time you are free, send the day's free slots with one tap."
       }
     }
   ],

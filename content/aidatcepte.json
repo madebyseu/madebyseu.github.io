@@ -67,6 +67,46 @@
         "tr": "Sakinler kodla katılma isteği gönderir, siz onaylarsınız. Herkes yalnızca kendi dairesini görür.",
         "en": "Residents request to join with a code and you approve. Everyone sees only their own flat."
       }
+    },
+    {
+      "title": {
+        "tr": "Makbuz ve borç hatırlatması",
+        "en": "Receipts and debt reminders"
+      },
+      "text": {
+        "tr": "Ödemeyi nakit ya da IBAN olarak yazın, makbuzu PDF paylaşın. Borç hatırlatmasını uygulama içinden ya da WhatsApp ile tek tek veya toplu gönderin.",
+        "en": "Record a payment as cash or IBAN and share the receipt as a PDF. Send debt reminders from the app or over WhatsApp, one by one or in bulk."
+      }
+    },
+    {
+      "title": {
+        "tr": "Duyurular",
+        "en": "Announcements"
+      },
+      "text": {
+        "tr": "Su kesintisi, bakım, toplantı: bağlı sakinlere anında bildirim gider, isterseniz WhatsApp'ta da paylaşırsınız.",
+        "en": "Water cuts, maintenance, meetings: connected residents are notified at once, and you can share it on WhatsApp too."
+      }
+    },
+    {
+      "title": {
+        "tr": "Raporlar ve Excel",
+        "en": "Reports and Excel"
+      },
+      "text": {
+        "tr": "Aylık hesap özeti, yıllık daire ödeme çizelgesi ve genel kurul raporu PDF olarak hazır. Daireler, hareketler, giderler ve ek gelirler Excel'e ayrı sayfalarda aktarılır.",
+        "en": "A monthly statement, a yearly payment table per flat and a general-assembly report come ready as PDFs. Flats, transactions, expenses and extra income export to Excel on separate sheets."
+      }
+    },
+    {
+      "title": {
+        "tr": "Birlikte yönetin, yedekleyin",
+        "en": "Manage together, back up"
+      },
+      "text": {
+        "tr": "Davet koduyla en fazla 4 yardımcı yönetici ekleyin; kim neyi girdi görünür. Ana yönetici isteğe bağlı olarak her gün kendi Google Drive'ına yedek alır.",
+        "en": "Add up to 4 co-managers with an invite code and see who entered what. The main manager can back up to their own Google Drive every day, if they wish."
+      }
     }
   ],
   "privacy_facts": [
@@ -102,22 +142,32 @@
     },
     {
       "title": {
-        "tr": "Fiş fotoğrafları cihazda",
-        "en": "Receipts stay on device"
+        "tr": "Fiş fotoğrafları telefonda",
+        "en": "Receipt photos stay on the phone"
       },
       "text": {
-        "tr": "Fiş fotoğrafları hiçbir sunucuya ya da Drive'a yüklenmez.",
-        "en": "Receipt photos are never uploaded to a server or Drive."
+        "tr": "Fotoğraflar telefonda kalır, bize yüklenmez. Tek istisna ana yöneticinin isteğe bağlı Drive yedeği: kendi Drive'ındaki bir klasöre kopyalar.",
+        "en": "Photos stay on the phone and are not uploaded to us. The one exception is the main manager's optional Drive backup, which copies them to a folder in their own Drive."
       }
     },
     {
       "title": {
-        "tr": "Anonim istatistik ve çökme raporu",
-        "en": "Anonymous stats & crash reports"
+        "tr": "Kullanım takibi yok, çökme raporu var",
+        "en": "No usage tracking, crash reports only"
       },
       "text": {
-        "tr": "Ekran görüntüleme ve kullanıcı sayıları ile çökme raporları toplanır; ad, e-posta, daire veya tutar bilgisi gönderilmez.",
-        "en": "Screen views, user counts and crash reports are collected; no name, email, flat or amount is ever sent."
+        "tr": "Ekran ya da konum takibi, reklam kimliği yok. Çökme raporları Google'ın hizmetiyle gönderilir; ad, telefon, IBAN gibi bilgiler temizlenir.",
+        "en": "No screen or location tracking and no advertising ID. Crash reports go through Google's service, with names, phone numbers and IBANs scrubbed."
+      }
+    },
+    {
+      "title": {
+        "tr": "Kayıtlar Firebase'de",
+        "en": "Records in Firebase"
+      },
+      "text": {
+        "tr": "Kayıtlar Google'ın Firebase hizmetinde (ABD) saklanır; iletimde ve depoda şifrelidir. Hesabınızı uygulamadan istediğiniz an silebilirsiniz.",
+        "en": "Records are stored in Google's Firebase service (US), encrypted in transit and at rest. You can delete your account from the app at any time."
       }
     }
   ],

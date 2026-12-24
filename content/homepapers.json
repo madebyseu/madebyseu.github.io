@@ -63,6 +63,46 @@
         "tr": "Garanti bitişlerini hatırlatır. Tek parolayla şifreli yedeği istediğiniz yere kaydedin.",
         "en": "Get reminded before warranties end. Save a backup encrypted with one password wherever you like."
       }
+    },
+    {
+      "title": {
+        "tr": "Aileyle paylaş",
+        "en": "Share with family"
+      },
+      "text": {
+        "tr": "Arşivi en çok 5 aile üyesiyle paylaşın. Aynı Wi-Fi'deki telefonlar kendiliğinden eşitlenir; davet bir QR kodudur, siz onaylamadan kimse katılmaz. Evde olmayanlar için isteğe bağlı Google Drive; kayıtlar uçtan uca şifreli gider.",
+        "en": "Share the archive with up to 5 family members. Phones on the same Wi-Fi sync on their own; an invite is a QR code and nobody joins without your approval. Google Drive is optional for those away from home, and records travel end-to-end encrypted."
+      }
+    },
+    {
+      "title": {
+        "tr": "Afete ve sigortaya hazır",
+        "en": "Ready for disasters and insurance"
+      },
+      "text": {
+        "tr": "Seçtiğiniz ev ya da oda için eşya fotoğrafı, marka, model, seri numarası, fiyat ve faturayı tek bir PDF'te toplayan hasar ve sigorta raporu. Rapor yalnız siz isteyince oluşur.",
+        "en": "A damage and insurance report for the home or room you choose: item photos, brand, model, serial number, price and invoice in one PDF. It is only created when you ask for it."
+      }
+    },
+    {
+      "title": {
+        "tr": "Hazır hatırlatmalar",
+        "en": "Ready-made reminders"
+      },
+      "text": {
+        "tr": "Garanti bitmeden 15, 30, 60, 90 gün ya da istediğiniz kadar önce haber verir. Araç muayenesi, trafik sigortası, kasko, DASK, pasaport, ehliyet ve cayma süresi için hazır şablonlar var.",
+        "en": "Reminders 15, 30, 60, 90 days or as long as you like before a warranty ends. Templates are ready for vehicle inspection, traffic insurance, casco, DASK, passport, driving licence and withdrawal periods."
+      }
+    },
+    {
+      "title": {
+        "tr": "Tamamen ücretsiz",
+        "en": "Completely free"
+      },
+      "text": {
+        "tr": "Eşya sınırı, abonelik ya da kilitli özellik yok. Reklam ve uygulama içi satın alma yok; aile paylaşımı, otomatik yedek, PDF raporlar ve QR etiketler herkese açık.",
+        "en": "No item limit, subscription or locked feature. No ads and no in-app purchases; family sharing, automatic backup, PDF reports and QR labels are open to everyone."
+      }
     }
   ],
   "privacy_facts": [
@@ -113,5 +153,6 @@
   "style_extra": ".app-hero-band{background:#14281E;color:#F4F1EA}.app-hero-band .lead,.app-hero-band .app-id span,.app-hero-band .status{color:#C9D3CB}.app-hero-band .badge{background:rgba(244,241,234,.08);border-color:rgba(244,241,234,.18);color:#F4F1EA}.app-hero-band .badge i{background:#D9BC8C}.app-hero-band .btn.ghost{color:#F4F1EA;border-color:rgba(244,241,234,.35)}.app-hero-band .status i{background:#D9BC8C}.folder{position:relative;padding-top:34px}.tabs{position:absolute;top:0;left:18px;right:18px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.tabs i{height:40px;border-radius:10px 10px 0 0}.doc{position:relative;background:#F4F1EA;color:#1A1C1A;border-radius:14px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.35)}.doc .h{font:700 24px/1.1 \"Iowan Old Style\",Palatino,Georgia,serif}.doc .r{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #E6E2D8;font-size:15px}.doc .lock{display:inline-flex;gap:8px;align-items:center;margin-top:14px;font-size:13px;font-weight:600;color:#7F5620}.app-hero-band .btn:not(.ghost){background:#D9BC8C;color:#14281E;border-color:#D9BC8C}",
   "visual_html": "<div class=\"folder\" aria-hidden=\"true\"><div class=\"tabs\"><i style=\"background:#2E5B45\"></i><i style=\"background:#9E6E2D\"></i><i style=\"background:#7A5644\"></i><i style=\"background:#F4F1EA\"></i><i style=\"background:#A65C17\"></i></div><div class=\"doc\"><div class=\"h\"><span class=\"tr\">Çamaşır makinesi</span><span class=\"en\">Washing machine</span></div><div class=\"r\"><span><span class=\"tr\">Fatura</span><span class=\"en\">Invoice</span></span><span>₺24.900</span></div><div class=\"r\"><span><span class=\"tr\">Garanti bitişi</span><span class=\"en\">Warranty ends</span></span><span>03.2028</span></div><div class=\"r\"><span><span class=\"tr\">Etiket</span><span class=\"en\">Label</span></span><span>QR · <span class=\"tr\">Mutfak</span><span class=\"en\">Kitchen</span></span></div><span class=\"lock\"><span class=\"tr\">Cihazda şifreli</span><span class=\"en\">Encrypted on device</span></span><br><small style=\"color:#565C57\"><span class=\"tr\">Örnek kayıt</span><span class=\"en\">Sample record</span></small></div></div>",
   "under_lead_html": "",
-  "dark_hero_band": true
+  "dark_hero_band": true,
+  "terms": "/homepapers-terms/"
 }
