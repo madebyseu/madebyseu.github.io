@@ -16,8 +16,8 @@
     "en": "Tracks subscriptions and instalments and warns you before renewals. No account, no bank link."
   },
   "home_status": {
-    "tr": "Yakında",
-    "en": "Coming soon"
+    "tr": "Google Play",
+    "en": "Google Play"
   },
   "name_style": "font-family: Newsreader, Georgia, serif; font-weight: 600; letter-spacing: -0.01em",
   "line_color": "#5A3F8F",
@@ -34,8 +34,8 @@
     "en": "Catch a payment before it is billed and see when your instalments end. Without giving away a bank password."
   },
   "status": {
-    "tr": "Çok yakında Google Play'de",
-    "en": "Coming soon to Google Play"
+    "tr": "Google Play’de yayında",
+    "en": "Available on Google Play"
   },
   "features": [
     {
