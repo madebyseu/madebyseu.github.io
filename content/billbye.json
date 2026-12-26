@@ -10,14 +10,14 @@
     "terms/",
     "en/terms/"
   ],
-  "play_url": null,
+  "play_url": "https://play.google.com/store/apps/details?id=com.seustudios.billbye",
   "card": {
     "tr": "Abonelik ve taksitleri takip eder, yenilenmeden önce haber verir. Hesap yok, banka bağlantısı yok.",
     "en": "Tracks subscriptions and instalments and warns you before renewals. No account, no bank link."
   },
   "home_status": {
-    "tr": "Kapalı test",
-    "en": "Closed testing"
+    "tr": "Yakında",
+    "en": "Coming soon"
   },
   "name_style": "font-family: Newsreader, Georgia, serif; font-weight: 600; letter-spacing: -0.01em",
   "line_color": "#5A3F8F",
@@ -34,8 +34,8 @@
     "en": "Catch a payment before it is billed and see when your instalments end. Without giving away a bank password."
   },
   "status": {
-    "tr": "Şu an kapalı testte",
-    "en": "Currently in closed testing"
+    "tr": "Çok yakında Google Play'de",
+    "en": "Coming soon to Google Play"
   },
   "features": [
     {
