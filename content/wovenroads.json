@@ -102,8 +102,8 @@
         "en": "Works offline"
       },
       "text": {
-        "tr": "İnternet izni yoktur; oyun hiçbir sunucuya bağlanmaz ve bize bilgi gönderemez.",
-        "en": "There is no internet permission; the game connects to no server and cannot send us anything."
+        "tr": "İnternet izni yoktur; oyun bize ait bir sunucuya bağlanmaz. Yalnız telefonundaki Google Play'e yeni sürüm olup olmadığını sorar.",
+        "en": "No internet permission; the game connects to no server of ours. It only asks Google Play on your phone whether a new version is available."
       }
     },
     {
@@ -142,8 +142,8 @@
         "en": "Ages 13 and over"
       },
       "text": {
-        "tr": "Oyun 13 yaş ve üzeri için tasarlandı ve kimseden veri toplamaz.",
-        "en": "The game is designed for ages 13 and over and collects no data from anyone."
+        "tr": "İçerik her yaşa uygundur; hedef kitlemiz 13 yaş ve üzeridir. SEU Studios kimseden veri almaz; güncelleme sorgusunu Google Play işler.",
+        "en": "The content suits all ages; our intended audience is 13 and over. SEU Studios receives no data from anyone; the update check is handled by Google Play."
       }
     }
   ],
