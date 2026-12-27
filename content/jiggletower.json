@@ -57,22 +57,22 @@
     },
     {
       "title": {
-        "tr": "25 bölüm, beş ayrı oda",
-        "en": "25 levels, five rooms"
+        "tr": "30 bölüm, altı ayrı oda",
+        "en": "30 levels, six rooms"
       },
       "text": {
-        "tr": "Oyun Odası, Yastık Kalesi, Yay Atölyesi, Şeker Dükkânı ve Yıldızlı Çatı Katı. Tahta, halı ve jöle zeminde kule başka türlü sallanır; kuleler 6 kata kadar yükselir.",
-        "en": "Playroom, Pillow Fort, Spring Workshop, Candy Shop and Starry Attic. The tower jiggles differently on wood, rug and jelly, and grows up to 6 floors tall."
+        "tr": "Oyun Odası, Yastık Kalesi, Yay Atölyesi, Şeker Dükkânı, Yıldızlı Çatı Katı ve Sürpriz Odası. Tahta, halı ve jöle zeminde kule başka türlü sallanır; kuleler 6 kata kadar yükselir.",
+        "en": "Playroom, Pillow Fort, Spring Workshop, Candy Shop, Starry Attic and the Surprise Room. The tower jiggles differently on wood, rug and jelly, and grows up to 6 floors tall."
       }
     },
     {
       "title": {
-        "tr": "Her gün başka bir kule",
-        "en": "A different tower each day"
+        "tr": "Günün Kulesi ve sürprizler",
+        "en": "Daily Tower and surprises"
       },
       "text": {
-        "tr": "Günün Kulesi her gün değişir. Bazen bir vantilatör, bir kedi ya da peluş bir ayı işe karışır.",
-        "en": "The Daily Tower changes every day. Sometimes a fan, a cat or a teddy bear joins in."
+        "tr": "Günün Kulesi her gün değişir. Sürpriz Odası’nda ve bazı günlerde bir vantilatör, bir kedi ya da peluş bir ayı işe karışır.",
+        "en": "The Daily Tower changes every day. In the Surprise Room, and on some days, a fan, a cat or a teddy bear joins in."
       }
     },
     {
@@ -81,8 +81,8 @@
         "en": "Endurance and Free Design"
       },
       "text": {
-        "tr": "Dayanıklılıkta sallantı her turda güçlenir; bakalım kulen kaç tur dayanır. Serbest Tasarımda kuleyi, zemini ve sallantıyı kendin seçersin.",
-        "en": "In Endurance the shake gets stronger every round; see how many your tower can take. In Free Design you pick the tower, the ground and the shake yourself."
+        "tr": "Dayanıklılıkta üç kuleden birini seçersin, sallantı her turda güçlenir; bakalım kulen kaç tur dayanır. Serbest Tasarımda kuleyi, zemini ve sallantıyı kendin seçersin.",
+        "en": "In Endurance you pick one of three towers and the shake gets stronger every round; see how many your tower can take. In Free Design you pick the tower, the ground and the shake yourself."
       }
     },
     {
