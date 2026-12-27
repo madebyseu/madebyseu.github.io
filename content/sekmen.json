@@ -1,0 +1,123 @@
+{
+  "_note": "Sekmen sayfası. Metinler mağaza açıklaması ve gizlilik politikası taslaklarından alındı. Uygulama Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, in_development satırını sil, home_status ve status metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
+  "order": 10,
+  "slug": "sekmen",
+  "name": "Sekmen",
+  "has_page": true,
+  "link": "/sekmen/",
+  "privacy": "/sekmen-privacy/",
+  "privacy_extra": ["kosullar/", "en/terms/"],
+  "play_url": null,
+  "in_development": true,
+  "schema_category": "CommunicationApplication",
+  "card": {
+    "tr": "İnternet yokken de yakındakilerle yazış. Mesajın telefondan telefona seker. Hesapsız, reklamsız.",
+    "en": "Message people nearby even with no internet. Your words hop from phone to phone. No account, no ads."
+  },
+  "home_status": {"tr": "Yakında", "en": "Coming soon"},
+  "line_color": "#FFB300",
+  "card_accent": "#C98A00",
+  "kicker": {"tr": "Çevrimdışı mesajlaşma · Android", "en": "Offline messaging · Android"},
+  "description": {
+    "tr": "Sekmen: internet, sunucu ve hesap olmadan yakındaki telefonlarla mesajlaşma, SOS ve arama. Ücretsiz ve reklamsız. Yakında Google Play’de.",
+    "en": "Sekmen: messaging, SOS and calls between nearby phones with no internet, server or account. Free, with no ads. Coming soon to Google Play."
+  },
+  "lead": {
+    "tr": "Şebeke çöktü, kamptasın ya da uçaktasın. Sekmen, yakındaki Android telefonları Bluetooth ve yerel Wi-Fi ile birbirine bağlar. Mesajın, aradaki telefonlardan sekerek uzaktakine de ulaşır.",
+    "en": "The network is down, you are camping, or you are on a plane. Sekmen links nearby Android phones over Bluetooth and local Wi-Fi. Your message can hop across the phones in between to reach someone further away."
+  },
+  "status": {"tr": "Yakında Google Play’de", "en": "Coming soon to Google Play"},
+  "features": [
+    {
+      "title": {"tr": "Telefondan telefona", "en": "Phone to phone"},
+      "text": {
+        "tr": "Yakında kimse yoksa mesaj bekler, bir telefon menzile girince kendiliğinden gider. Kaç telefondan sektiğini görürsün.",
+        "en": "If nobody is near, the message waits and leaves by itself once a phone comes into range. You can see how many phones it hopped across."
+      }
+    },
+    {
+      "title": {"tr": "Tek dokunuşla SOS", "en": "One-tap SOS"},
+      "text": {
+        "tr": "Yakındaki Sekmen kullanıcılarına yardım çağrısı gider, istersen konumunla. Acil durum hizmetlerinin yerini tutmaz; şebeke varsa önce acil numarayı ara.",
+        "en": "A call for help goes to Sekmen users nearby, with your location if you wish. It does not replace emergency services; if there is a network, call the emergency number first."
+      }
+    },
+    {
+      "title": {"tr": "Gruplar ve kanallar", "en": "Groups and channels"},
+      "text": {
+        "tr": "Kampta, konserde, apartmanda: grup sohbeti, anket, ortak liste, buluşma ve duyuru kanalı.",
+        "en": "At camp, at a concert, in your building: group chat, polls, shared lists, meet-ups and announcement channels."
+      }
+    },
+    {
+      "title": {"tr": "Fotoğraf, ses ve arama", "en": "Photos, voice and calls"},
+      "text": {
+        "tr": "Fotoğraf, video, dosya ve sesli mesaj gönder; yanındakiyle ya da bir telefon ötedekiyle internetsiz konuş.",
+        "en": "Send photos, videos, files and voice messages; talk without internet with someone beside you or one phone away."
+      }
+    },
+    {
+      "title": {"tr": "İhtiyaç panosu", "en": "Needs board"},
+      "text": {
+        "tr": "Yakında kimin suya, yiyeceğe ya da barınmaya ihtiyacı var, kim verebilir, yardım noktası nerede: hepsi tek panoda.",
+        "en": "Who nearby needs water, food or shelter, who can offer it, and where the help points are, all on one board."
+      }
+    },
+    {
+      "title": {"tr": "Üç dil, ücretsiz", "en": "Three languages, free"},
+      "text": {
+        "tr": "Türkçe, İngilizce ve Arapça. Reklam ve satın alma yok.",
+        "en": "Turkish, English and Arabic. No ads and no purchases."
+      }
+    }
+  ],
+  "privacy_facts": [
+    {
+      "title": {"tr": "Sunucu ve hesap yok", "en": "No server, no account"},
+      "text": {
+        "tr": "Numara ya da e-posta istemez. Mesajların bizim göremeyeceğimiz yerde, telefonlarda durur.",
+        "en": "It asks for no phone number or email. Your messages stay on phones, where we cannot see them."
+      }
+    },
+    {
+      "title": {"tr": "Birebir ve özel gruplar şifreli", "en": "Direct chats and private groups are encrypted"},
+      "text": {
+        "tr": "Aradaki telefonlar mesajı taşır ama okuyamaz.",
+        "en": "Phones in between carry the message but cannot read it."
+      }
+    },
+    {
+      "title": {"tr": "Herkese açık olanlar", "en": "What is open to everyone"},
+      "text": {
+        "tr": "SOS, genel kanal, ihtiyaç panosu ve görünen adın şifresizdir; yakındaki herkes okuyabilsin diye böyledir.",
+        "en": "SOS, the public channel, the needs board and your display name are not encrypted, so that anyone nearby can read them."
+      }
+    },
+    {
+      "title": {"tr": "Reklam ve izleyici yok", "en": "No ads or trackers"},
+      "text": {
+        "tr": "Reklam, analitik ya da çökme izleyicisi yok. Google’ın yakındaki telefonları bulan bileşeni bağlantı ölçümleri toplayabilir; ayrıntısı gizlilik politikasında.",
+        "en": "No ads, analytics or crash trackers. Google’s component that finds nearby phones may collect connection measurements; the privacy policy has the details."
+      }
+    },
+    {
+      "title": {"tr": "13 yaş ve üzeri", "en": "Ages 13 and up"},
+      "text": {
+        "tr": "Herkesi engelleyebilir, her mesajı bildirebilirsin.",
+        "en": "You can block anyone and report any message."
+      }
+    }
+  ],
+  "screenshots": {
+    "tr": ["img/sohbet-tr.webp", "img/radar-tr.webp"],
+    "en": ["img/sohbet-en.webp", "img/radar-en.webp"]
+  },
+  "screenshot_size": [540, 1080],
+  "screenshot_frame": "#08090A",
+  "theme_color": "#0B0E12",
+  "style_vars": "--bg:#0B0E12;--surface:#1B2026;--sunk:#07090C;--ink:#F4F6F8;--muted:#B4BBC3;--line:rgba(244,246,248,.14);--line-strong:rgba(244,246,248,.34);--dot:rgba(244,246,248,.04);--accent:#FFB300;--link:#7DB8FF;--link-hover:#FFFFFF;--btn:#FFB300;--btn-ink:#14181D;--shadow:0 12px 30px rgba(0,0,0,.35);--display:\"Outfit\",system-ui,sans-serif;--display-weight:800;--track:-0.01em;--radius:20px;",
+  "style_extra": "",
+  "visual_html": "",
+  "under_lead_html": "",
+  "dark_hero_band": false
+}
