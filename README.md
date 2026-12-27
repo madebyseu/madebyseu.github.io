@@ -16,6 +16,7 @@ Her uygulamanın bütün site içeriği **tek bir dosyada** durur:
 | Karo4 | `content/karo4.json` | `karo4/img/` | `madebyseu/karo4-privacy` |
 | Homepapers (eski adıyla CepArşiv) | `content/homepapers.json` | `homepapers/img/` | `madebyseu/homepapers-privacy` (eski `/ceparsiv/` ve `/ceparsiv-privacy/` yolları yönlendirme sayfasıdır) |
 | Woven Roads | `content/wovenroads.json` | (henüz yok) | `/wovenroads-privacy/` (`madebyseu/wovenroads-privacy`) |
+| Jiggle Tower | `content/jiggletower.json` | `jiggletower/img/` | `madebyseu/jiggletower-privacy` |
 
 Adımlar:
 
@@ -24,6 +25,7 @@ Adımlar:
    - `line_color`: uygulama hattındaki renk; kartın üst şeridi de bu renkle çizilir. Renk koyu temada çok soluk kalıyorsa isteğe bağlı `card_accent` yaz (kart şeridi bunu kullanır, hat yine `line_color`ı kullanır).
    - `kicker`, `lead`, `status`, `features`, `privacy_facts`, `description`: uygulama sayfası.
    - `play_url`: Google Play'e çıkınca mağaza linkini yaz; sayfaya "Google Play'den indir" düğmesi ve ana sayfa kartına Play linki kendiliğinden eklenir. Yayında değilse `null` bırak.
+   - `in_development` (isteğe bağlı): `true` ise uygulama ana sayfada "Yakında" bölümünde durur ve "Kapalı teste katıl" düğmesi çıkmaz. Google Play'e çıkınca satırı sil.
    - `screenshots`: ekran görüntüsü yolları (en fazla 2 gösterilir), ör. `["img/ana.webp", "img/detay.webp"]`; ekranlar dile göre değişiyorsa `{"tr": [...], "en": [...]}`. Görselleri `<uygulama>/img/` klasörüne WebP olarak koy; oran 540×960 değilse `screenshot_size: [genişlik, yükseklik]` yaz. Liste boşsa sayfada uygulamaya özel çizim gösterilir.
    - `privacy_facts`: gizlilik sayfasındaki maddelerin kısa özeti. Gizlilik politikası değişirse bunu da güncelle.
    - `faq` (isteğe bağlı): `[{"q": {...}, "a": {...}}]` listesi; doluysa sayfada gizlilik bölümünden sonra "Sık sorulanlar" bölümü çıkar. Altına küçük bir not için `faq_note`.

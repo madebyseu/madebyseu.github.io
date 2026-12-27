@@ -12,7 +12,7 @@
   },
   "apps": {
     "title": {"tr": "Uygulamalar", "en": "Apps"},
-    "intro": {"tr": "Her uygulamanın kendi sayfası, rengi ve gizlilik politikası var. Düz çizgi Google Play’de yayında olanları, kesik çizgi kapalı testte olanları gösterir.", "en": "Every app has its own page, colour and privacy policy. A solid line marks apps on Google Play; a dashed line marks apps in closed testing."},
+    "intro": {"tr": "Her uygulamanın kendi sayfası, rengi ve gizlilik politikası var. Düz çizgi Google Play’de yayında olanları, kesik çizgi kapalı testte ve yakında gelecek olanları gösterir.", "en": "Every app has its own page, colour and privacy policy. A solid line marks apps on Google Play; a dashed line marks apps in closed testing or coming soon."},
     "group_live": {"tr": "Google Play’de", "en": "On Google Play"},
     "group_test": {"tr": "Kapalı testte", "en": "In closed testing"},
     "group_soon": {"tr": "Yakında", "en": "Coming soon"},

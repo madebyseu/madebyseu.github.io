@@ -1,0 +1,172 @@
+{
+  "_note": "Jiggle Tower sayfası. Metinler onaylı mağaza açıklamasından ve gizlilik politikasından alındı. Oyun Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, in_development satırını sil, home_status ve status metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
+  "order": 9,
+  "slug": "jiggletower",
+  "name": "Jiggle Tower",
+  "has_page": true,
+  "link": "/jiggletower/",
+  "privacy": "/jiggletower-privacy/",
+  "play_url": null,
+  "in_development": true,
+  "schema_category": "GameApplication",
+  "card": {
+    "tr": "Kuleni kur, “Salla!” de. Bakalım masa durunca ayakta mı? Reklamsız, internetsiz bir bulmaca oyunu.",
+    "en": "Build your tower, hit “Jiggle!” Will it still stand at the end? A puzzle game with no ads, played offline."
+  },
+  "home_status": {
+    "tr": "Yakında",
+    "en": "Coming soon"
+  },
+  "line_color": "#E0A100",
+  "kicker": {
+    "tr": "Bulmaca oyunu · Android",
+    "en": "Puzzle game · Android"
+  },
+  "description": {
+    "tr": "Jiggle Tower: kuleni kur, masayı salla, ayakta tut. Tek parmakla oynanan, reklamsız ve internetsiz bir bulmaca oyunu. Yakında Google Play’de.",
+    "en": "Jiggle Tower: build your tower, jiggle the table, keep it standing. A one-finger puzzle game with no ads, played offline. Coming soon to Google Play."
+  },
+  "lead": {
+    "tr": "Masanın üstünde oyuncak bir kule var. Birazdan masa sallanacak. Katlardaki boş gözlere parça tak, “Salla!” düğmesine bas ve 7 saniye boyunca nefesini tut. Kule ayakta kalacak mı?",
+    "en": "A toy tower sits on a table. In a moment the table is going to shake. Fit parts into the empty slots, press “Jiggle!” and hold your breath for 7 seconds. Will the tower stay up?"
+  },
+  "status": {
+    "tr": "Yakında Google Play’de",
+    "en": "Coming soon to Google Play"
+  },
+  "features": [
+    {
+      "title": {
+        "tr": "Doğru parça, doğru göz",
+        "en": "Right part, right slot"
+      },
+      "text": {
+        "tr": "Her parça jeton tutar; ne kadar az harcarsan o kadar çok yıldız alırsın. Her yere parça takmak her zaman işe yaramaz, bazen tek bir doğru parça bütün kuleyi kurtarır.",
+        "en": "Every part costs coins, and the fewer you spend, the more stars you earn. Filling every slot does not always help; sometimes one well-placed part saves the whole tower."
+      }
+    },
+    {
+      "title": {
+        "tr": "Yıkıldı mı? Yeniden dene",
+        "en": "Did it fall? Try again"
+      },
+      "text": {
+        "tr": "Parçaların yerinde durur; birini değiştirir, yeniden denersin. Aynı kule her seferinde aynı sonucu verir, işin içinde şans yok.",
+        "en": "Your parts stay where they are: swap one and try again. The same tower gives the same result every time, so luck has no part in it."
+      }
+    },
+    {
+      "title": {
+        "tr": "25 bölüm, beş ayrı oda",
+        "en": "25 levels, five rooms"
+      },
+      "text": {
+        "tr": "Oyun Odası, Yastık Kalesi, Yay Atölyesi, Şeker Dükkânı ve Yıldızlı Çatı Katı. Tahta, halı ve jöle zeminde kule başka türlü sallanır; kuleler 6 kata kadar yükselir.",
+        "en": "Playroom, Pillow Fort, Spring Workshop, Candy Shop and Starry Attic. The tower jiggles differently on wood, rug and jelly, and grows up to 6 floors tall."
+      }
+    },
+    {
+      "title": {
+        "tr": "Her gün başka bir kule",
+        "en": "A different tower each day"
+      },
+      "text": {
+        "tr": "Günün Kulesi her gün değişir. Bazen bir vantilatör, bir kedi ya da peluş bir ayı işe karışır.",
+        "en": "The Daily Tower changes every day. Sometimes a fan, a cat or a teddy bear joins in."
+      }
+    },
+    {
+      "title": {
+        "tr": "Dayanıklılık ve Serbest Tasarım",
+        "en": "Endurance and Free Design"
+      },
+      "text": {
+        "tr": "Dayanıklılıkta sallantı her turda güçlenir; bakalım kulen kaç tur dayanır. Serbest Tasarımda kuleyi, zemini ve sallantıyı kendin seçersin.",
+        "en": "In Endurance the shake gets stronger every round; see how many your tower can take. In Free Design you pick the tower, the ground and the shake yourself."
+      }
+    },
+    {
+      "title": {
+        "tr": "Robot, kılıklar, çıkartmalar",
+        "en": "A robot, skins and stickers"
+      },
+      "text": {
+        "tr": "Yanındaki robot sevinir, üzülür, takıldığında ipucu verir. Yıldızlarla kule kılıkları açılır, 20 çıkartmalık albüm dolar. Türkçe ve İngilizce.",
+        "en": "The robot by your side cheers, sulks and gives you a hint when you are stuck. Stars unlock tower skins, and there is an album of 20 stickers to fill. In English and Turkish."
+      }
+    }
+  ],
+  "privacy_facts": [
+    {
+      "title": {
+        "tr": "İnternetsiz oynanır",
+        "en": "Played offline"
+      },
+      "text": {
+        "tr": "Oyun bizim bir sunucumuza bağlanmaz. Yalnızca telefonundaki Google Play’e yeni sürüm olup olmadığını sorar.",
+        "en": "The game connects to no server of ours. It only asks Google Play on your phone whether a new version is out."
+      }
+    },
+    {
+      "title": {
+        "tr": "Hesap, reklam, satın alma yok",
+        "en": "No account, ads or purchases"
+      },
+      "text": {
+        "tr": "Üyelik ya da giriş yoktur. Oyunda ne yaptığını izleyen ya da ölçen bir araç da yoktur.",
+        "en": "There is no sign-up or sign-in. Nothing in the game tracks or measures what you do."
+      }
+    },
+    {
+      "title": {
+        "tr": "İlerlemen telefonunda",
+        "en": "Your progress stays on your phone"
+      },
+      "text": {
+        "tr": "Bölümlerin, yıldızların ve ayarların bize gönderilmez. Telefonunda Google yedeklemesi açıksa kayıt kendi Google hesabına da yedeklenir; onu biz göremeyiz.",
+        "en": "Your levels, stars and settings are not sent to us. If Google backup is on, your save is also backed up to your own Google account, which we cannot see."
+      }
+    },
+    {
+      "title": {
+        "tr": "Tek izin: titreşim",
+        "en": "One permission: vibration"
+      },
+      "text": {
+        "tr": "Oyun telefonunu titreştirebilir, başka izin istemez. Titreşimi ayarlardan kapatabilirsin.",
+        "en": "The game can make your phone vibrate and asks for nothing else. You can turn vibration off in the settings."
+      }
+    },
+    {
+      "title": {
+        "tr": "13 yaş ve üzeri",
+        "en": "Ages 13 and up"
+      },
+      "text": {
+        "tr": "İçerik her yaşa uygundur; oyunu 13 yaş ve üzeri için hazırladık.",
+        "en": "The content suits all ages; we made the game for ages 13 and up."
+      }
+    }
+  ],
+  "screenshots": {
+    "tr": [
+      "img/kur-tr.webp",
+      "img/salla-tr.webp"
+    ],
+    "en": [
+      "img/kur-en.webp",
+      "img/salla-en.webp"
+    ]
+  },
+  "screenshot_size": [
+    540,
+    1200
+  ],
+  "screenshot_frame": "#0B0D1A",
+  "theme_color": "#14213D",
+  "style_vars": "--bg:#14213D;--surface:#1C2B4D;--sunk:#0F1930;--ink:#EEF3FF;--muted:#B4C1DC;--line:rgba(238,243,255,.16);--line-strong:rgba(238,243,255,.36);--dot:rgba(238,243,255,.05);--accent:#FFD75A;--link:#9CC4FF;--link-hover:#FFFFFF;--btn:#FFD75A;--btn-ink:#1B1A3A;--shadow:0 12px 30px rgba(0,0,0,.28);--display:\"Outfit\",system-ui,sans-serif;--display-weight:800;--track:-0.01em;--radius:20px;",
+  "style_extra": "",
+  "visual_html": "",
+  "under_lead_html": "",
+  "dark_hero_band": false
+}
