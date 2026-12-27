@@ -109,12 +109,12 @@
     },
     {
       "title": {
-        "tr": "Hesap, reklam, satın alma yok",
-        "en": "No account, ads or purchases"
+        "tr": "Reklam ve satın alma yok, giriş yapmadan da oynanır",
+        "en": "No ads or purchases, play without signing in"
       },
       "text": {
-        "tr": "Üyelik ya da giriş yoktur. Oyunda ne yaptığını izleyen ya da ölçen bir araç da yoktur.",
-        "en": "There is no sign-up or sign-in. Nothing in the game tracks or measures what you do."
+        "tr": "Üyelik gerekmez. İstersen Google Play Oyunlar’a bağlanırsın; Google’ın bu hizmeti kullanım bilgisi toplayabilir.",
+        "en": "No sign-up needed. You can connect to Google Play Games if you like; that Google service may collect usage data."
       }
     },
     {
