@@ -103,8 +103,8 @@
         "en": "Played offline"
       },
       "text": {
-        "tr": "Oyun bizim bir sunucumuza bağlanmaz. Yalnızca telefonundaki Google Play’e yeni sürüm olup olmadığını sorar.",
-        "en": "The game connects to no server of ours. It only asks Google Play on your phone whether a new version is out."
+        "tr": "Oyun bizim bir sunucumuza bağlanmaz. Google Play’e yeni sürüm olup olmadığını sorar; istersen Play Oyunlar’a da bağlanır.",
+        "en": "The game connects to no server of ours. It asks Google Play whether a new version is out and, if you like, connects to Play Games."
       }
     },
     {
@@ -123,8 +123,8 @@
         "en": "Your progress stays on your phone"
       },
       "text": {
-        "tr": "Bölümlerin, yıldızların ve ayarların bize gönderilmez. Telefonunda Google yedeklemesi açıksa kayıt kendi Google hesabına da yedeklenir; onu biz göremeyiz.",
-        "en": "Your levels, stars and settings are not sent to us. If Google backup is on, your save is also backed up to your own Google account, which we cannot see."
+        "tr": "Bölümlerin, yıldızların ve ayarların bize gönderilmez. Telefonunda Google yedeklemesi açıksa kayıt kendi Google hesabına da yedeklenir; onu biz göremeyiz. Play Oyunlar’a bağlanırsan ilerlemen oradaki hesabına da kaydedilir.",
+        "en": "Your levels, stars and settings are not sent to us. If Google backup is on, your save is also backed up to your own Google account, which we cannot see. If you connect to Play Games, your progress is also saved to your account there."
       }
     },
     {
