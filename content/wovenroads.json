@@ -1,5 +1,5 @@
 {
-  "_note": "Woven Roads sayfası. Metinler Play Console'daki mağaza açıklamasından ve gizlilik politikasından alındı. Düzenledikten sonra: python3 tools/build.py",
+  "_note": "Woven Roads sayfası. Metinler Play Console'daki mağaza açıklamasından, 0.4.0 sürüm notlarından ve gizlilik politikasından alındı. Oyun Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, home_status, status ve description metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
   "order": 8,
   "slug": "wovenroads",
   "name": "Woven Roads",
@@ -22,8 +22,8 @@
     "en": "Road-drawing game · Android"
   },
   "description": {
-    "tr": "Woven Roads: yolları parmağınla çizdiğin sakin ama düşündüren bir şehir trafiği oyunu. Türkiye'den 12 şehir, reklam yok, çevrimdışı oynanır.",
-    "en": "Woven Roads: a calm but thoughtful city-traffic game where you draw the roads with your finger. 12 cities from Türkiye, no ads, plays offline."
+    "tr": "Woven Roads: yolları parmağınla çizdiğin sakin ama düşündüren bir şehir trafiği oyunu. Türkiye'den 12 şehir, 85 bölümlük Kervan Yolu, reklam yok, çevrimdışı oynanır.",
+    "en": "Woven Roads: a calm but thoughtful city-traffic game where you draw the roads with your finger. 12 cities from Türkiye, the 85-level Caravan Road, no ads, plays offline."
   },
   "lead": {
     "tr": "Her ev, kendi rengindeki binaya araba gönderir. Sen yolları çizer, siler, yeniden kurarsın. Haftalar geçtikçe şehir büyür; bir bina çok uzun beklerse şehir durur. Kaç hafta dayanabilirsin?",
@@ -46,6 +46,16 @@
     },
     {
       "title": {
+        "tr": "Kervan Yolu",
+        "en": "Caravan Road"
+      },
+      "text": {
+        "tr": "17 duraklı bir yolculuk: her durakta beş bölüm, toplam 85 bölüm. Yıldız topladıkça güzergâhın kilimi dokunur, yeni araçların ruhsatını kazanırsın.",
+        "en": "A journey of 17 stops with five levels each, 85 levels in all. The route's kilim is woven as you collect stars, and you earn licences for new tools."
+      }
+    },
+    {
+      "title": {
         "tr": "Türkiye'den 12 şehir",
         "en": "12 cities from Türkiye"
       },
@@ -61,7 +71,7 @@
       },
       "text": {
         "tr": "Oyun bitince yol ağın bir kilim desenine dokunur ve Kilim Defteri'nde saklanır. Şehrinin kısa videosunu izleyip paylaşabilirsin.",
-        "en": "When the game ends, your road network is woven into a kilim pattern and kept in your Kilim Book. You can watch and share a short video of your city."
+        "en": "When the game ends, your road network is woven into a kilim pattern and kept in your Kilim Journal. You can watch and share a short video of your city."
       }
     },
     {
@@ -80,8 +90,8 @@
         "en": "Play it your way"
       },
       "text": {
-        "tr": "Klasik modda dayanabildiğin kadar dayan. Günlük ve Haftalık Rota'da herkese aynı şehir verilir. Bulmaca modunda süre yok: 62 kısa bölüm, her biri üç yıldıza kadar. Arkadaşına kod gönder, aynı şehri o da denesin.",
-        "en": "In Classic, last as long as you can. Daily and Weekly Route give everyone the same city. Puzzle mode has no timer: 62 short levels, up to three stars each. Send a friend a code and they can try the same city."
+        "tr": "Klasik modda dayanabildiğin kadar dayan. Günlük ve Haftalık Rota'da herkese aynı şehir verilir. Bulmaca modunda süre yok: 62 kısa bölüm, her biri üç yıldıza kadar. Arkadaşına kod gönder, aynı şehri o da denesin. Yarım kalan oyununu sonra sürdürebilirsin.",
+        "en": "In Classic, last as long as you can. Daily and Weekly Route give everyone the same city. Puzzle mode has no timer: 62 short levels, up to three stars each. Send a friend a code and they can try the same city. You can pick up an unfinished game later."
       }
     },
     {
@@ -90,8 +100,8 @@
         "en": "For everyone"
       },
       "text": {
-        "tr": "Renk körlüğüne uygun tema ve şekilli işaretler, yazı boyutu ve hareketi azaltma ayarları var. 36 başarım ve dokumacı rütbeleri. Türkçe ve İngilizce.",
-        "en": "A colour-blind-friendly theme with shaped markers, plus text size and reduced-motion settings. 36 achievements and weaver ranks. Turkish and English."
+        "tr": "Ücretsiz, uygulama içi satın alma yok. Renk körlüğüne uygun tema ve şekilli işaretler, yazı boyutu ve hareketi azaltma ayarları var. Tableti dik ya da yatay tutarak oynayabilirsin. 45 başarım ve dokumacı rütbeleri. Türkçe ve İngilizce.",
+        "en": "Free, with no in-app purchases. A colour-blind-friendly theme with shaped markers, plus text size and reduced-motion settings. Play on a tablet held upright or sideways. 45 achievements and weaver ranks. Turkish and English."
       }
     }
   ],
@@ -108,22 +118,32 @@
     },
     {
       "title": {
-        "tr": "Hesap, reklam, analiz yok",
-        "en": "No account, ads or analytics"
+        "tr": "Hesap şart değil, reklam yok",
+        "en": "No account needed, no ads"
       },
       "text": {
-        "tr": "Üyelik ya da giriş yok. Reklam, analiz, çökme raporlama veya izleme aracı yok.",
-        "en": "No sign-up or sign-in. No advertising, analytics, crash reporting or tracking tools."
+        "tr": "Bize ait üyelik ya da giriş yok. Reklam ya da izleme aracı, bize ait analiz ya da çökme raporlama aracı yok.",
+        "en": "We have no sign-up or sign-in of our own. No advertising or tracking tools, and no analytics or crash reporting tools of ours."
       }
     },
     {
       "title": {
-        "tr": "Veriler cihazda",
-        "en": "Data on your device"
+        "tr": "İlerlemen cihazında",
+        "en": "Your progress is on your device"
       },
       "text": {
-        "tr": "Skorların, haritaların, kilimlerin ve ayarların yalnızca cihazındaki uygulama klasöründe tutulur. Uygulamayı silince kayıtlar da silinir.",
-        "en": "Scores, maps, kilims and settings live only in the app’s folder on your device. Uninstalling removes the saves."
+        "tr": "Skorların, haritaların, kilimlerin ve ayarların cihazındaki uygulama klasöründe tutulur; biz göremeyiz. Android yedeklemesi açıksa kayıtların kendi Google hesabına da yedeklenebilir.",
+        "en": "Scores, maps, kilims and settings are kept in the app’s folder on your device; we cannot see them. If Android backup is on, your saves may also be backed up to your own Google account."
+      }
+    },
+    {
+      "title": {
+        "tr": "Google Play Oyunlar isteğe bağlı",
+        "en": "Google Play Games is optional"
+      },
+      "text": {
+        "tr": "Telefonunda Play Oyunlar profili varsa oyun ona kendiliğinden bağlanır; ilerlemen ve başarımların Google hesabına yedeklenir. Profilin yoksa oyun aynı şekilde çalışır. Google’ın bu bileşeni, bağlı olmasan da tanılama ve kullanım verisi toplayabilir.",
+        "en": "If your phone has a Play Games profile, the game connects to it automatically and backs up your progress and achievements to your Google account. Without one, the game works just the same. This Google component may collect diagnostic and usage data even if you are not connected."
       }
     },
     {
@@ -147,10 +167,25 @@
       }
     }
   ],
+  "screenshots": {
+    "tr": [
+      "img/yol-tr.webp",
+      "img/kilim-tr.webp"
+    ],
+    "en": [
+      "img/yol-en.webp",
+      "img/kilim-en.webp"
+    ]
+  },
+  "screenshot_size": [
+    1080,
+    468
+  ],
+  "screenshot_frame": "#25332F",
   "theme_color": "#F6EEDF",
   "style_vars": "--bg:#F6EEDF;--surface:#FFFBF3;--sunk:#EFE2CB;--ink:#2B1D18;--muted:#6B5549;--line:rgba(43,29,24,.16);--line-strong:rgba(43,29,24,.36);--dot:rgba(43,29,24,.05);--accent:#B3342F;--link:#2B1D18;--link-hover:#000000;--btn:#B3342F;--btn-ink:#FFFFFF;--shadow:0 1px 2px rgba(43,29,24,.06),0 12px 28px rgba(43,29,24,.10);--display:\"Nunito\",\"Arial Rounded MT Bold\",system-ui,sans-serif;--display-weight:800;--track:-0.01em;--radius:20px;",
-  "style_extra": ".weave{position:relative;aspect-ratio:1;width:min(100%,380px);margin-inline:auto;border-radius:40px;background:#F6E8D1;overflow:hidden;box-shadow:var(--shadow);display:grid;place-items:center}.weave i{position:absolute;display:block;border-radius:12px}.weave .h1{left:-8%;right:-8%;top:20%;height:15%;background:#F2C979}.weave .h2{left:-8%;right:-8%;top:62%;height:15%;background:#4FA79B}.weave .v1{top:-8%;bottom:-8%;left:20%;width:15%;background:#E2655F}.weave .v2{top:-8%;bottom:-8%;left:64%;width:15%;background:#9E292A}.weave img{position:relative;width:46%;height:auto;border-radius:22%;box-shadow:0 16px 36px rgba(43,29,24,.28)}",
-  "visual_html": "<div class=\"weave\" aria-hidden=\"true\"><i class=\"h1\"></i><i class=\"h2\"></i><i class=\"v1\"></i><i class=\"v2\"></i><img src=\"/assets/logos/wovenroads.png\" alt=\"\" width=\"192\" height=\"192\"></div>",
+  "style_extra": ".shots{flex-direction:column;align-items:center;gap:22px}.shots img{width:min(100%,520px);border-width:6px;border-radius:22px;box-shadow:var(--shadow)}.shots img:nth-child(2){margin-top:0}",
+  "visual_html": "",
   "under_lead_html": "",
   "dark_hero_band": false
 }

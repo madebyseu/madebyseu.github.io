@@ -15,7 +15,7 @@ Her uygulamanın bütün site içeriği **tek bir dosyada** durur:
 | AfterRoll | `content/afterroll.json` | `afterroll/img/` | `madebyseu/afterroll-privacy` |
 | Karo4 | `content/karo4.json` | `karo4/img/` | `madebyseu/karo4-privacy` |
 | Homepapers (eski adıyla CepArşiv) | `content/homepapers.json` | `homepapers/img/` | `madebyseu/homepapers-privacy` (eski `/ceparsiv/` ve `/ceparsiv-privacy/` yolları yönlendirme sayfasıdır) |
-| Woven Roads | `content/wovenroads.json` | (henüz yok) | `/wovenroads-privacy/` (`madebyseu/wovenroads-privacy`) |
+| Woven Roads | `content/wovenroads.json` | `wovenroads/img/` (yatay) | `/wovenroads-privacy/` (`madebyseu/wovenroads-privacy`) |
 | Jiggle Tower | `content/jiggletower.json` | `jiggletower/img/` | `madebyseu/jiggletower-privacy` |
 | Steady Crane | `content/steadycrane.json` | `steadycrane/img/` | `madebyseu/steadycrane-privacy` |
 
