@@ -1,5 +1,5 @@
 {
-  "_note": "Steady Crane sayfası. Metinler onaylı mağaza açıklamasından, 0.2.0 sürüm notundan ve gizlilik politikasından alındı. Oyun Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, home_status, status ve description metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
+  "_note": "Steady Crane sayfası. Metinler onaylı mağaza açıklamasından, 0.2.0 ve 0.3.0 sürüm notlarından ve gizlilik politikasından alındı. Oyun Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, home_status, status ve description metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
   "order": 11,
   "slug": "steadycrane",
   "name": "Steady Crane",
@@ -91,8 +91,8 @@
         "en": "Job of the day and free practice"
       },
       "text": {
-        "tr": "Her gün yeni bir iş ve bir damga seni bekler. Serbest alıştırmada vincini, vakti ve havayı seçer, istediğin kadar çalışırsın. 22 başarım. Türkçe ve İngilizce.",
-        "en": "A new job and a stamp wait for you every day. In free practice you pick the crane, the time of day and the weather, and practise as long as you like. 22 achievements. In English and Turkish."
+        "tr": "Her gün yeni bir iş ve bir damga seni bekler. Serbest alıştırmada vincini, vakti ve havayı seçer, istediğin kadar çalışırsın. 22 başarım. 9 dilde: Türkçe, İngilizce, İspanyolca, Portekizce (Brezilya), Almanca, Fransızca, İtalyanca, Endonezce ve Rusça.",
+        "en": "A new job and a stamp wait for you every day. In free practice you pick the crane, the time of day and the weather, and practise as long as you like. 22 achievements. In 9 languages: Turkish, English, Spanish, Portuguese (Brazil), German, French, Italian, Indonesian and Russian."
       }
     }
   ],
