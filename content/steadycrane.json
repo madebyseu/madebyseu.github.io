@@ -1,5 +1,5 @@
 {
-  "_note": "Steady Crane sayfası. Metinler onaylı mağaza açıklamasından, 0.2.0 ve 0.3.0 sürüm notlarından ve gizlilik politikasından alındı. Oyun Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, home_status, status ve description metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
+  "_note": "Steady Crane sayfası. Metinler onaylı mağaza açıklamasından, 0.2.0-0.5.0 sürüm notlarından ve gizlilik politikasından alındı. Oyun Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, home_status, status ve description metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
   "order": 11,
   "slug": "steadycrane",
   "name": "Steady Crane",
@@ -9,8 +9,8 @@
   "play_url": null,
   "schema_category": "GameApplication",
   "card": {
-    "tr": "Salınımı durdur, yükü milim şaşmadan indir. Üç vinç, 58 iş; reklamsız, internetsiz bir vinç oyunu.",
-    "en": "Calm the swing and set every load down gently. Three cranes, 58 jobs; a crane game with no ads, played offline."
+    "tr": "Salınımı durdur, yükü milim şaşmadan indir. Üç vinç, 72 iş; reklamsız, internetsiz bir vinç oyunu.",
+    "en": "Calm the swing and set every load down gently. Three cranes, 72 jobs; a crane game with no ads, played offline."
   },
   "home_status": {
     "tr": "Kapalı test",
@@ -23,8 +23,8 @@
     "en": "Crane game · Android"
   },
   "description": {
-    "tr": "Steady Crane: sakin eller için bir vinç oyunu. Salınımı durdur, yükü tam yerine indir. Üç vinç, 58 iş, reklam yok, internetsiz oynanır. Şu an kapalı testte.",
-    "en": "Steady Crane: a crane game for calm hands. Calm the swing and set the load right on the mark. Three cranes, 58 jobs, no ads, played offline. Currently in closed testing."
+    "tr": "Steady Crane: sakin eller için bir vinç oyunu. Salınımı durdur, yükü tam yerine indir. Üç vinç, 72 iş, reklam yok, internetsiz oynanır. Şu an kapalı testte.",
+    "en": "Steady Crane: a crane game for calm hands. Calm the swing and set the load right on the mark. Three cranes, 72 jobs, no ads, played offline. Currently in closed testing."
   },
   "lead": {
     "tr": "Yük halatın ucunda sallanıyor, hedef aşağıda bekliyor. Acele edersen kırılır. Elini çek, salınımın durulmasını bekle ve yükü tam yerine indir.",
@@ -57,12 +57,12 @@
     },
     {
       "title": {
-        "tr": "58 iş, her biri ayrı",
-        "en": "58 jobs, each one different"
+        "tr": "72 iş, her biri ayrı",
+        "en": "72 jobs, each one different"
       },
       "text": {
-        "tr": "Cam sallanırken indirilmez, çatı rüzgârda savrulur. Gece hedefi vincin ışığı bulur, yağmurda zemin kayar. Rüzgâr santralinde türbin, vadide köprü kurarsın.",
-        "en": "Glass must not swing when it lands, and roofs catch the wind. At night the crane’s lamp finds the target; rain makes the ground slippery. You also raise turbines on a wind farm and build bridges over a valley."
+        "tr": "Cam sallanırken indirilmez, çatı rüzgârda savrulur. Gece hedefi vincin ışığı bulur, yağmurda zemin kayar. Rüzgâr santralinde türbin, vadide köprü kurarsın. Karlı Kasaba’da vincin kolu buz tutar, Çöl Kenti’nde kum fırtınası yükü yana yatırır.",
+        "en": "Glass must not swing when it lands, and roofs catch the wind. At night the crane’s lamp finds the target; rain makes the ground slippery. You also raise turbines on a wind farm and build bridges over a valley. In Snow Town the crane’s arm is iced over, and in Desert City sandstorms push your load to one side."
       }
     },
     {
@@ -77,12 +77,22 @@
     },
     {
       "title": {
+        "tr": "Haftanın İşi",
+        "en": "Job of the Week"
+      },
+      "text": {
+        "tr": "Her hafta herkese aynı kule: vinç kuleyle yükselir, rüzgâr her katta artar. Puan topla; istersen Google Play Oyunlar’a bağlanıp haftanın sıralamasına gir.",
+        "en": "The same tower for everybody, every week: the crane climbs with it and the wind grows with every floor. Score points and, if you like, connect to Google Play Games to join the week’s ranking."
+      }
+    },
+    {
+      "title": {
         "tr": "Kendi şehrin büyür",
         "en": "Your own city grows"
       },
       "text": {
-        "tr": "Bitirdiğin her iş Şehrim’de bir yapı olur: evler, gemiler, rüzgâr türbinleri, kemerli bir köprü.",
-        "en": "Every job you finish becomes part of My City: houses, ships, wind turbines and an arched bridge."
+        "tr": "Bitirdiğin her iş Şehrim’de bir yapı olur: evler, gemiler, rüzgâr türbinleri, kemerli bir köprü. Bitirdiğin işi kartpostal yapıp paylaşabilirsin.",
+        "en": "Every job you finish becomes part of My City: houses, ships, wind turbines and an arched bridge. You can also turn a finished job into a postcard and share it."
       }
     },
     {
@@ -123,8 +133,8 @@
         "en": "Your progress stays on your phone"
       },
       "text": {
-        "tr": "Yıldızların, madalyaların ve ayarların bize gönderilmez. Android yedeklemesi açıksa kayıt telefonunun kendi yedeğine de girebilir; onu biz göremeyiz. Play Oyunlar’a bağlanırsan ilerlemen oradaki hesabına da kaydedilir.",
-        "en": "Your stars, medals and settings are not sent to us. If Android backup is on, your save may also go into your phone’s own backup, which we cannot see. If you connect to Play Games, your progress is also saved to your account there."
+        "tr": "Yıldızların, madalyaların ve ayarların bize gönderilmez. Android yedeklemesi açıksa kayıt telefonunun kendi yedeğine de girebilir; onu biz göremeyiz. Play Oyunlar’a bağlanırsan ilerlemen oradaki hesabına da kaydedilir; sıralamalarda Play Oyunlar adın ve puanın diğer oyunculara görünür.",
+        "en": "Your stars, medals and settings are not sent to us. If Android backup is on, your save may also go into your phone’s own backup, which we cannot see. If you connect to Play Games, your progress is also saved to your account there, and other players can see your Play Games name and score in the rankings."
       }
     },
     {
