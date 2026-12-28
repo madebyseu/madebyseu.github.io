@@ -1,5 +1,5 @@
 {
-  "_note": "Woven Roads sayfası. Metinler Play Console'daki mağaza açıklamasından, 0.4.0 sürüm notlarından ve gizlilik politikasından alındı. Oyun Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, home_status, status ve description metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
+  "_note": "Woven Roads sayfası. Metinler Play Console'daki mağaza açıklamasından, 0.5.0 sürüm notlarından ve gizlilik politikasından alındı. Oyun Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, home_status, status ve description metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
   "order": 8,
   "slug": "wovenroads",
   "name": "Woven Roads",
@@ -100,8 +100,8 @@
         "en": "For everyone"
       },
       "text": {
-        "tr": "Ücretsiz, uygulama içi satın alma yok. Renk körlüğüne uygun tema ve şekilli işaretler, yazı boyutu ve hareketi azaltma ayarları var. Tableti dik ya da yatay tutarak oynayabilirsin. 45 başarım ve dokumacı rütbeleri. Türkçe ve İngilizce.",
-        "en": "Free, with no in-app purchases. A colour-blind-friendly theme with shaped markers, plus text size and reduced-motion settings. Play on a tablet held upright or sideways. 45 achievements and weaver ranks. Turkish and English."
+        "tr": "Ücretsiz, uygulama içi satın alma yok. Renk körlüğüne uygun tema ve şekilli işaretler, yazı boyutu ve hareketi azaltma ayarları var. Tableti dik ya da yatay tutarak oynayabilirsin. 45 başarım ve dokumacı rütbeleri. 9 dilde: Türkçe, İngilizce, İspanyolca, Portekizce (Brezilya), Almanca, Fransızca, İtalyanca, Endonezce ve Rusça.",
+        "en": "Free, with no in-app purchases. A colour-blind-friendly theme with shaped markers, plus text size and reduced-motion settings. Play on a tablet held upright or sideways. 45 achievements and weaver ranks. In 9 languages: Turkish, English, Spanish, Portuguese (Brazil), German, French, Italian, Indonesian and Russian."
       }
     }
   ],
