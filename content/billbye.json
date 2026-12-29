@@ -7,6 +7,8 @@
   "link": "/billbye/",
   "privacy": "/billbye-privacy/",
   "privacy_extra": [
+    "kvkk/",
+    "en/kvkk/",
     "terms/",
     "en/terms/"
   ],
@@ -261,7 +263,7 @@
     }
   ],
   "faq_note": {
-    "tr": "Billbye finansal tavsiye vermez; hatırlatmalar bilgi amaçlıdır, esas olan banka ekstrendir.",
-    "en": "Billbye gives no financial advice; reminders are for information and your bank statement is what counts."
+    "tr": "Billbye finansal tavsiye vermez; hatırlatmalar bilgi amaçlıdır, esas olan banka ekstrendir. Pil ayarları bir hatırlatmayı geciktirebilir.",
+    "en": "Billbye gives no financial advice; reminders are for information and your bank statement is what counts. Battery settings can delay a reminder."
   }
 }

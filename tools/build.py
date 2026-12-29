@@ -36,6 +36,7 @@ CATEGORY = {'makas': 'BusinessApplication', 'aidatcepte': 'FinanceApplication', 
 # Labels for the extra legal pages listed in "privacy_extra" (file name -> (tr, en)).
 LEGAL_LABELS = {'delete-account.html': ('Hesap silme', 'Delete account'),
                 'kosullar/': ('Kullanım koşulları', 'Terms of use'),
+                'kvkk/': ('KVKK aydınlatma metni', 'KVKK notice'),
                 'terms/': ('Kullanım koşulları', 'Terms of use')}
 
 
