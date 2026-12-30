@@ -96,7 +96,7 @@
         "en": "Widget and weekly summary"
       },
       "text": {
-        "tr": "Ana ekran widget'ı sıradaki ödemeyi ve bu ayın toplamını gösterir. İsterseniz Pazar akşamı haftanın ödemeleri tek bildirimle gelir.",
+        "tr": "Ana ekran widget'ı sıradaki ödemeyi ve bu ayın toplamını gösterir. İstersen Pazar akşamı haftanın ödemeleri tek bildirimle gelir.",
         "en": "A home-screen widget shows your next payment and this month's total. If you like, a single notification on Sunday evening lists the week's payments."
       }
     },
@@ -106,7 +106,7 @@
         "en": "Fixed and shared payments"
       },
       "text": {
-        "tr": "Kira, aidat, okul, MTV ve kasko gibi sabit ödemeleri de ekleyin; gününden önce hatırlatır. Aile ve arkadaş planlarında kişi sayısını yazın, toplamlar payınıza göre hesaplanır.",
+        "tr": "Kira, aidat, okul, MTV ve kasko gibi sabit ödemeleri de ekle; gününden önce hatırlatır. Aile ve arkadaş planlarında kişi sayısını yaz, toplamlar payına göre hesaplanır.",
         "en": "Add fixed payments such as rent, dues, school fees, vehicle tax and insurance, and get a reminder before the day. For family and friend plans, enter the number of people and totals are worked out on your share."
       }
     },
@@ -116,7 +116,7 @@
         "en": "Price-rise history and Year Summary"
       },
       "text": {
-        "tr": "Son 12 ayda aboneliklerinize ne kadar zam geldiğini görün. Yıl Özeti yılın ödemelerini, kapattıklarınızı ve biten taksitleri tek ekranda toplar.",
+        "tr": "Son 12 ayda aboneliklerine ne kadar zam geldiğini gör. Yıl Özeti yılın ödemelerini, kapattıklarını ve biten taksitleri tek ekranda toplar.",
         "en": "See how much your subscriptions went up in the last 12 months. The Year Summary gathers the year's payments, what you closed and the instalments that ended on one screen."
       }
     },
@@ -126,7 +126,7 @@
         "en": "Backup and currencies"
       },
       "text": {
-        "tr": "Kayıtlarınızı tek dosyaya kaydedin, isterseniz parolayla şifreleyin; yeni telefona geçiş rehberi var. Kuru siz yazarsınız, toplamı kendi para biriminizde yaklaşık görürsünüz.",
+        "tr": "Kayıtlarını tek dosyaya kaydet, istersen parolayla şifrele; yeni telefona geçiş rehberi var. Kuru sen yazarsın, toplamı kendi para biriminde yaklaşık görürsün.",
         "en": "Save your records to one file, optionally password-protected, with a guide for moving to a new phone. You enter the exchange rate and see the total approximately in your own currency."
       }
     }
