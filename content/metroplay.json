@@ -50,8 +50,8 @@
         "en": "A new trip every day"
       },
       "text": {
-        "tr": "Her gün üç görev, bir ödül çarkı ve günün bulmacası. Bir günü kaçırırsan ertesi gün kısa bir reklamla serini kurtarabilirsin.",
-        "en": "Three quests, a prize wheel and a puzzle of the day, every day. Missed a day? Watch a short ad the next day to save your streak."
+        "tr": "Her gün üç görev, bir ödül çarkı ve günün bulmacası. Bir günü kaçırırsan ertesi gün tek dokunuşla serini kurtarabilirsin (ayda en çok iki kez).",
+        "en": "Three quests, a prize wheel and a puzzle of the day, every day. Missed a day? Save your streak with one tap the next day (up to twice a month)."
       }
     },
     {
@@ -88,12 +88,12 @@
     },
     {
       "title": {
-        "tr": "Reklamlar isteğe bağlı",
-        "en": "Ads are optional"
+        "tr": "Reklam ve istatistik yok",
+        "en": "No ads or usage statistics"
       },
       "text": {
-        "tr": "Ödüllü reklamlar Google AdMob ile gösterilir; tüm oyunlar reklamsız oynanabilir.",
-        "en": "Rewarded ads are shown via Google AdMob; every game can be played without them."
+        "tr": "1.5.0 ve sonraki sürümlerde reklam gösterilmez, kullanım istatistiği toplanmaz.",
+        "en": "Version 1.5.0 and later show no ads and collect no usage statistics."
       }
     },
     {
