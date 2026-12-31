@@ -84,8 +84,8 @@
         "en": "Announcements"
       },
       "text": {
-        "tr": "Su kesintisi, bakım, toplantı: bağlı sakinlerin Android telefonuna bildirim gönderilir, isterseniz WhatsApp'ta da paylaşırsınız.",
-        "en": "Water cuts, maintenance, meetings: connected residents get a notification on their Android phone, and you can share it on WhatsApp too."
+        "tr": "Su kesintisi, bakım, toplantı: uygulamaya bağlı sakinler görür, bildirimi açık Android telefonlara bildirim de gider. İsterseniz WhatsApp'ta da paylaşırsınız.",
+        "en": "Water cuts, maintenance, meetings: connected residents see it in the app, and Android phones with notifications on also get a notification. You can share it on WhatsApp too."
       }
     },
     {
@@ -116,8 +116,8 @@
         "en": "No ads"
       },
       "text": {
-        "tr": "Reklam kimliği toplanmaz, reklam kişiselleştirme kapalıdır.",
-        "en": "No advertising ID is collected; ad personalisation is off."
+        "tr": "Uygulamada reklam gösterilmez, reklam kimliği toplanmaz.",
+        "en": "The app shows no ads and does not collect the advertising ID."
       }
     },
     {
@@ -156,8 +156,8 @@
         "en": "No screen tracking, but crash reports"
       },
       "text": {
-        "tr": "Ekran ya da konum takibi, reklam kimliği yok. Çökme raporları ve uygulamanın açıldığı zaman Google'ın hizmetine gider; hata metnindeki e-posta, telefon ve IBAN'a benzeyen bilgiler otomatik ayıklanır.",
-        "en": "No screen or location tracking and no advertising ID. Crash reports and the time the app is opened go to Google's service; anything in the error text that looks like an email, phone number or IBAN is removed automatically."
+        "tr": "Ekran ya da konum takibi, reklam kimliği yok. Çökme raporları ve uygulamanın açıldığı zaman Google'ın hizmetine gider; hata metnindeki e-posta, telefon ve IBAN'a benzeyen bilgiler otomatik ayıklanır, ama bu ayıklama her biçimi yakalayamayabilir.",
+        "en": "No screen or location tracking and no advertising ID. Crash reports and the time the app is opened go to Google's service; anything in the error text that looks like an email, phone number or IBAN is removed automatically, though this may not catch every format."
       }
     },
     {
