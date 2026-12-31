@@ -227,8 +227,8 @@
         "en": "Does it use the internet?"
       },
       "a": {
-        "tr": "Hayır, Billbye'ın internet izni yok. Yalnızca telefonundaki Google Play, yeni bir sürüm olup olmadığını kontrol eder. Yazdıkların bize gönderilmez ve uygulama internet olmadan da çalışır.",
-        "en": "No, Billbye has no internet permission. Only the Google Play app on your phone checks whether there is a new version. What you enter is not sent to us, and the app works without internet too."
+        "tr": "Hayır, Billbye'ın internet izni yok. Telefonundaki Google Play yeni bir sürüm olup olmadığını kontrol eder; yasanın zorunlu kıldığı yerlerde Billbye ondan yaş aralığını da ister ve saklamaz. Yazdıkların bize gönderilmez ve uygulama internet olmadan da çalışır.",
+        "en": "No, Billbye has no internet permission. The Google Play app on your phone checks whether there is a new version; where the law requires it, Billbye also asks it for your age range and doesn't keep it. What you enter is not sent to us, and the app works without internet too."
       }
     },
     {
