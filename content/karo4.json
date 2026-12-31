@@ -14,14 +14,14 @@
     "tr": "SEU Studios / Madebyseu (Bireysel Geliştirici)",
     "en": "SEU Studios / Madebyseu (Independent Developer)"
   },
-  "play_url": null,
+  "play_url": "https://play.google.com/store/apps/details?id=com.seustudios.karo4",
   "card": {
     "tr": "4×4 kaydırmalı bulmaca. Klasik, Günlük, Rahat, Tempo ve Zen; beş mod, tamamen ücretsiz ve reklamsız.",
     "en": "A 4×4 sliding tile puzzle. Classic, Daily, Casual, Tempo and Zen; five modes, completely free and ad-free."
   },
   "home_status": {
-    "tr": "Kapalı test",
-    "en": "Closed testing"
+    "tr": "Google Play",
+    "en": "Google Play"
   },
   "name_style": "",
   "line_color": "#0E5E96",
@@ -38,8 +38,8 @@
     "en": "Slide, wrap, match: a tile that leaves one edge comes back on the other. Classic, Daily, Casual, Tempo and Zen; five modes, 37 themes. No ads, nothing to buy, no rush."
   },
   "status": {
-    "tr": "Şu an kapalı testte",
-    "en": "Currently in closed testing"
+    "tr": "Google Play’de yayında",
+    "en": "Available on Google Play"
   },
   "features": [
     {
