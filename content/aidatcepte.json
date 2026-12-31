@@ -10,14 +10,14 @@
     "delete-account.html",
     "en/delete-account.html"
   ],
-  "play_url": null,
+  "play_url": "https://play.google.com/store/apps/details?id=com.seustudios.aidatcepte",
   "card": {
     "tr": "Apartman aidatı, ödeme, gider ve kasa takibi. Sakinler apartman koduyla katılır, yalnızca kendi dairesini görür.",
     "en": "Building dues, payments, expenses and cash box. Residents join with a code and see only their own flat."
   },
   "home_status": {
-    "tr": "Kapalı test",
-    "en": "Closed testing"
+    "tr": "Google Play",
+    "en": "Google Play"
   },
   "name_style": "font-family: 'Atkinson Hyperlegible Next', var(--body)",
   "line_color": "#0F766E",
@@ -34,8 +34,8 @@
     "en": "The manager keeps dues, payments and expenses in one place. Residents join with a 6-digit building code and see only their own flat."
   },
   "status": {
-    "tr": "Şu an kapalı testte",
-    "en": "Currently in closed testing"
+    "tr": "Google Play’de yayında",
+    "en": "Available on Google Play"
   },
   "features": [
     {
@@ -84,8 +84,8 @@
         "en": "Announcements"
       },
       "text": {
-        "tr": "Su kesintisi, bakım, toplantı: bağlı sakinlere anında bildirim gider, isterseniz WhatsApp'ta da paylaşırsınız.",
-        "en": "Water cuts, maintenance, meetings: connected residents are notified at once, and you can share it on WhatsApp too."
+        "tr": "Su kesintisi, bakım, toplantı: bağlı sakinlerin Android telefonuna bildirim gönderilir, isterseniz WhatsApp'ta da paylaşırsınız.",
+        "en": "Water cuts, maintenance, meetings: connected residents get a notification on their Android phone, and you can share it on WhatsApp too."
       }
     },
     {
@@ -104,8 +104,8 @@
         "en": "Manage together, back up"
       },
       "text": {
-        "tr": "Davet koduyla en fazla 4 yardımcı yönetici ekleyin; kim neyi girdi görünür. Ana yönetici isteğe bağlı olarak her gün kendi Google Drive'ına yedek alır.",
-        "en": "Add up to 4 co-managers with an invite code and see who entered what. The main manager can back up to their own Google Drive every day, if they wish."
+        "tr": "Davet koduyla en fazla 4 yardımcı yönetici ekleyin; kim neyi girdi görünür. Ana yönetici isterse kendi Google Drive'ına yedek alır; otomatik yedek, uygulama açıldığında son yedek bir günden eskiyse yenilenir.",
+        "en": "Add up to 4 co-managers with an invite code and see who entered what. The main manager can back up to their own Google Drive if they wish; automatic backup renews when the app is opened and the last backup is more than a day old."
       }
     }
   ],
@@ -152,12 +152,12 @@
     },
     {
       "title": {
-        "tr": "Kullanım takibi yok, çökme raporu var",
-        "en": "No usage tracking, crash reports only"
+        "tr": "Ekran takibi yok, çökme raporu var",
+        "en": "No screen tracking, but crash reports"
       },
       "text": {
-        "tr": "Ekran ya da konum takibi, reklam kimliği yok. Çökme raporları Google'ın hizmetiyle gönderilir; ad, telefon, IBAN gibi bilgiler temizlenir.",
-        "en": "No screen or location tracking and no advertising ID. Crash reports go through Google's service, with names, phone numbers and IBANs scrubbed."
+        "tr": "Ekran ya da konum takibi, reklam kimliği yok. Çökme raporları ve uygulamanın açıldığı zaman Google'ın hizmetine gider; hata metnindeki e-posta, telefon ve IBAN'a benzeyen bilgiler otomatik ayıklanır.",
+        "en": "No screen or location tracking and no advertising ID. Crash reports and the time the app is opened go to Google's service; anything in the error text that looks like an email, phone number or IBAN is removed automatically."
       }
     },
     {
@@ -166,8 +166,8 @@
         "en": "Records in Firebase"
       },
       "text": {
-        "tr": "Kayıtlar Google'ın Firebase hizmetinde (ABD) saklanır; iletimde ve depoda şifrelidir. Hesabınızı uygulamadan istediğiniz an silebilirsiniz.",
-        "en": "Records are stored in Google's Firebase service (US), encrypted in transit and at rest. You can delete your account from the app at any time."
+        "tr": "Kayıtlar, Google LLC'nin (ABD) Firebase hizmetinde, yurt dışında saklanır; iletimde ve depoda şifrelidir. Hesabınızı uygulamadan istediğiniz an silebilirsiniz.",
+        "en": "Records are stored outside Türkiye in the Firebase service of Google LLC (USA), encrypted in transit and at rest. You can delete your account from the app at any time."
       }
     }
   ],
