@@ -15,7 +15,7 @@
 .status.soon i { border: 2px dashed var(--accent); }
 .test-note { font-size: 14px; max-width: 46ch; margin-top: -10px; }
 .motif { position: relative; }
-.shots { display: flex; gap: 20px; justify-content: center; }
+.shots { display: flex; gap: 20px; justify-content: center; align-items: flex-start; }
 .shots img { width: min(46%, 250px); height: auto; border-radius: 30px; border: 8px solid var(--frame, #0F172A); box-shadow: 0 30px 60px rgba(15, 23, 42, 0.25); }
 .shots img:nth-child(2) { margin-top: 56px; }
 
