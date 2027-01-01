@@ -1,0 +1,162 @@
+{
+  "_note": "Mahalloria sayfası. Metinler onaylı mağaza açıklamasından ve gizlilik politikasından alındı. Oyun Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, home_status, status ve description metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
+  "order": 12,
+  "slug": "mahalloria",
+  "name": "Mahalloria",
+  "has_page": true,
+  "link": "/mahalloria/",
+  "privacy": "/mahalloria-privacy/",
+  "play_url": null,
+  "schema_category": "GameApplication",
+  "card": {
+    "tr": "Küçük bir kasabada şirketini kur, üret, sat, büyüt. Reklamsız, internetsiz, sakin bir işletme oyunu.",
+    "en": "Start a company in a small town: make, sell, grow. A calm business game with no ads, played offline."
+  },
+  "home_status": {
+    "tr": "Kapalı test",
+    "en": "Closed testing"
+  },
+  "line_color": "#2C9AA6",
+  "card_accent": "#1B7582",
+  "kicker": {
+    "tr": "İşletme oyunu · Android",
+    "en": "Business game · Android"
+  },
+  "description": {
+    "tr": "Mahalloria: küçük bir kasabada şirketini kur, üret, sat ve büyüt. 19 üretim dalı, inip çıkan bir pazar, acele yok, reklam yok, internetsiz oynanır. Şu an kapalı testte.",
+    "en": "Mahalloria: start a company in a small town, make, sell and grow. 19 trades, a moving market, no rush, no ads, played offline. Currently in closed testing."
+  },
+  "lead": {
+    "tr": "Küçük bir kasabada bir şirket kuruyorsun. Adını, amblemini ve rengini sen seçiyorsun. Gerisi senin kararların.",
+    "en": "You start a company in a small town. You choose its name, its badge and its colour. The rest is up to your decisions."
+  },
+  "status": {
+    "tr": "Şu an kapalı testte",
+    "en": "Currently in closed testing"
+  },
+  "features": [
+    {
+      "title": {
+        "tr": "Ne üreteceğini sen seç",
+        "en": "Choose what you make"
+      },
+      "text": {
+        "tr": "Süt, meyve, giyim, mobilya, oyuncak ve daha fazlası: 19 üretim dalından biriyle başla, kasaba büyüdükçe yenilerini aç. Az dalda ustalaş ya da her işten biraz yap, ikisi de kazandırır.",
+        "en": "Milk, fruit, clothing, furniture, toys and more: start with one of 19 trades and open new ones as the town grows. Master a few or do a bit of everything; both can pay off."
+      }
+    },
+    {
+      "title": {
+        "tr": "Pazarı izle",
+        "en": "Watch the market"
+      },
+      "text": {
+        "tr": "Fiyatlar iner çıkar. Malını pahalıyken sat, malzemeni ucuzken al, kendi ilanını koy, sözleşme yap, ihaleye gir.",
+        "en": "Prices go up and down. Sell when they are high, buy materials when they are low, post your own listing, sign contracts, bid for big jobs."
+      }
+    },
+    {
+      "title": {
+        "tr": "Kasabanı büyüt",
+        "en": "Grow your town"
+      },
+      "text": {
+        "tr": "Ürünlerinle projeler yaptır, mahalleler kur, mağazalar aç, kendi markanı çıkar. Kasabalılar sana hikâyelerini anlatır, kararların haritada iz bırakır.",
+        "en": "Use your goods to build projects, raise neighbourhoods, open shops and launch your own brand. The townspeople tell you their stories, and your choices leave traces on the map."
+      }
+    },
+    {
+      "title": {
+        "tr": "Acele yok",
+        "en": "No rush"
+      },
+      "text": {
+        "tr": "Geri sayım baskısı ve ceza yok. Oyun kapalıyken de üretim bir süre devam eder; döndüğünde seni bekleyen işler hazır olur.",
+        "en": "No countdown pressure and no penalties. Production goes on for a while when the game is closed, so there is something waiting when you come back."
+      }
+    },
+    {
+      "title": {
+        "tr": "Şimdilik Türkçe",
+        "en": "Turkish for now"
+      },
+      "text": {
+        "tr": "Oyunun dili şimdilik yalnızca Türkçe. Oyundaki şirketler, satıcılar ve alıcılar bilgisayarındır, oyundaki para gerçek değildir.",
+        "en": "The game itself is only in Turkish for now. The companies, sellers and buyers in it are run by the computer, and the money is not real."
+      }
+    }
+  ],
+  "privacy_facts": [
+    {
+      "title": {
+        "tr": "İnternet izni yok",
+        "en": "No internet permission"
+      },
+      "text": {
+        "tr": "Oyun kendi başına ağ bağlantısı kuramaz, internetsiz oynanır.",
+        "en": "The game cannot open a network connection by itself and is played offline."
+      }
+    },
+    {
+      "title": {
+        "tr": "Hesap, reklam ve satın alma yok",
+        "en": "No account, ads or purchases"
+      },
+      "text": {
+        "tr": "Üyelik istemez, reklam göstermez, içinde satılan bir şey yoktur.",
+        "en": "It asks for no sign-up, shows no ads and sells nothing."
+      }
+    },
+    {
+      "title": {
+        "tr": "İlerlemen telefonunda",
+        "en": "Your progress stays on your phone"
+      },
+      "text": {
+        "tr": "Kurduğun şirket, yazdığın adlar ve ayarların bize gönderilmez. İstersen yedeğini dosya olarak alırsın.",
+        "en": "Your company, the names you type and your settings are not sent to us. You can make a backup file if you like."
+      }
+    },
+    {
+      "title": {
+        "tr": "Tek izin: bildirim",
+        "en": "One permission: notifications"
+      },
+      "text": {
+        "tr": "Sen açarsan, biten bir işi haber veren tek bir sessiz bildirim gelir. Açmazsan hiç istenmez.",
+        "en": "If you turn it on, a single quiet notification tells you when a job is done. If you don't, it is never requested."
+      }
+    },
+    {
+      "title": {
+        "tr": "13 yaş ve üzeri",
+        "en": "Ages 13 and up"
+      },
+      "text": {
+        "tr": "İçerik her yaşa uygundur; oyunu 13 yaş ve üzeri için hazırladık.",
+        "en": "The content suits all ages; we made the game for ages 13 and up."
+      }
+    }
+  ],
+  "screenshots": {
+    "tr": [
+      "img/harita-tr.webp",
+      "img/pazar-tr.webp"
+    ],
+    "en": [
+      "img/harita-en.webp",
+      "img/pazar-en.webp"
+    ]
+  },
+  "screenshot_size": [
+    540,
+    960
+  ],
+  "screenshot_frame": "#12333A",
+  "theme_color": "#EAF6F5",
+  "style_vars": "--bg:#EAF6F5;--surface:#FFFFFF;--sunk:#D7ECEA;--ink:#12333A;--muted:#466067;--line:rgba(18,51,58,.16);--line-strong:rgba(18,51,58,.36);--dot:rgba(18,51,58,.05);--accent:#14707C;--link:#14707C;--link-hover:#0C4D56;--btn:#FFCF57;--btn-ink:#12333A;--shadow:0 1px 2px rgba(18,51,58,.06),0 12px 28px rgba(18,51,58,.12);--display:\"Outfit\",system-ui,sans-serif;--display-weight:800;--track:-0.01em;--radius:20px;",
+  "style_extra": "",
+  "visual_html": "",
+  "under_lead_html": "",
+  "dark_hero_band": false
+}

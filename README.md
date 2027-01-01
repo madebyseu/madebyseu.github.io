@@ -18,6 +18,7 @@ Her uygulamanın bütün site içeriği **tek bir dosyada** durur:
 | Woven Roads | `content/wovenroads.json` | `wovenroads/img/` (yatay) | `/wovenroads-privacy/` (`madebyseu/wovenroads-privacy`) |
 | Jiggle Tower | `content/jiggletower.json` | `jiggletower/img/` | `madebyseu/jiggletower-privacy` |
 | Steady Crane | `content/steadycrane.json` | `steadycrane/img/` | `madebyseu/steadycrane-privacy` |
+| Mahalloria | `content/mahalloria.json` | `mahalloria/img/` | `madebyseu/mahalloria-privacy` |
 
 Adımlar:
 
