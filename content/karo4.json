@@ -7,6 +7,8 @@
   "link": "/karo4/",
   "privacy": "/karo4-privacy/",
   "privacy_extra": [
+    "kvkk/",
+    "en/kvkk/",
     "terms/",
     "en/terms/"
   ],
@@ -58,8 +60,8 @@
         "en": "A new puzzle daily"
       },
       "text": {
-        "tr": "Günlük modda her gün herkes aynı tahtayla başlar.",
-        "en": "In Daily mode everyone starts the same board each day."
+        "tr": "Günlük modda her gün yeni bir tahta gelir; o gün herkes aynı tahtayla başlar.",
+        "en": "Daily mode brings a new board every day, and that day everyone starts from the same one."
       }
     },
     {
@@ -78,7 +80,7 @@
         "en": "Counters and two-stage locks"
       },
       "text": {
-        "tr": "Yalnızca kaydırdığınız hattaki karoların sayacı düşer. Son hamlesinde eşleşmeyen karo önce tek eksende, sonra tamamen kilitlenir. 4'lü eşleşme o renkteki karolara +1 hamle verir.",
+        "tr": "Yalnızca kaydırdığın hattaki karoların sayacı düşer. Son hamlesinde eşleşmeyen karo önce tek eksende, sonra tamamen kilitlenir. 4'lü eşleşme o renkteki karolara +1 hamle verir.",
         "en": "Only the tiles in the line you slide count down. A tile that fails to match on its last move locks on one axis first, then completely. A match of four gives +1 move to every tile of that colour."
       }
     },
@@ -98,8 +100,8 @@
         "en": "Achievements and leaderboards"
       },
       "text": {
-        "tr": "14 başarım ilk eşleşmeden Platin rütbesine uzanır. İsterseniz Google Play Games ile Klasik, Günlük ve her Tempo parçasında sıralamaya katılırsınız; giriş olmadan da oyun tam oynanır.",
-        "en": "14 achievements run from the first match to the Platinum rank. If you like, join the Klasik, Daily and every Tempo track leaderboard through Google Play Games; the game plays in full without signing in."
+        "tr": "14 başarım ilk eşleşmeden Platin rütbesine uzanır. İstersen Google Play Games ile Klasik, Günlük ve her Tempo parçasında sıralamaya katılırsın; giriş olmadan da oyun tam oynanır.",
+        "en": "14 achievements run from the first match to the Platinum rank. If you like, join the Classic, Daily and every Tempo track leaderboard through Google Play Games; the game plays in full without signing in."
       }
     },
     {
@@ -108,8 +110,8 @@
         "en": "Accessible design"
       },
       "text": {
-        "tr": "Her renk için ayrı bir motif (renk körlüğü dostu), otomatik kontrast koruması, hareketi azaltma anahtarı ve arka planda çalan müziğinizi kesmeyen ses düzeni.",
-        "en": "A distinct motif for every colour (colour-blind friendly), automatic contrast protection, a reduce-motion switch and an audio design that never cuts off the music playing in the background."
+        "tr": "Her renk için ayrı bir motif (renk körlüğü dostu), otomatik kontrast koruması, hareketi azaltma anahtarı ve arka planda çalan müziğinle birlikte duyulan sesler.",
+        "en": "A distinct motif for every colour (colour-blind friendly), automatic contrast protection, a reduce-motion switch and sounds that play alongside the music in the background."
       }
     }
   ],
@@ -120,18 +122,18 @@
         "en": "Saves on device"
       },
       "text": {
-        "tr": "Yarım kalan tahtalar, skorlar ve ayarlar telefonunuzda saklanır; SEU Studios sunucusuna gönderilmez. Hesap açmanız gerekmez.",
+        "tr": "Yarım kalan tahtalar, skorlar ve ayarlar telefonunda saklanır; SEU Studios sunucusuna gönderilmez. Hesap açman gerekmez.",
         "en": "Unfinished boards, scores and settings are kept on your phone and are not sent to any SEU Studios server. You do not need an account."
       }
     },
     {
       "title": {
-        "tr": "Reklam ve analitik yok",
-        "en": "No ads, no analytics"
+        "tr": "Reklam ve istatistik yok",
+        "en": "No ads, no statistics"
       },
       "text": {
-        "tr": "Oyunda reklam ve satın alma yoktur; kullanım istatistiği toplayan bir analitik aracı da yoktur. Android Reklam Kimliği izni istenmez.",
-        "en": "The game has no ads, no purchases and no analytics tool that collects usage statistics. It does not ask for the Android advertising ID permission."
+        "tr": "Oyunda reklam ve satın alma yoktur; oyunu nasıl kullandığın sayılmaz. Reklam kimliği izni istenmez.",
+        "en": "The game has no ads and no purchases, and how you use it is not counted. It does not ask for the advertising ID permission."
       }
     },
     {
@@ -140,7 +142,7 @@
         "en": "Google Play Games is optional"
       },
       "text": {
-        "tr": "Oyun bağlanmadan da tam oynanır. Yalnızca siz “Google Play Games’e Bağlan”a dokunursanız başarımlar, sıralamalar ve bulut kaydı açılır; bu veriler Google hesabınızla Google’da tutulur.",
+        "tr": "Oyun bağlanmadan da tam oynanır. Yalnızca sen “Google Play Games’e Bağlan”a dokunursan başarımlar, sıralamalar ve bulut kaydı açılır; bu veriler Google hesabınla Google’da tutulur.",
         "en": "The whole game works without it. Achievements, leaderboards and cloud save turn on only if you tap “Connect Google Play Games”; that data is kept by Google with your Google account."
       }
     }

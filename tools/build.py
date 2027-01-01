@@ -7,7 +7,7 @@
 Output, in two languages (Turkish at the root, English under /en/):
   index.html, <slug>/index.html           (Turkish)
   en/index.html, en/<slug>/index.html     (English)
-  sitemap.xml                             (with hreflang alternates)
+  sitemap.xml                             (with hreflang alternates; legal pages are left out)
 
 Generated files are never edited by hand. Run from anywhere:  python3 tools/build.py
 Standard library only; no install needed.
@@ -537,7 +537,7 @@ def home_page(L):
 # ---------- sitemap ----------
 
 def sitemap():
-    """sitemap.xml: home, app pages (TR + EN with hreflang alternates) and the privacy pages from the privacy repos."""
+    """sitemap.xml: home and app pages (TR + EN with hreflang alternates)."""
     paths = ['/'] + [a['link'] for a in APPS if a.get('has_page')]
     latest = git_date('content', 'assets', 'tools')
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -557,16 +557,7 @@ def sitemap():
         alts = [('tr', p), ('en', '/en' + p), ('x-default', p)]
         lines += [entry(p, alts, lm), entry('/en' + p, alts, lm)]
         n += 2
-    for a in APPS:
-        pv = a.get('privacy')
-        if pv:
-            for x in [pv, pv + 'en/'] + [pv + e for e in a.get('privacy_extra', [])]:
-                lines.append(entry(x))
-                n += 1
-        if a.get('terms'):
-            for x in [a['terms'], a['terms'] + 'en/']:
-                lines.append(entry(x))
-                n += 1
+    # Legal pages are not listed: the ones that name the developer carry <meta name="robots" content="noindex">.
     lines.append('</urlset>')
     (ROOT / 'sitemap.xml').write_text('\n'.join(lines) + '\n', encoding='utf-8')
     print('sitemap sitemap.xml', f'({n} adres)')
