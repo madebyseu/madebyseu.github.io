@@ -147,10 +147,7 @@
       }
     }
   ],
-  "screenshots": [
-    "img/tahta.webp",
-    "img/tema.webp"
-  ],
+  "screenshots": {"tr": ["img/tahta.webp", "img/tema.webp"], "en": ["img/tahta-en.webp", "img/tema-en.webp"]},
   "theme_color": "#F5F1E9",
   "style_vars": "--bg:#F5F1E9;--surface:#FFFFFF;--sunk:#EEE7D8;--ink:#1C1A17;--muted:#5C5549;--line:rgba(28,26,23,.12);--line-strong:rgba(28,26,23,.24);--dot:rgba(28,26,23,.065);--accent:#9E6D18;--link:#225496;--link-hover:#143766;--btn:#1C1A17;--btn-ink:#FFFFFF;--shadow:0 12px 30px rgba(28,26,23,.05);--radius:16px;",
   "style_extra": ".bars{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;max-width:420px}.bars i{height:4px;border-radius:2px}",
