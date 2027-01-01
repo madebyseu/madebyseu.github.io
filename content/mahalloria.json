@@ -93,8 +93,8 @@
         "en": "No internet permission"
       },
       "text": {
-        "tr": "Oyun kendi başına ağ bağlantısı kuramaz, internetsiz oynanır.",
-        "en": "The game cannot open a network connection by itself and is played offline."
+        "tr": "Oyun kendi başına ağ bağlantısı kuramaz, internetsiz oynanır. Yeni sürüm olup olmadığına telefonundaki Google Play bakar.",
+        "en": "The game cannot open a network connection by itself and is played offline. The Google Play app on your phone checks for a new version."
       }
     },
     {
