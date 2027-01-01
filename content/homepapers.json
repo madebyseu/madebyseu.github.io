@@ -90,8 +90,8 @@
         "en": "Ready for disasters and insurance"
       },
       "text": {
-        "tr": "Seçtiğin ev ya da oda için eşya fotoğrafı, marka, model, seri numarası, fiyat ve faturayı tek bir PDF'te toplayan hasar ve sigorta raporu. Rapor sen isteyince oluşur.",
-        "en": "A damage and insurance report for the home or room you choose: item photos, brand, model, serial number, price and invoice in one PDF. It is created when you ask for it."
+        "tr": "Seçtiğin ev ya da oda için eşya fotoğrafı, marka, model, seri numarası, fiyat ve bağlı faturanın adını tek bir PDF'te toplayan hasar ve sigorta raporu. Rapor sen isteyince oluşur; faturanın kendisini ayrıca paylaşırsın.",
+        "en": "A damage and insurance report for the home or room you choose: item photos, brand, model, serial number, price and the name of the linked invoice in one PDF. It is created when you ask for it; you share the invoice itself separately."
       }
     },
     {
