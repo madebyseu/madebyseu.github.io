@@ -142,8 +142,8 @@
         "en": "Google Play Games is optional"
       },
       "text": {
-        "tr": "Oyun bağlanmadan da tam oynanır. Yalnızca sen “Google Play Games’e Bağlan”a dokunursan başarımlar, sıralamalar ve bulut kaydı açılır; bu veriler Google hesabınla Google’da tutulur.",
-        "en": "The whole game works without it. Achievements, leaderboards and cloud save turn on only if you tap “Connect Google Play Games”; that data is kept by Google with your Google account."
+        "tr": "Oyun bağlanmadan da tam oynanır. Yalnızca sen “Google Play Games’e Bağlan”a dokunursan Play Games başarımları, sıralamalar ve bulut kaydı açılır; bu veriler Google hesabınla Google’da tutulur.",
+        "en": "The whole game works without it. Play Games achievements, leaderboards and cloud save turn on only if you tap “Connect Google Play Games”; that data is kept by Google with your Google account."
       }
     }
   ],

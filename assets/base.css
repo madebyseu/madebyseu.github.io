@@ -127,3 +127,6 @@ html[lang="tr"] .en, html[lang="en"] .tr { display: none !important; }
   .nav a.plain { padding-inline: 4px; }
   .lang { margin-left: 0; }
 }
+
+/* Narrow phones: the app name in the breadcrumb must not be cut; contact is also at the bottom of the page. */
+@media (max-width: 420px) { .nav a.plain[href^="mailto:"] { display: none; } }
