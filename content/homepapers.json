@@ -170,11 +170,11 @@
   "screenshots": {
     "tr": [
       "img/ana-sayfa.webp",
-      "img/arsiv.webp"
+      "img/esya.webp"
     ],
     "en": [
       "img/ana-sayfa-en.webp",
-      "img/arsiv-en.webp"
+      "img/esya-en.webp"
     ]
   },
   "theme_color": "#14281E",
@@ -185,7 +185,7 @@
   "dark_hero_band": true,
   "screenshot_size": [
     540,
-    1080
+    960
   ],
   "screenshot_frame": "#0B0F0D"
 }
