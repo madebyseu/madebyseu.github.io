@@ -7,6 +7,8 @@
   "link": "/afterroll/",
   "privacy": "/afterroll-privacy/",
   "privacy_extra": [
+    "kvkk/",
+    "en/kvkk/",
     "kosullar/",
     "en/terms/"
   ],
@@ -26,8 +28,8 @@
     "en": "A disposable camera for events"
   },
   "description": {
-    "tr": "AfterRoll: düğün, doğum günü ve geziler için tek kullanımlık kamera. Herkes aynı rulo filme çeker, kareler açılış saatine kadar gizli kalır.",
-    "en": "AfterRoll: a disposable camera for weddings, birthdays and trips. Everyone shoots to one roll; photos stay hidden until it opens."
+    "tr": "AfterRoll: doğum günü, davet ve geziler için kullan-at kamera. Herkes aynı ruloya çeker, kareler açılış saatine kadar gizli kalır.",
+    "en": "AfterRoll: a disposable camera for birthdays, parties and trips. Everyone shoots on one roll; photos stay hidden until it opens."
   },
   "lead": {
     "tr": "Bir kişi rulo kurar, diğerleri davet koduyla katılır. Herkes sınırlı sayıda kareyi aynı rulo filme çeker; kareler açılış saatine kadar, ruloyu kuran dahil kimseye gösterilmez.",
@@ -44,8 +46,8 @@
         "en": "Rolls with an invite code"
       },
       "text": {
-        "tr": "Etkinlik için rulo kurun, kodu paylaşın; misafirler saniyeler içinde katılır.",
-        "en": "Create a roll for the event and share the code; guests join in seconds."
+        "tr": "Etkinlik için rulo kurun, kodu paylaşın. Misafirler Android telefonlarına uygulamayı kurar, adını yazıp katılır.",
+        "en": "Create a roll for the event and share the code. Guests install the app on their Android phone, type their name and join."
       }
     },
     {
@@ -96,8 +98,8 @@
         "en": "No location in photos"
       },
       "text": {
-        "tr": "Konum ve cihaz bilgisi (EXIF), kare telefonunuzdan çıkmadan silinir.",
-        "en": "Location and device data (EXIF) are removed before a frame leaves your phone."
+        "tr": "Fotoğrafın içine yazılan konum ve cihaz bilgisi, kare telefonunuzdan çıkmadan silinir.",
+        "en": "The location and device details written into a photo are removed before it leaves your phone."
       }
     },
     {
@@ -106,8 +108,8 @@
         "en": "Free, no ads, no statistics"
       },
       "text": {
-        "tr": "Satın alma, reklam ve kullanım istatistiği yok. Yalnız çökme raporu gönderilir; Ayarlar'dan kapatabilirsiniz.",
-        "en": "No purchases, ads or usage statistics. Only crash reports are sent; you can turn them off in Settings."
+        "tr": "Satın alma, reklam ve kullanım istatistiği yok. Çökme raporu ve açılışta kısa bir oturum kaydı gider; ikisini de Ayarlar'dan kapatabilirsiniz.",
+        "en": "No purchases, ads or usage statistics. Crash reports and a short session record when the app opens are sent; you can turn both off in Settings."
       }
     },
     {
