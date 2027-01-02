@@ -1,15 +1,21 @@
 {
-  "_note": "Woven Roads sayfası. Metinler Play Console'daki mağaza açıklamasından, 0.5.0 sürüm notlarından ve gizlilik politikasından alındı. Oyun Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, home_status, status ve description metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
+  "_note": "Woven Roads sayfası. Metinler Play Console'daki mağaza açıklamasından, sürüm notlarından ve gizlilik politikasından alındı. Oyun Google Play'de herkese açılınca: play_url'ye mağaza bağlantısını yaz, home_status, status ve description metinlerini güncelle. Düzenledikten sonra: python3 tools/build.py",
   "order": 8,
   "slug": "wovenroads",
   "name": "Woven Roads",
   "has_page": true,
   "link": "/wovenroads/",
   "privacy": "/wovenroads-privacy/",
+  "privacy_extra": [
+    "kvkk/",
+    "en/kvkk/",
+    "terms/",
+    "en/terms/"
+  ],
   "play_url": null,
   "card": {
-    "tr": "Yolları parmağınla çiz, trafiği akıt, şehrini kilim gibi doku. Reklamsız, çevrimdışı.",
-    "en": "Draw the roads with your finger, keep traffic moving, weave your city into a kilim. No ads, offline."
+    "tr": "Yolları parmağınla çiz, trafiği akıt, şehrini büyüt. Reklamsız, çevrimdışı.",
+    "en": "Draw the roads with your finger, keep traffic moving, grow your city. No ads, offline."
   },
   "home_status": {
     "tr": "Kapalı test",
@@ -50,8 +56,8 @@
         "en": "Caravan Road"
       },
       "text": {
-        "tr": "17 duraklı bir yolculuk: her durakta beş bölüm, toplam 85 bölüm. Yıldız topladıkça güzergâhın kilimi dokunur, yeni araçların ruhsatını kazanırsın.",
-        "en": "A journey of 17 stops with five levels each, 85 levels in all. The route's kilim is woven as you collect stars, and you earn licences for new tools."
+        "tr": "17 duraklı bir yolculuk: her durakta beş bölüm, toplam 85 bölüm. Yıldız topladıkça yeni duraklar açılır, yeni araçların ruhsatını kazanırsın.",
+        "en": "A journey of 17 stops with five levels each, 85 levels in all. New stops open as you collect stars, and you earn licences for new tools."
       }
     },
     {
@@ -66,12 +72,12 @@
     },
     {
       "title": {
-        "tr": "Her oyun bir kilime dönüşür",
-        "en": "Every game turns into a kilim"
+        "tr": "Şehrinin planı sende kalır",
+        "en": "Keep the plan of your city"
       },
       "text": {
-        "tr": "Oyun bitince yol ağın bir kilim desenine dokunur ve Kilim Defteri'nde saklanır. Şehrinin kısa videosunu izleyip paylaşabilirsin.",
-        "en": "When the game ends, your road network is woven into a kilim pattern and kept in your Kilim Journal. You can watch and share a short video of your city."
+        "tr": "Oyun bitince şehrinin planını ve en yoğun kavşağını görürsün; istersen Şehir kartın olarak paylaşırsın. Şehrinin kısa videosunu da izleyip paylaşabilirsin. Paylaşma ve kaydetme Android 10 ve üzerinde çalışır.",
+        "en": "When the game ends you see the plan of your city and its busiest junction, and you can share it as your City card. You can also watch and share a short video of your city. Sharing and saving work on Android 10 and above."
       }
     },
     {
@@ -100,8 +106,8 @@
         "en": "For everyone"
       },
       "text": {
-        "tr": "Ücretsiz, uygulama içi satın alma yok. Renk körlüğüne uygun tema ve şekilli işaretler, yazı boyutu ve hareketi azaltma ayarları var. Tableti dik ya da yatay tutarak oynayabilirsin. 45 başarım ve dokumacı rütbeleri. 9 dilde: Türkçe, İngilizce, İspanyolca, Portekizce (Brezilya), Almanca, Fransızca, İtalyanca, Endonezce ve Rusça.",
-        "en": "Free, with no in-app purchases. A colour-blind-friendly theme with shaped markers, plus text size and reduced-motion settings. Play on a tablet held upright or sideways. 45 achievements and weaver ranks. In 9 languages: Turkish, English, Spanish, Portuguese (Brazil), German, French, Italian, Indonesian and Russian."
+        "tr": "Ücretsiz, uygulama içi satın alma yok. Renk körlüğüne uygun tema ve şekilli işaretler, yazı boyutu ve hareketi azaltma ayarları var. Tableti dik ya da yatay tutarak oynayabilirsin. 45 başarım ve yol rütbeleri. 9 dilde: Türkçe, İngilizce, İspanyolca, Portekizce (Brezilya), Almanca, Fransızca, İtalyanca, Endonezce ve Rusça.",
+        "en": "Free, with no in-app purchases. A colour-blind-friendly theme with shaped markers, plus text size and reduced-motion settings. Play on a tablet held upright or sideways. 45 achievements and road ranks. In 9 languages: Turkish, English, Spanish, Portuguese (Brazil), German, French, Italian, Indonesian and Russian."
       }
     }
   ],
@@ -128,22 +134,22 @@
     },
     {
       "title": {
-        "tr": "İlerlemen cihazında",
-        "en": "Your progress is on your device"
+        "tr": "İlerlemen telefonunda",
+        "en": "Your progress is on your phone"
       },
       "text": {
-        "tr": "Skorların, haritaların, kilimlerin ve ayarların cihazındaki uygulama klasöründe tutulur; biz göremeyiz. Android yedeklemesi açıksa kayıtların kendi Google hesabına da yedeklenebilir.",
-        "en": "Scores, maps, kilims and settings are kept in the app’s folder on your device; we cannot see them. If Android backup is on, your saves may also be backed up to your own Google account."
+        "tr": "Rekorların, yıldızların, yarım oyunların ve ayarların telefonundaki uygulama klasöründe tutulur; biz göremeyiz. Android yedeklemesi açıksa bir kopyası kendi Google hesabında da durabilir.",
+        "en": "Your records, stars, unfinished games and settings are kept in the app’s folder on your phone; we cannot see them. If Android backup is on, a copy may also be kept in your own Google account."
       }
     },
     {
       "title": {
-        "tr": "Google Play Oyunlar isteğe bağlı",
-        "en": "Google Play Games is optional"
+        "tr": "Google Play Oyunlar şart değil",
+        "en": "Google Play Games is not required"
       },
       "text": {
-        "tr": "Telefonunda Play Oyunlar profili varsa oyun ona kendiliğinden bağlanır; ilerlemen ve başarımların Google hesabına yedeklenir. Profilin yoksa oyun aynı şekilde çalışır. Google’ın bu bileşeni, bağlı olmasan da tanılama ve kullanım verisi toplayabilir.",
-        "en": "If your phone has a Play Games profile, the game connects to it automatically and backs up your progress and achievements to your Google account. Without one, the game works just the same. This Google component may collect diagnostic and usage data even if you are not connected."
+        "tr": "Telefonunda Play Oyunlar profili varsa oyun ona kendiliğinden bağlanır; ilerlemen, ayarların ve başarımların Google hesabına gider. Başka bir hesap bağlanırsa oyun önce sana sorar. Profilin yoksa oyun aynı şekilde çalışır. Google’ın bu bileşeni, bağlı olmasan da tanılama ve kullanım verisi toplayabilir.",
+        "en": "If your phone has a Play Games profile, the game connects to it automatically; your progress, settings and achievements go to your Google account. If a different account is connected, the game asks you first. Without a profile, the game works just the same. This Google component may collect diagnostic and usage data even if you are not connected."
       }
     },
     {
@@ -162,24 +168,24 @@
         "en": "Ages 13 and over"
       },
       "text": {
-        "tr": "İçerik her yaşa uygundur; hedef kitlemiz 13 yaş ve üzeridir. SEU Studios kimseden veri almaz; güncelleme sorgusunu Google Play işler.",
-        "en": "The content suits all ages; our intended audience is 13 and over. SEU Studios receives no data from anyone; the update check is handled by Google Play."
+        "tr": "Hedef kitlemiz 13 yaş ve üzeridir; oyun çocuklara yönelik tanıtılmaz. Bize yalnız sen yazarsan ya da teste katılırsan e-posta adresin ulaşır.",
+        "en": "Our intended audience is 13 and over; the game is not promoted as directed to children. Your e-mail address reaches us only if you write to us or join the test."
       }
     }
   ],
   "screenshots": {
     "tr": [
       "img/yol-tr.webp",
-      "img/kilim-tr.webp"
+      "img/sehirler-tr.webp"
     ],
     "en": [
       "img/yol-en.webp",
-      "img/kilim-en.webp"
+      "img/sehirler-en.webp"
     ]
   },
   "screenshot_size": [
     1080,
-    468
+    486
   ],
   "screenshot_frame": "#25332F",
   "theme_color": "#F6EEDF",
@@ -187,5 +193,9 @@
   "style_extra": ".shots{flex-direction:column;align-items:center;gap:22px}.shots img{width:min(100%,520px);border-width:6px;border-radius:22px;box-shadow:var(--shadow)}.shots img:nth-child(2){margin-top:0}",
   "visual_html": "",
   "under_lead_html": "",
-  "dark_hero_band": false
+  "dark_hero_band": false,
+  "test_note": {
+    "tr": "Kapalı test: Google Play davetiyle katılırsın. Kullandığın Google hesabının e-postasını bize yaz; adresin yalnız test listesinde durur.",
+    "en": "Closed test: you join by invitation on Google Play. Email us the address of your Google account; it is kept only in the test list."
+  }
 }

@@ -372,7 +372,7 @@ def app_page(a, L):
     band = a.get('dark_hero_band')
     under = f'<div class="under">{a["under_lead_html"]}</div>' if a.get('under_lead_html') else ''
     st = kind(a)
-    note = f'<p class="test-note muted">{pick(SITE["test"]["note"], L)}</p>' if (st == 'test' and SITE.get('test_signup')) else ''
+    note = f'<p class="test-note muted">{pick(a.get("test_note") or SITE["test"]["note"], L)}</p>' if (st == 'test' and SITE.get('test_signup')) else ''
     ph = head(L, title=f'{a["name"]} · SEU Studios', desc=pick(a['description'], L), path=path,
               theme=[(a['theme_color'], '')], css=['assets/fonts.css', 'assets/base.css', 'assets/app.css'],
               og_image=og_for(a), ld=app_jsonld(a, L, path),
